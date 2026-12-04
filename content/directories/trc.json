@@ -1,0 +1,148 @@
+{
+ "id": "trc",
+ "collected": "2026-12-05",
+ "types": {
+  "lawyer": {
+   "en": "Immigration lawyer",
+   "pl": "Prawnik imigracyjny",
+   "enPlural": "Immigration lawyers",
+   "plPlural": "Prawnicy imigracyjni"
+  },
+  "consult": {
+   "en": "Consultancy",
+   "pl": "Firma doradcza",
+   "enPlural": "Consultancies",
+   "plPlural": "Firmy doradcze"
+  }
+ },
+ "office": {
+  "name": {
+   "en": "Mazowiecki Voivodeship Office, Department for Foreigners",
+   "pl": "Mazowiecki Urząd Wojewódzki, Wydział Spraw Cudzoziemców"
+  },
+  "address": "Marszałkowska 3/5, 00-624 Warszawa",
+  "phone": "+48 22 695 67 73",
+  "placeId": "ChIJSTjdRufMHkcR7OspP1LDVKQ",
+  "hours": {
+   "en": "Mon 10:00–17:30, Tue–Fri 8:00–15:00",
+   "pl": "pon. 10:00–17:30, wt.–pt. 8:00–15:00"
+  }
+ },
+ "items": [
+  {
+   "name": "EUROPE CONSULTING",
+   "type": "consult",
+   "rating": 5.0,
+   "reviews": 784,
+   "phone": "+48 453 494 970",
+   "address": "Srebrna 16/207, 00-810 Warszawa",
+   "placeId": "ChIJ-UJ_QJ3NHkcRj-2GDLjL3Oo",
+   "note": {
+    "en": "Study and legal services",
+    "pl": "Usługi studenckie i prawne"
+   }
+  },
+  {
+   "name": "Burman Robinson",
+   "type": "lawyer",
+   "rating": 4.6,
+   "reviews": 696,
+   "phone": "+48 694 907 030",
+   "address": "Al. Jerozolimskie 123A, 02-017 Warszawa",
+   "placeId": "ChIJw0_1yeTNHkcRLceM35X08BE"
+  },
+  {
+   "name": "Karta-Pobytu.pl Centrum Obsługi Cudzoziemca",
+   "type": "lawyer",
+   "rating": 4.9,
+   "reviews": 291,
+   "phone": "+48 22 123 93 24",
+   "address": "Puławska 14, 02-512 Warszawa",
+   "placeId": "ChIJMbZtYUDMHkcRAoCe99us5OY"
+  },
+  {
+   "name": "Gopoland",
+   "type": "consult",
+   "rating": 5.0,
+   "reviews": 265,
+   "phone": "+48 507 713 977",
+   "address": "Al. Jerozolimskie 125/127, lok. 504A, 02-017 Warszawa",
+   "placeId": "ChIJ41xWY8B0VQMRcv77mkZ1SII",
+   "note": {
+    "en": "Immigration and study",
+    "pl": "Imigracja i studia"
+   }
+  },
+  {
+   "name": "Anna Trylińska Immigration Lawyer",
+   "type": "lawyer",
+   "rating": 4.9,
+   "reviews": 229,
+   "phone": "+48 798 107 769",
+   "address": "Wilcza 33/27, 00-544 Warszawa",
+   "placeId": "ChIJSx05GFjDD0cRXPaLPw7kHX8"
+  },
+  {
+   "name": "ForeignCon",
+   "type": "consult",
+   "rating": 4.9,
+   "reviews": 203,
+   "phone": "+48 575 580 577",
+   "address": "Mokotowska 4/6, room 209, 00-641 Warszawa",
+   "placeId": "ChIJg4d-yyvNHkcRwbm4OXf5t9s"
+  },
+  {
+   "name": "Residence Angels",
+   "type": "lawyer",
+   "rating": 4.9,
+   "reviews": 180,
+   "phone": "+48 574 266 399",
+   "address": "Marszałkowska 89, 00-693 Warszawa",
+   "placeId": "ChIJqZuo09HNHkcRzp8hzq2E4cA"
+  },
+  {
+   "name": "Workein",
+   "type": "lawyer",
+   "rating": 4.7,
+   "reviews": 158,
+   "phone": "+48 22 266 22 28",
+   "address": "Al. Armii Ludowej 6/74A, 00-571 Warszawa",
+   "placeId": "ChIJS6TFonXNHkcR2wQHc6HhI6A",
+   "note": {
+    "en": "Immigration lawyer and accounting",
+    "pl": "Prawnik imigracyjny i księgowość"
+   }
+  },
+  {
+   "name": "POLegal",
+   "type": "lawyer",
+   "rating": 4.9,
+   "reviews": 113,
+   "phone": "+48 733 343 599",
+   "address": "Czackiego 15/17, 00-043 Warszawa",
+   "placeId": "ChIJG47lYs32lSoRzUC-gzTnDxg"
+  },
+  {
+   "name": "Immigo",
+   "type": "consult",
+   "rating": 5.0,
+   "reviews": 30,
+   "phone": "+48 799 065 655",
+   "address": "Al. Jerozolimskie 65/79, lok. 3.190, 00-697 Warszawa",
+   "placeId": "ChIJNWRBWvbNHkcRj42pjJBkShs",
+   "note": {
+    "en": "Reviews are mostly about translations and apostilles",
+    "pl": "Opinie dotyczą głównie tłumaczeń i apostille"
+   }
+  },
+  {
+   "name": "Grant Consult",
+   "type": "consult",
+   "rating": 4.7,
+   "reviews": 25,
+   "phone": null,
+   "address": "Elektoralna 13a, 00-137 Warszawa",
+   "placeId": "ChIJVa4o1_bNHkcRXjzgJQfLkbw"
+  }
+ ]
+}

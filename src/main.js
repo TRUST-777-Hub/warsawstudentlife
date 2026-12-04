@@ -80,3 +80,39 @@ if (steps && nav) {
   nav.hidden = false;
   render(false);
 }
+
+// Directories: live search box and type filters. Without JavaScript the full list still shows.
+for (const dir of document.querySelectorAll('.dir')) {
+  const tools = dir.querySelector('.dir-tools');
+  const input = tools.querySelector('input');
+  const chips = [...tools.querySelectorAll('.chip')];
+  const count = tools.querySelector('.dir-count');
+  const none = dir.querySelector('.dir-none');
+  const entries = [...dir.querySelectorAll('.entry')];
+  let filter = 'all';
+
+  const apply = () => {
+    const words = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const e of entries) {
+      const ok = (filter === 'all' || e.dataset.type === filter) && words.every((w) => e.dataset.search.includes(w));
+      e.hidden = !ok;
+      if (ok) shown += 1;
+    }
+    count.textContent = count.dataset.tpl.replace('{n}', shown).replace('{total}', entries.length);
+    none.hidden = shown > 0;
+  };
+  chips.forEach((chip) =>
+    chip.addEventListener('click', () => {
+      filter = chip.dataset.filter;
+      chips.forEach((c) => {
+        c.classList.toggle('on', c === chip);
+        c.setAttribute('aria-pressed', String(c === chip));
+      });
+      apply();
+    }),
+  );
+  input.addEventListener('input', apply);
+  tools.hidden = false;
+  apply();
+}

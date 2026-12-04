@@ -1,0 +1,353 @@
+{
+ "id": "places",
+ "collected": "2026-12-05",
+ "types": {
+  "museum": {
+   "en": "Museum",
+   "pl": "Muzeum",
+   "enPlural": "Museums",
+   "plPlural": "Muzea"
+  },
+  "history": {
+   "en": "Historic place",
+   "pl": "Miejsce historyczne",
+   "enPlural": "Historic places",
+   "plPlural": "Miejsca historyczne"
+  },
+  "parks": {
+   "en": "Park or view",
+   "pl": "Park lub widok",
+   "enPlural": "Parks and views",
+   "plPlural": "Parki i widoki"
+  }
+ },
+ "freeDays": [
+  {
+   "en": "Tuesday",
+   "pl": "Wtorek",
+   "places": {
+    "en": "National Museum in Warsaw",
+    "pl": "Muzeum Narodowe w Warszawie"
+   }
+  },
+  {
+   "en": "Wednesday",
+   "pl": "Środa",
+   "places": {
+    "en": "Royal Castle",
+    "pl": "Zamek Królewski"
+   }
+  },
+  {
+   "en": "Thursday",
+   "pl": "Czwartek",
+   "places": {
+    "en": "POLIN, Museum of Warsaw, Warsaw Uprising Museum, Wilanów Palace",
+    "pl": "POLIN, Muzeum Warszawy, Muzeum Powstania Warszawskiego, Pałac w Wilanowie"
+   }
+  },
+  {
+   "en": "Friday",
+   "pl": "Piątek",
+   "places": {
+    "en": "Royal Łazienki Museum",
+    "pl": "Muzeum Łazienki Królewskie"
+   }
+  }
+ ],
+ "freeSource": [
+  {
+   "name": "muzea.waw.pl: free museums in Warsaw",
+   "url": "https://muzea.waw.pl/en/guides/free-museums-warsaw/"
+  },
+  {
+   "name": "muzea.waw.pl: free museums on Thursday",
+   "url": "https://muzea.waw.pl/en/guides/free-museums-warsaw/thursday/"
+  }
+ ],
+ "items": [
+  {
+   "name": {
+    "en": "Warsaw Uprising Museum",
+    "pl": "Muzeum Powstania Warszawskiego"
+   },
+   "type": "museum",
+   "rating": 4.7,
+   "reviews": 40132,
+   "address": "Grzybowska 79, Warszawa",
+   "placeId": "ChIJiaL1OYPMHkcRJcZiOrY2hqk",
+   "why": {
+    "en": "The 63-day 1944 uprising against German occupation, told with original objects, sound and reconstructions.",
+    "pl": "63 dni powstania z 1944 roku przeciw niemieckiej okupacji, opowiedziane oryginalnymi przedmiotami, dźwiękiem i rekonstrukcjami."
+   },
+   "time": {
+    "en": "3 h",
+    "pl": "3 godz."
+   }
+  },
+  {
+   "name": {
+    "en": "POLIN Museum of the History of Polish Jews",
+    "pl": "Muzeum Historii Żydów Polskich POLIN"
+   },
+   "type": "museum",
+   "rating": 4.6,
+   "reviews": 21360,
+   "address": "Anielewicza 6, Warszawa",
+   "placeId": "ChIJc7iVqXnMHkcRsDBEUEPaGuI",
+   "why": {
+    "en": "1,000 years of Jewish life in Poland, in a striking building on the site of the former ghetto.",
+    "pl": "Tysiąc lat historii Żydów w Polsce w wyjątkowym budynku na terenie dawnego getta."
+   },
+   "time": {
+    "en": "2–3 h",
+    "pl": "2–3 godz."
+   }
+  },
+  {
+   "name": {
+    "en": "Copernicus Science Centre",
+    "pl": "Centrum Nauki Kopernik"
+   },
+   "type": "museum",
+   "rating": 4.6,
+   "reviews": 59056,
+   "address": "Wybrzeże Kościuszkowskie 20, Warszawa",
+   "placeId": "ChIJ0cxQolvMHkcRYAlBuLnx1gg",
+   "why": {
+    "en": "Hands-on science, a planetarium and a high-voltage show, on the Vistula riverbank.",
+    "pl": "Nauka do dotknięcia, planetarium i pokaz wysokich napięć nad brzegiem Wisły."
+   },
+   "time": {
+    "en": "Half a day",
+    "pl": "Pół dnia"
+   }
+  },
+  {
+   "name": {
+    "en": "National Museum in Warsaw",
+    "pl": "Muzeum Narodowe w Warszawie"
+   },
+   "type": "museum",
+   "rating": 4.6,
+   "reviews": 23217,
+   "address": "Al. Jerozolimskie 3, Warszawa",
+   "placeId": "ChIJK6UEcvfMHkcR0iGDJoZsIgc",
+   "why": {
+    "en": "Poland's biggest art collection, including Matejko's Battle of Grunwald.",
+    "pl": "Największa kolekcja sztuki w Polsce, w tym Bitwa pod Grunwaldem Matejki."
+   },
+   "time": {
+    "en": "3–4 h",
+    "pl": "3–4 godz."
+   }
+  },
+  {
+   "name": {
+    "en": "Museum of Warsaw",
+    "pl": "Muzeum Warszawy"
+   },
+   "type": "museum",
+   "rating": 4.6,
+   "reviews": 3802,
+   "address": "Rynek Starego Miasta 28, Warszawa",
+   "placeId": "ChIJK_8GDW_MHkcRypAzvYlI3cY",
+   "why": {
+    "en": "The city's own history, inside Old Town houses, with a view over the square from the top floor.",
+    "pl": "Historia miasta w kamienicach Starego Miasta, z widokiem na rynek z najwyższego piętra."
+   },
+   "time": {
+    "en": "2 h",
+    "pl": "2 godz."
+   }
+  },
+  {
+   "name": {
+    "en": "Fryderyk Chopin Museum",
+    "pl": "Muzeum Fryderyka Chopina"
+   },
+   "type": "museum",
+   "rating": 4.5,
+   "reviews": 6994,
+   "address": "Okólnik 1, Warszawa",
+   "placeId": "ChIJKbVhrFjMHkcRdbMJyIdXC34",
+   "why": {
+    "en": "Chopin's life and manuscripts, with listening booths for his music.",
+    "pl": "Życie i rękopisy Chopina oraz stanowiska do słuchania jego muzyki."
+   },
+   "time": {
+    "en": "1–2 h",
+    "pl": "1–2 godz."
+   }
+  },
+  {
+   "name": {
+    "en": "melt museum",
+    "pl": "melt museum"
+   },
+   "type": "museum",
+   "rating": 4.5,
+   "reviews": 3181,
+   "address": "Plac Powstańców Warszawy 2A, Warszawa",
+   "placeId": "ChIJjR9bqmTNHkcR8FX33sijb_g",
+   "why": {
+    "en": "Immersive light and illusion rooms, good for photos with friends.",
+    "pl": "Immersyjne sale ze światłem i iluzjami, dobre na zdjęcia ze znajomymi."
+   },
+   "time": {
+    "en": "1.5 h",
+    "pl": "1,5 godz."
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Castle",
+    "pl": "Zamek Królewski"
+   },
+   "type": "history",
+   "rating": 4.7,
+   "reviews": 60491,
+   "address": "Plac Zamkowy 4, Warszawa",
+   "placeId": "ChIJB1RFG2bMHkcRvslJ-0ahGSA",
+   "why": {
+    "en": "Seat of Polish kings, rebuilt 1971–1984, with the Throne Room and the Great Assembly Hall.",
+    "pl": "Siedziba polskich królów, odbudowana w latach 1971–1984, z Salą Tronową i Salą Wielką."
+   }
+  },
+  {
+   "name": {
+    "en": "Wilanów Palace",
+    "pl": "Pałac w Wilanowie"
+   },
+   "type": "history",
+   "rating": 4.7,
+   "reviews": 31538,
+   "address": "Potockiego 10/16, Warszawa",
+   "placeId": "ChIJ6xic6UAtGUcRIVWoCEyUf1A",
+   "why": {
+    "en": "King Jan III Sobieski's baroque summer palace, one of the few that survived the wars, with formal gardens.",
+    "pl": "Barokowa letnia rezydencja króla Jana III Sobieskiego, jedna z nielicznych ocalałych z wojen, z ogrodami."
+   }
+  },
+  {
+   "name": {
+    "en": "Old Town Market Square",
+    "pl": "Rynek Starego Miasta"
+   },
+   "type": "history",
+   "rating": 4.8,
+   "reviews": 214,
+   "address": "Rynek Starego Miasta, Warszawa",
+   "placeId": "ChIJjco3ZQDNHkcRrmBUW-XQaBU",
+   "why": {
+    "en": "Colourful rebuilt townhouses around the Mermaid statue, the symbol of Warsaw.",
+    "pl": "Kolorowe odbudowane kamienice wokół pomnika Syrenki, symbolu Warszawy."
+   }
+  },
+  {
+   "name": {
+    "en": "New Town Market Square",
+    "pl": "Rynek Nowego Miasta"
+   },
+   "type": "history",
+   "rating": 4.6,
+   "reviews": 2696,
+   "address": "Rynek Nowego Miasta, Warszawa",
+   "placeId": "ChIJaa7e13HMHkcRfWBsOCOjsx0",
+   "why": {
+    "en": "A quieter square just north of the Old Town, with cafes and baroque churches.",
+    "pl": "Spokojniejszy rynek tuż na północ od Starego Miasta, z kawiarniami i barokowymi kościołami."
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Łazienki Park",
+    "pl": "Łazienki Królewskie"
+   },
+   "type": "parks",
+   "rating": 4.8,
+   "reviews": 98693,
+   "address": "Agrykola 1, Warszawa",
+   "placeId": "ChIJ435ebh7NHkcRcaqhXGG2Vow",
+   "why": {
+    "en": "Warsaw's best-loved park: the Palace on the Isle, peacocks, red squirrels and free Chopin concerts on summer Sundays.",
+    "pl": "Najbardziej lubiany park Warszawy: Pałac na Wyspie, pawie, wiewiórki i bezpłatne koncerty chopinowskie w letnie niedziele."
+   }
+  },
+  {
+   "name": {
+    "en": "Saxon Garden",
+    "pl": "Ogród Saski"
+   },
+   "type": "parks",
+   "rating": 4.7,
+   "reviews": 29084,
+   "address": "Marszałkowska, Warszawa",
+   "placeId": "ChIJkUWehmHMHkcRR-72WJvPCFg",
+   "why": {
+    "en": "Central park next to the Tomb of the Unknown Soldier. Always free.",
+    "pl": "Park w centrum obok Grobu Nieznanego Żołnierza. Zawsze bezpłatny."
+   }
+  },
+  {
+   "name": {
+    "en": "Wilanów Park",
+    "pl": "Park w Wilanowie"
+   },
+   "type": "parks",
+   "rating": 4.7,
+   "reviews": 557,
+   "address": "Potockiego 10/16, Warszawa",
+   "placeId": "ChIJlZz5W4ItGUcRBblKVG-5dJY",
+   "why": {
+    "en": "Palace gardens and a lake, with a small entry fee.",
+    "pl": "Ogrody pałacowe i jezioro, niewielka opłata za wstęp."
+   }
+  },
+  {
+   "name": {
+    "en": "Palace of Culture and Science viewing terrace",
+    "pl": "Taras widokowy Pałacu Kultury i Nauki"
+   },
+   "type": "parks",
+   "rating": 4.6,
+   "reviews": 15346,
+   "address": "Plac Defilad 1, Warszawa",
+   "placeId": "ChIJCSxXlIzMHkcRvpr8eIiPHjU",
+   "why": {
+    "en": "A 360-degree view of the skyline from the 30th floor of Warsaw's best-known building.",
+    "pl": "Widok 360 stopni na panoramę miasta z 30. piętra najbardziej znanego budynku Warszawy."
+   }
+  },
+  {
+   "name": {
+    "en": "University of Warsaw Library roof garden",
+    "pl": "Ogród na dachu Biblioteki Uniwersyteckiej (BUW)"
+   },
+   "type": "parks",
+   "rating": 4.6,
+   "reviews": 115,
+   "address": "Lipowa 1, Warszawa",
+   "placeId": "ChIJNzcVa8PNHkcRoKjcpbX1hzI",
+   "why": {
+    "en": "A free rooftop garden with views of the Vistula. A good study break.",
+    "pl": "Bezpłatny ogród na dachu z widokiem na Wisłę. Dobra przerwa w nauce."
+   }
+  },
+  {
+   "name": {
+    "en": "St. Anne's Church bell tower terrace",
+    "pl": "Taras widokowy na dzwonnicy kościoła św. Anny"
+   },
+   "type": "parks",
+   "rating": 4.5,
+   "reviews": 1344,
+   "address": "Krakowskie Przedmieście 68, Warszawa",
+   "placeId": "ChIJ7eJfaWbMHkcRozIml7n_k_w",
+   "why": {
+    "en": "About 150 steps up for a view over Castle Square. Bring cash and check it is open first.",
+    "pl": "Około 150 schodów do widoku na plac Zamkowy. Weź gotówkę i sprawdź wcześniej, czy jest otwarte."
+   }
+  }
+ ]
+}

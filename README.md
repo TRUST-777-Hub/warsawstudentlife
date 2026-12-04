@@ -12,6 +12,7 @@ content/*.json  ->  scripts/generate.mjs  ->  pages/*.html  ->  vite build  ->  
 - `content/site.json`: site name, menu order and every button or label, in English and Polish.
 - `content/topics.json`: the four top tabs (Documents, Health, Scholarships, Free help) and their official links.
 - `content/guides/*.json`: one file per step-by-step guide. Every step lists its sources, and `lastChecked` shows on the page.
+- `content/directories/*.json`: the directories (housing, residence card agencies, places to visit). Add a row to add a place; the page, counts and filters update on the next build.
 - `content/images.json`: photo sizes and alt text (English and Polish). Photos live in `public/img/`.
 - `src/`: the Worker (`worker.js`), styles and the small script for the slider and phone menu.
 - `pages/` and `dist/` are generated. Never edit them by hand; they are not in Git.

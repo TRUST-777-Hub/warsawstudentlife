@@ -20,6 +20,14 @@ const guides = Object.fromEntries(
       return [g.slug, g];
     }),
 );
+const directories = Object.fromEntries(
+  readdirSync(join(ROOT, 'content/directories'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => {
+      const d = read(`content/directories/${f}`);
+      return [d.id, d];
+    }),
+);
 const LANGS = ['en', 'pl'];
 const HOME_SLIDES = ['group', 'pkin', 'steps', 'ebus', 'bench'];
 
@@ -33,6 +41,14 @@ const fmtDate = (iso, lang) =>
   new Intl.DateTimeFormat(lang === 'pl' ? 'pl-PL' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 const topicBySlug = Object.fromEntries(topics.map((t) => [t.slug, t]));
 const hostOf = (u) => new URL(u).hostname.replace(/^www\./, '');
+const fmtNum = (n, lang) => new Intl.NumberFormat(lang === 'pl' ? 'pl-PL' : 'en-GB').format(n);
+const fmtRating = (r, lang) => (lang === 'pl' ? Number(r).toFixed(1).replace('.', ',') : Number(r).toFixed(1));
+const tr = (v, lang) => (v && typeof v === 'object' ? v[lang] : v);
+const countFor = (tp) => (tp.directory ? directories[tp.directory].items.length : 0);
+const fill = (s, tp) => String(s).replace('{n}', countFor(tp));
+const mapsUrl = (name, address, placeId) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${address}`)}&query_place_id=${placeId}`;
+const telHref = (p) => `tel:${p.replace(/[^+0-9]/g, '')}`;
 
 const ICONS = {
   id: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
@@ -43,6 +59,17 @@ const ICONS = {
   ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  card: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M6 16c.6-1.5 1.7-2.2 3-2.2s2.4.7 3 2.2M14 10h4M14 13.5h3"/>',
+  home: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  map: '<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+  doc: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  star: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
+  pin: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  phone: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  alert: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
 };
 const icon = (k, size = 24) =>
@@ -156,7 +183,7 @@ function home(lang) {
   const slides = HOME_SLIDES.map((n, i) => picture(n, lang, { cls: `slide${i === 0 ? ' on' : ''}`, eager: i === 0 })).join('');
   const dots = HOME_SLIDES.map((_, i) => `<button class="dot${i === 0 ? ' on' : ''}" type="button" aria-label="${lang === 'pl' ? 'Pokaż zdjęcie' : 'Show photo'} ${i + 1}"></button>`).join('');
   const tiles = topics
-    .map((tp, i) => `<li><a class="tile" href="${url(lang, `/${tp.slug}/`)}"><span class="ic ic${i % 2}">${icon(tp.icon, 26)}</span><span class="tile-text"><strong>${esc(tp[lang].name)}</strong><span>${esc(tp[lang].tagline)}</span></span></a></li>`)
+    .map((tp, i) => `<li><a class="tile" href="${url(lang, `/${tp.slug}/`)}"><span class="ic ic${i % 2}">${icon(tp.icon, 26)}</span><span class="tile-text"><strong>${esc(tp[lang].name)}</strong><span>${esc(fill(tp[lang].tagline, tp))}</span></span></a></li>`)
     .join('');
   const body = `
 <section class="hero"><div class="wrap hero-grid">
@@ -186,25 +213,102 @@ function home(lang) {
   return layout({ lang, path: '/', title: t.homeTitle, description: t.homeDescription, body, jsonld });
 }
 
+function entryCard(it, dir, lang) {
+  const t = site[lang];
+  const name = tr(it.name, lang);
+  const type = dir.types[it.type][lang];
+  const search = [tr(it.name, 'en'), tr(it.name, 'pl'), it.address, dir.types[it.type].en, dir.types[it.type].pl, it.who && it.who.en, it.who && it.who.pl, it.university && dir.universities[it.university].pl].filter(Boolean).join(' ').toLowerCase();
+  const rows = [
+    `<p class="e-row">${icon('pin', 18)}<span>${esc(it.address)}</span></p>`,
+    it.who ? `<p class="e-row">${icon('user', 18)}<span>${esc(it.who[lang])}</span></p>` : '',
+    it.why ? `<p class="e-why">${esc(it.why[lang])}</p>` : '',
+    it.note ? `<p class="e-row e-note">${icon('info', 18)}<span>${esc(it.note[lang])}</span></p>` : '',
+    it.time ? `<p class="e-row">${icon('clock', 18)}<span>${esc(t.dirAllow)}: ${esc(it.time[lang])}</span></p>` : '',
+  ].join('');
+  const call = it.phone
+    ? `<a class="btn soft sm" href="${telHref(it.phone)}">${icon('phone', 18)}<span>${esc(it.phone)}</span></a>`
+    : `<span class="e-nophone">${esc(t.dirNoPhone)}</span>`;
+  const actions = `<div class="e-actions"><a class="btn pri sm" href="${mapsUrl(tr(it.name, 'en'), it.address, it.placeId)}" rel="noopener" target="_blank">${icon('pin', 18)}<span>${esc(t.dirMap)}</span></a>${'phone' in it ? call : ''}</div>`;
+  return `<li class="entry" data-type="${it.type}" data-search="${esc(search)}">
+    <div class="e-head"><span class="badge b-${it.type}">${esc(type)}</span><h3>${esc(name)}</h3>
+    <p class="rating">${icon('star', 18)}<strong>${fmtRating(it.rating, lang)}</strong><span>${fmtNum(it.reviews, lang)} ${esc(t.dirReviews)}</span></p></div>
+    ${rows}${actions}</li>`;
+}
+
+function directory(dir, lang, { title, intro } = {}) {
+  const t = site[lang];
+  const types = Object.keys(dir.types).filter((k) => dir.items.some((i) => i.type === k));
+  const chips = [`<button type="button" class="chip on" data-filter="all">${esc(t.dirAll)} <b>${dir.items.length}</b></button>`]
+    .concat(types.map((k) => `<button type="button" class="chip" data-filter="${k}">${esc(dir.types[k][lang + 'Plural'])} <b>${dir.items.filter((i) => i.type === k).length}</b></button>`))
+    .join('');
+  return `<section class="dir" id="list" aria-labelledby="dir-h">
+  <h2 id="dir-h">${esc(title || t.dirListTitle)}</h2>
+  ${intro ? `<p class="sub">${esc(intro)}</p>` : ''}
+  <div class="dir-tools" hidden>
+    <label class="search">${icon('search', 20)}<input type="search" placeholder="${esc(t.dirSearch)}" aria-label="${esc(t.dirSearch)}"></label>
+    <div class="chips-row" role="group">${chips}</div>
+    <p class="dir-count" aria-live="polite" data-tpl="${esc(t.dirShowing)}"></p>
+  </div>
+  <ul class="entries">${dir.items.map((it) => entryCard(it, dir, lang)).join('')}</ul>
+  <p class="dir-none" hidden>${esc(t.dirNone)}</p>
+  <p class="dir-note">${icon('info', 18)}<span>${esc(t.dirNote.replace('{date}', fmtDate(dir.collected, lang)))} ${esc(t.dirNotEndorsed)}</span></p>
+</section>`;
+}
+
+function officeCard(office, lang) {
+  const t = site[lang];
+  return `<section class="office" aria-labelledby="office-h">
+  <span class="kicker">${icon('check', 18)}${esc(t.dirOffice)}</span>
+  <h2 id="office-h">${esc(office.name[lang])}</h2>
+  <div class="office-grid">
+    <p class="e-row">${icon('pin', 20)}<span>${esc(office.address)}</span></p>
+    <p class="e-row">${icon('clock', 20)}<span>${esc(t.dirHours)}: ${esc(office.hours[lang])}</span></p>
+  </div>
+  <div class="e-actions"><a class="btn pri sm" href="${mapsUrl(office.name.pl, office.address, office.placeId)}" rel="noopener" target="_blank">${icon('pin', 18)}<span>${esc(t.dirMap)}</span></a><a class="btn soft sm" href="${telHref(office.phone)}">${icon('phone', 18)}<span>${esc(office.phone)}</span></a></div>
+</section>`;
+}
+
 function hub(tp, lang) {
   const t = site[lang];
   const d = tp[lang];
   const path = `/${tp.slug}/`;
   const trail = [[t.home, url(lang, '/')], [d.name, url(lang, path)]];
-  const guideList = tp.guides.length
-    ? `<h2>${esc(t.guidesTitle)}</h2><ul class="gcards">${tp.guides.map((s) => guideCard(s, lang)).join('')}</ul>`
-    : '';
+  const dir = tp.directory ? directories[tp.directory] : null;
+  const parts = [];
+  if (tp.office) parts.push(officeCard(dir.office, lang));
+  if (d.agency) parts.push(`<section class="note-box"><h2>${esc(d.agencyTitle)}</h2><p>${esc(d.agency)}</p></section>`);
+  if (tp.guides.length) parts.push(`<h2>${esc(t.guidesTitle)}</h2><ul class="gcards">${tp.guides.map((s) => guideCard(s, lang)).join('')}</ul>`);
+  if (dir) parts.push(directory(dir, lang, { title: d.dirTitle, intro: d.dirIntro }));
+  if (tp.checklist)
+    parts.push(`<section class="checks"><h2>${esc(d.checkTitle)}</h2><p>${esc(d.checkIntro)}</p>
+    <ol class="checklist">${d.checks.map((c) => `<li>${c}</li>`).join('')}</ol>
+    <h3 class="flags-h">${icon('alert', 20)}${esc(d.flagsTitle)}</h3>
+    <ul class="flags">${d.flags.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></section>`);
+  if (tp.freeDays)
+    parts.push(`<section class="free"><h2>${esc(d.freeTitle)}</h2><p>${esc(d.freeIntro)}</p>
+    <table class="days"><thead><tr><th scope="col">${esc(d.dayCol)}</th><th scope="col">${esc(d.placesCol)}</th></tr></thead><tbody>
+    ${dir.freeDays.map((r) => `<tr><th scope="row">${esc(r[lang])}</th><td>${esc(r.places[lang])}</td></tr>`).join('')}</tbody></table>
+    <p class="src-line">${t.source}: ${dir.freeSource.map((s) => `<a href="${s.url}" rel="noopener" target="_blank">${esc(s.name)}</a>`).join(', ')}</p></section>`);
+  if (d.tips) parts.push(`<ul class="tips">${d.tips.map((x) => `<li>${icon('check', 20)}<span>${esc(x)}</span></li>`).join('')}</ul>`);
+  parts.push(`<h2 class="links-h">${esc(t.officialLinks)}</h2>${officialLinks(d.links)}`);
   const body = `
 <section class="page-head"><div class="wrap head-grid">
-  <div>${crumbs(lang, trail)}<span class="kicker">${icon(tp.icon, 20)}${esc(d.name)}</span><h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p>${checked(lang, site.lastChecked)}</div>
+  <div>${crumbs(lang, trail)}<span class="kicker">${icon(tp.icon, 20)}${esc(d.name)}</span><h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p>${dir ? `<p class="jump"><a class="btn pri" href="#list">${esc(fill(d.tagline, tp))}</a></p>` : ''}${checked(lang, site.lastChecked)}</div>
   <div class="head-img">${picture(tp.image, lang, { eager: true })}</div>
 </div></section>
-<section class="sec"><div class="wrap">
-  ${guideList}
-  <h2>${esc(t.officialLinks)}</h2>
-  ${officialLinks(d.links)}
-</div></section>`;
-  return layout({ lang, path, title: `${d.title} | ${site.name}`, description: d.description, active: tp.slug, body, jsonld: [crumbsLd(trail)], ogImage: tp.image });
+<div class="wrap hub-body">
+  ${parts.join('\n  ')}
+</div>`;
+  const jsonld = [crumbsLd(trail)];
+  if (dir)
+    jsonld.push({
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: d.dirTitle || d.title,
+      numberOfItems: dir.items.length,
+      itemListElement: dir.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: tr(it.name, lang), url: mapsUrl(tr(it.name, 'en'), it.address, it.placeId) })),
+    });
+  return layout({ lang, path, title: `${d.title} | ${site.name}`, description: fill(d.description, tp), active: tp.slug, body, jsonld, ogImage: tp.image });
 }
 
 function guide(g, lang) {

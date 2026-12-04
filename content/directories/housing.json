@@ -1,0 +1,326 @@
+{
+ "id": "housing",
+ "collected": "2026-12-04",
+ "types": {
+  "residence": {
+   "en": "Private residence",
+   "pl": "Akademik prywatny",
+   "enPlural": "Private residences",
+   "plPlural": "Akademiki prywatne"
+  },
+  "agency": {
+   "en": "Agency (rooms and flats)",
+   "pl": "Agencja (pokoje i mieszkania)",
+   "enPlural": "Agencies",
+   "plPlural": "Agencje"
+  },
+  "dorm": {
+   "en": "University dorm",
+   "pl": "Akademik uczelni",
+   "enPlural": "University dorms",
+   "plPlural": "Akademiki uczelni"
+  }
+ },
+ "universities": {
+  "uw": {
+   "en": "University of Warsaw",
+   "pl": "Uniwersytet Warszawski"
+  },
+  "pw": {
+   "en": "Warsaw University of Technology",
+   "pl": "Politechnika Warszawska"
+  },
+  "sgh": {
+   "en": "SGH Warsaw School of Economics",
+   "pl": "SGH Szkoła Główna Handlowa"
+  },
+  "chopin": {
+   "en": "Chopin University of Music",
+   "pl": "Uniwersytet Muzyczny Fryderyka Chopina"
+  }
+ },
+ "items": [
+  {
+   "name": "Basecamp by Xior Warsaw Wenedów",
+   "type": "residence",
+   "rating": 5,
+   "reviews": 167,
+   "phone": "+48 603 093 263",
+   "address": "Wenedów 3, 00-223 Warszawa",
+   "placeId": "ChIJWSApCArNHkcREa5QWlZ-ai0",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Xior Warsaw Wolska",
+   "type": "residence",
+   "rating": 4.8,
+   "reviews": 45,
+   "phone": "+48 603 614 036",
+   "address": "Wolska 171, 01-258 Warszawa",
+   "placeId": "ChIJ09Q64LLLHkcRWtimV0XTOT0",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "StudentSpace",
+   "type": "residence",
+   "rating": 4.8,
+   "reviews": 39,
+   "phone": "+48 888 560 602",
+   "address": "Wołoska 18, 02-675 Warszawa",
+   "placeId": "ChIJ-bXaTQAzGUcRC3ETQOsJJfE",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Studio Campus",
+   "type": "residence",
+   "rating": 4.7,
+   "reviews": 61,
+   "phone": "+48 512 269 271",
+   "address": "Ochocka 2D, 02-495 Warszawa",
+   "placeId": "ChIJhTmFlac1GUcRlDiYRicuf88",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "ZEITRAUM Solec",
+   "type": "residence",
+   "rating": 4.5,
+   "reviews": 283,
+   "phone": "+48 798 822 906",
+   "address": "Solec 22, 00-410 Warszawa",
+   "placeId": "ChIJU0NurpbNHkcRwSg0s3wMhik",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Student Depot Warszawa Wilanowska",
+   "type": "residence",
+   "rating": 4.2,
+   "reviews": 474,
+   "phone": "+48 517 107 817",
+   "address": "Zygmunta Modzelewskiego 54b, 02-679 Warszawa",
+   "placeId": "ChIJIwqSXS0zGUcRgQHkNWgt9dw",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Student Depot Warszawa (Suwak)",
+   "type": "residence",
+   "rating": 4.1,
+   "reviews": 270,
+   "phone": "+48 721 556 086",
+   "address": "Suwak 13, 02-676 Warszawa",
+   "placeId": "ChIJAUOgioYzGUcRzzyB5E4iKuI",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Student House (Domaniewska)",
+   "type": "residence",
+   "rating": 4,
+   "reviews": 59,
+   "phone": "+48 534 555 453",
+   "address": "Domaniewska 12, 02-672 Warszawa",
+   "placeId": "ChIJp7BznTAzGUcRiS9K7tM3248",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "SHED Warsaw – Sky Living",
+   "type": "residence",
+   "rating": 3.7,
+   "reviews": 74,
+   "phone": "+48 609 117 788",
+   "address": "Żwirki i Wigury 31, 02-091 Warszawa",
+   "placeId": "ChIJc7f_dcIzGUcRi2B9giJdw0I",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Student House (Kazimierzowska)",
+   "type": "residence",
+   "rating": 3.5,
+   "reviews": 170,
+   "phone": "+48 534 555 453",
+   "address": "Kazimierzowska 11, 02-589 Warszawa",
+   "placeId": "ChIJWYqjogfJHkcRzI461VkyVsg",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "EasyRent Erasmus Accommodation",
+   "type": "agency",
+   "rating": 4.8,
+   "reviews": 22,
+   "phone": "+48 790 555 175",
+   "address": "plac Europejski 3/87, 00-844 Warszawa",
+   "placeId": "ChIJ_eorXIPMHkcRGI8QIMu0bRE",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "WawaRoom & RoomFinder",
+   "type": "agency",
+   "rating": 4.1,
+   "reviews": 59,
+   "phone": null,
+   "address": "Al. Jana Pawła II 11, 00-823 Warszawa",
+   "placeId": "ChIJP1FhF4zNHkcRHxS-HFbpNCQ",
+   "who": {
+    "en": "Any student",
+    "pl": "Każdy student"
+   }
+  },
+  {
+   "name": "Dziekanka (Chopin University of Music)",
+   "type": "dorm",
+   "rating": 4.6,
+   "reviews": 298,
+   "phone": "+48 22 826 51 94",
+   "address": "Krakowskie Przedmieście 58/60, 00-322 Warszawa",
+   "placeId": "ChIJrcEdHWfMHkcR_dJ-Ji8RPTE",
+   "who": {
+    "en": "Chopin University of Music students (guests for short stays)",
+    "pl": "Studenci Uniwersytetu Muzycznego Fryderyka Chopina (goście na krótko)"
+   },
+   "university": "chopin"
+  },
+  {
+   "name": "Dormitory No. 4 University of Warsaw",
+   "type": "dorm",
+   "rating": 4.4,
+   "reviews": 165,
+   "phone": "+48 22 554 92 00",
+   "address": "Ludwika Zamenhofa 10A, 00-187 Warszawa",
+   "placeId": "ChIJUeSrwXnMHkcRwvWPEkzJ-3c",
+   "who": {
+    "en": "University of Warsaw students",
+    "pl": "Studenci Uniwersytetu Warszawskiego"
+   },
+   "university": "uw"
+  },
+  {
+   "name": "Riviera (Warsaw Univ. of Technology)",
+   "type": "dorm",
+   "rating": 4.3,
+   "reviews": 246,
+   "phone": "+48 22 234 98 81",
+   "address": "Ludwika Waryńskiego 12, 00-631 Warszawa",
+   "placeId": "ChIJhzdbxufMHkcR5qKD4Ngy1s4",
+   "who": {
+    "en": "Warsaw University of Technology students",
+    "pl": "Studenci Politechniki Warszawskiej"
+   },
+   "university": "pw"
+  },
+  {
+   "name": "Sabinki (SGH)",
+   "type": "dorm",
+   "rating": 4.1,
+   "reviews": 248,
+   "phone": "+48 22 564 66 00",
+   "address": "al. Niepodległości 147, 02-555 Warszawa",
+   "placeId": "ChIJFWHmg9rMHkcRtpRKhRlE5b0",
+   "who": {
+    "en": "SGH Warsaw School of Economics students",
+    "pl": "Studenci SGH"
+   },
+   "university": "sgh"
+  },
+  {
+   "name": "Dormitory No. 1 University of Warsaw",
+   "type": "dorm",
+   "rating": 4.1,
+   "reviews": 24,
+   "phone": "+48 22 668 63 07",
+   "address": "Żwirki i Wigury 97/99, 02-089 Warszawa",
+   "placeId": "ChIJQTOJSZnNHkcRJedR4EDA8f4",
+   "who": {
+    "en": "University of Warsaw students",
+    "pl": "Studenci Uniwersytetu Warszawskiego"
+   },
+   "university": "uw"
+  },
+  {
+   "name": "Dormitory No. 2 University of Warsaw",
+   "type": "dorm",
+   "rating": 3.8,
+   "reviews": 441,
+   "phone": "+48 22 822 24 07",
+   "address": "Żwirki i Wigury 95, 02-089 Warszawa",
+   "placeId": "ChIJt33qDrnMHkcR74PU8Bvgpeg",
+   "who": {
+    "en": "University of Warsaw students",
+    "pl": "Studenci Uniwersytetu Warszawskiego"
+   },
+   "university": "uw"
+  },
+  {
+   "name": "Pineska-Tulipan (Warsaw Univ. of Technology)",
+   "type": "dorm",
+   "rating": 3.8,
+   "reviews": 220,
+   "phone": "+48 22 234 42 01",
+   "address": "Uniwersytecka 5, 02-036 Warszawa",
+   "placeId": "ChIJY7gDqb3MHkcRGos4RHMkZkM",
+   "who": {
+    "en": "Warsaw University of Technology students",
+    "pl": "Studenci Politechniki Warszawskiej"
+   },
+   "university": "pw"
+  },
+  {
+   "name": "Grosik, Dormitory No. 3 SGH",
+   "type": "dorm",
+   "rating": 3.8,
+   "reviews": 76,
+   "phone": "+48 22 564 80 00",
+   "address": "Madalińskiego 31/33, 02-544 Warszawa",
+   "placeId": "ChIJPb_gwtnMHkcRp04y3zmDVWY",
+   "who": {
+    "en": "SGH Warsaw School of Economics students",
+    "pl": "Studenci SGH"
+   },
+   "university": "sgh"
+  },
+  {
+   "name": "Alcatraz (Warsaw Univ. of Technology)",
+   "type": "dorm",
+   "rating": 3.4,
+   "reviews": 604,
+   "phone": "+48 22 234 44 16",
+   "address": "Akademicka 5, 02-038 Warszawa",
+   "placeId": "ChIJsXykA73MHkcREoyJCa0ZHi8",
+   "who": {
+    "en": "Warsaw University of Technology students",
+    "pl": "Studenci Politechniki Warszawskiej"
+   },
+   "university": "pw"
+  }
+ ]
+}
