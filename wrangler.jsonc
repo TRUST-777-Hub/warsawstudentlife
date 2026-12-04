@@ -1,0 +1,25 @@
+{
+  // Cloudflare Worker config for warsawstudentlife.com
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "warsawstudentlife",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+
+  // The built site (Vite output) is served as static assets.
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // The Worker runs first so it can redirect www, add security headers and answer /api/*
+    "run_worker_first": true
+  },
+
+  // Attach the domain you bought. Cloudflare creates the DNS records for you.
+  "routes": [
+    { "pattern": "warsawstudentlife.com", "custom_domain": true },
+    { "pattern": "www.warsawstudentlife.com", "custom_domain": true }
+  ],
+
+  // Turn on logs in the dashboard (free).
+  "observability": { "enabled": true }
+}
