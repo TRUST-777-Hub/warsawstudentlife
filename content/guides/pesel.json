@@ -1,0 +1,172 @@
+{
+  "slug": "pesel",
+  "topic": "documents",
+  "image": "ebus",
+  "lastChecked": "2026-12-04",
+  "related": [
+    "residence-card",
+    "nfz"
+  ],
+  "sources": {
+    "gov": {
+      "name": "gov.pl: Get a PESEL, service for foreigners",
+      "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en"
+    },
+    "waw": {
+      "name": "Warsaw 19115: PESEL for non-EU foreigners",
+      "url": "https://warszawa19115.pl/en/-/assigning-a-pesel-number-at-the-request-of-a-foreigner-who-is-not-a-citizen-of-an-eu-efta-member-state-or-uk-country-or-a-member-of-their-family"
+    },
+    "pz": {
+      "name": "gov.pl: Profil Zaufany",
+      "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany"
+    },
+    "card": {
+      "name": "Study in Poland: student card",
+      "url": "https://study.gov.pl/student-card"
+    }
+  },
+  "en": {
+    "title": "How to get a PESEL number in Warsaw as an international student (2026)",
+    "h1": "How to get a PESEL number in Warsaw",
+    "description": "Two ways for international students to get a PESEL number in Warsaw: automatically when registering residence, or by application at a city office. Free of charge.",
+    "summary": "PESEL is the Polish identification number used by public services. You get it in one of two ways: automatically when you register your residence, or by applying at a city office when an office needs your PESEL.",
+    "glance": [
+      [
+        "Cost",
+        "Free",
+        "gov"
+      ],
+      [
+        "Where",
+        "Any municipal office, in person (for non-EU citizens)",
+        "gov"
+      ],
+      [
+        "Automatic route",
+        "Registering your residence for a stay of over 30 days",
+        "gov"
+      ],
+      [
+        "Why it helps",
+        "Needed for the mObywatel digital student card and for a Trusted Profile",
+        "card"
+      ]
+    ],
+    "who": "Use the application route if you cannot register your residence but an office needs your PESEL. Citizens of countries outside the EU, EFTA and the UK must submit the application in person.",
+    "steps": [
+      {
+        "title": "Check if you get it automatically",
+        "body": "If you register your residence in Poland for a stay of over 30 days, you receive a PESEL automatically. If that is not possible for you, continue with the steps below.",
+        "src": [
+          "gov"
+        ]
+      },
+      {
+        "title": "Ask for the legal basis",
+        "body": "In the application you must state the legal basis that requires you to have a PESEL. If an office such as ZUS or the tax office asks for your PESEL, ask them to give you that legal basis.",
+        "src": [
+          "gov"
+        ]
+      },
+      {
+        "title": "Fill in the application form",
+        "body": "Download the form (in Polish) from gov.pl and fill it in at home, or pick it up at the office. Sign it by hand.",
+        "src": [
+          "gov"
+        ]
+      },
+      {
+        "title": "Submit it at a city office",
+        "body": "Bring the form and your passport to any municipal office. In Warsaw, the city's 19115 page explains where and how to apply.",
+        "src": [
+          "gov",
+          "waw"
+        ]
+      },
+      {
+        "title": "Collect the notice",
+        "body": "The official accepts your application straight away. If there are grounds to assign a PESEL, you collect the notice of assignment at the same office.",
+        "src": [
+          "gov"
+        ]
+      }
+    ],
+    "tips": [
+      "Your name must match the PESEL register letter for letter, or a Trusted Profile cannot be confirmed later.",
+      "With a PESEL, your digital student card can live in the mObywatel app."
+    ],
+    "short": "PESEL number"
+  },
+  "pl": {
+    "title": "Jak uzyskać numer PESEL w Warszawie jako student zagraniczny (2026)",
+    "h1": "Jak uzyskać numer PESEL w Warszawie",
+    "description": "Dwa sposoby na numer PESEL dla studentów zagranicznych w Warszawie: automatycznie przy meldunku lub na wniosek w urzędzie gminy. Bezpłatnie.",
+    "summary": "PESEL to polski numer identyfikacyjny używany przez urzędy i usługi publiczne. Otrzymasz go na dwa sposoby: automatycznie przy zameldowaniu albo na wniosek w urzędzie, gdy jakiś urząd wymaga od Ciebie numeru PESEL.",
+    "glance": [
+      [
+        "Koszt",
+        "Bezpłatnie",
+        "gov"
+      ],
+      [
+        "Gdzie",
+        "Dowolny urząd gminy, osobiście (obywatele spoza UE)",
+        "gov"
+      ],
+      [
+        "Droga automatyczna",
+        "Zameldowanie na pobyt dłuższy niż 30 dni",
+        "gov"
+      ],
+      [
+        "Do czego się przydaje",
+        "Do cyfrowej legitymacji w mObywatelu i do Profilu Zaufanego",
+        "card"
+      ]
+    ],
+    "who": "Złóż wniosek, jeśli nie możesz się zameldować, a urząd wymaga od Ciebie numeru PESEL. Obywatele państw spoza UE, EFTA i Wielkiej Brytanii składają wniosek osobiście.",
+    "steps": [
+      {
+        "title": "Sprawdź, czy dostaniesz go automatycznie",
+        "body": "Jeśli zameldujesz się w Polsce na pobyt dłuższy niż 30 dni, numer PESEL zostanie nadany automatycznie. Jeśli to niemożliwe, przejdź do kolejnych kroków.",
+        "src": [
+          "gov"
+        ]
+      },
+      {
+        "title": "Poproś o podstawę prawną",
+        "body": "We wniosku musisz wskazać podstawę prawną, z której wynika obowiązek posiadania numeru PESEL. Jeśli PESEL jest potrzebny np. w ZUS lub urzędzie skarbowym, poproś ten urząd o podanie podstawy prawnej.",
+        "src": [
+          "gov"
+        ]
+      },
+      {
+        "title": "Wypełnij wniosek",
+        "body": "Pobierz formularz ze strony gov.pl i wypełnij go w domu albo weź go w urzędzie. Podpisz go odręcznie.",
+        "src": [
+          "gov"
+        ]
+      },
+      {
+        "title": "Złóż wniosek w urzędzie",
+        "body": "Przyjdź z wnioskiem i paszportem do dowolnego urzędu gminy. Dla Warszawy szczegóły, gdzie i jak złożyć wniosek, znajdziesz na stronie 19115.",
+        "src": [
+          "gov",
+          "waw"
+        ]
+      },
+      {
+        "title": "Odbierz powiadomienie",
+        "body": "Urzędnik od razu przyjmie wniosek. Jeśli są podstawy do nadania numeru PESEL, powiadomienie o nadaniu odbierzesz w tym samym urzędzie.",
+        "src": [
+          "gov"
+        ]
+      }
+    ],
+    "tips": [
+      "Imię i nazwisko muszą zgadzać się z rejestrem PESEL co do litery, inaczej Profil Zaufany nie zostanie potwierdzony.",
+      "Z numerem PESEL Twoja legitymacja studencka może być w aplikacji mObywatel."
+    ],
+    "short": "Numer PESEL"
+  }
+}

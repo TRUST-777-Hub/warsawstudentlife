@@ -1,0 +1,11 @@
+{
+  "group":      {"w": 1600, "h": 1066, "en": "Five smiling students with backpacks outside a university building", "pl": "Pięcioro uśmiechniętych studentów z plecakami przed budynkiem uczelni"},
+  "pkin":       {"w": 1066, "h": 1600, "en": "The Palace of Culture and Science in Warsaw with a yellow tram", "pl": "Pałac Kultury i Nauki w Warszawie i żółty tramwaj"},
+  "steps":      {"w": 1600, "h": 1066, "en": "Three students reading notes on campus steps", "pl": "Troje studentów czyta notatki na schodach kampusu"},
+  "ebus":       {"w": 1599, "h": 1066, "en": "A student boarding an electric city bus in central Warsaw", "pl": "Osoba wsiada do elektrycznego autobusu w centrum Warszawy"},
+  "bench":      {"w": 1600, "h": 1066, "en": "Three students laughing on a bench under blossoming trees", "pl": "Troje studentów śmieje się na ławce pod kwitnącymi drzewami"},
+  "metro":      {"w": 1066, "h": 1600, "en": "Nowy Świat-Uniwersytet metro station gates in Warsaw", "pl": "Bramki stacji metra Nowy Świat-Uniwersytet w Warszawie"},
+  "benchclose": {"w": 1600, "h": 1066, "en": "Students talking over their notes outdoors", "pl": "Studenci rozmawiają nad notatkami na świeżym powietrzu"},
+  "library":    {"w": 1600, "h": 1066, "en": "Students and a lecturer talking in a library", "pl": "Studenci i wykładowca rozmawiają w bibliotece"},
+  "flags":      {"w": 1600, "h": 1066, "en": "Polish flags on a city street", "pl": "Polskie flagi na ulicy miasta"}
+}

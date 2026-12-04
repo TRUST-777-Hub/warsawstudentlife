@@ -1,12 +1,13 @@
 {
   "name": "warsawstudentlife",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "Warsaw Student Life: clear, sourced guidance for international students in Warsaw. By TRUST777.",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "generate": "node scripts/generate.mjs",
+    "dev": "node scripts/generate.mjs && vite",
+    "build": "node scripts/generate.mjs && vite build && node scripts/sitemap.mjs",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy"
   },

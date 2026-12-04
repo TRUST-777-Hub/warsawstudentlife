@@ -1,0 +1,193 @@
+[
+  {
+    "slug": "documents",
+    "icon": "id",
+    "image": "metro",
+    "guides": [
+      "pesel",
+      "residence-card"
+    ],
+    "en": {
+      "name": "Documents",
+      "title": "Official documents for international students in Warsaw",
+      "description": "PESEL number, Trusted Profile (Profil Zaufany) and the residence card (TRC): what each one is and how to get it in Warsaw.",
+      "intro": "The three documents most international students deal with first: your PESEL number, your Trusted Profile and your residence card.",
+      "links": [
+        {
+          "title": "Get a PESEL: service for foreigners",
+          "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
+          "site": "gov.pl"
+        },
+        {
+          "title": "Profil Zaufany (Trusted Profile)",
+          "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany",
+          "site": "gov.pl"
+        },
+        {
+          "title": "About the MOS system",
+          "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
+          "site": "gov.pl, Office for Foreigners"
+        }
+      ],
+      "tagline": "PESEL, Trusted Profile, residence card"
+    },
+    "pl": {
+      "name": "Dokumenty",
+      "title": "Dokumenty urzędowe dla studentów zagranicznych w Warszawie",
+      "description": "Numer PESEL, Profil Zaufany i karta pobytu: czym są i jak je uzyskać w Warszawie.",
+      "intro": "Trzy dokumenty, którymi większość studentów zagranicznych zajmuje się na początku: numer PESEL, Profil Zaufany i karta pobytu.",
+      "links": [
+        {
+          "title": "Numer PESEL dla cudzoziemców",
+          "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
+          "site": "gov.pl"
+        },
+        {
+          "title": "Profil Zaufany",
+          "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany",
+          "site": "gov.pl"
+        },
+        {
+          "title": "Informacje o systemie MOS",
+          "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
+          "site": "gov.pl, Urząd do Spraw Cudzoziemców"
+        }
+      ],
+      "tagline": "PESEL, Profil Zaufany, karta pobytu"
+    }
+  },
+  {
+    "slug": "health",
+    "icon": "heart",
+    "image": "bench",
+    "guides": [
+      "nfz"
+    ],
+    "en": {
+      "name": "Health",
+      "title": "Health insurance and NFZ for international students",
+      "description": "How public health insurance (NFZ) works for international students in Warsaw, what it costs and how to sign up.",
+      "intro": "Students from outside the EU can join Poland's public health system through NFZ. Students from the EU usually use their European Health Insurance Card.",
+      "links": [
+        {
+          "title": "Health insurance for students",
+          "url": "https://study.gov.pl/health-insurance",
+          "site": "study.gov.pl"
+        },
+        {
+          "title": "Voluntary health insurance, step by step",
+          "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie",
+          "site": "nfz.gov.pl"
+        }
+      ],
+      "tagline": "NFZ public health insurance"
+    },
+    "pl": {
+      "name": "Zdrowie",
+      "title": "Ubezpieczenie zdrowotne i NFZ dla studentów zagranicznych",
+      "description": "Jak działa publiczne ubezpieczenie zdrowotne (NFZ) dla studentów zagranicznych w Warszawie, ile kosztuje i jak je uzyskać.",
+      "intro": "Studenci spoza UE mogą korzystać z publicznej opieki zdrowotnej dzięki umowie z NFZ. Studenci z UE zwykle korzystają z Europejskiej Karty Ubezpieczenia Zdrowotnego.",
+      "links": [
+        {
+          "title": "Ubezpieczenie zdrowotne dla studentów",
+          "url": "https://study.gov.pl/health-insurance",
+          "site": "study.gov.pl"
+        },
+        {
+          "title": "Dobrowolne ubezpieczenie zdrowotne krok po kroku",
+          "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie",
+          "site": "nfz.gov.pl"
+        }
+      ],
+      "tagline": "Publiczne ubezpieczenie NFZ"
+    }
+  },
+  {
+    "slug": "scholarships",
+    "icon": "cap",
+    "image": "library",
+    "guides": [],
+    "en": {
+      "name": "Scholarships",
+      "title": "Scholarships in Poland for international students",
+      "description": "Where to search for scholarships and grants in Poland, and the official information for international students.",
+      "intro": "Start with a scholarship search engine, then check the government programmes for international students.",
+      "links": [
+        {
+          "title": "Scholarship search engine",
+          "url": "https://www.mojestypendium.pl/",
+          "site": "mojestypendium.pl"
+        },
+        {
+          "title": "Study in Poland: official information",
+          "url": "https://study.gov.pl/",
+          "site": "study.gov.pl"
+        }
+      ],
+      "tagline": "Where to search for funding"
+    },
+    "pl": {
+      "name": "Stypendia",
+      "title": "Stypendia w Polsce dla studentów zagranicznych",
+      "description": "Gdzie szukać stypendiów i grantów w Polsce oraz oficjalne informacje dla studentów zagranicznych.",
+      "intro": "Zacznij od wyszukiwarki stypendiów, a potem sprawdź programy rządowe dla studentów zagranicznych.",
+      "links": [
+        {
+          "title": "Wyszukiwarka stypendiów",
+          "url": "https://www.mojestypendium.pl/",
+          "site": "mojestypendium.pl"
+        },
+        {
+          "title": "Study in Poland: oficjalne informacje",
+          "url": "https://study.gov.pl/",
+          "site": "study.gov.pl"
+        }
+      ],
+      "tagline": "Gdzie szukać stypendiów"
+    }
+  },
+  {
+    "slug": "free-help",
+    "icon": "help",
+    "image": "benchclose",
+    "guides": [],
+    "en": {
+      "name": "Free help",
+      "title": "Free help and advice for foreigners in Warsaw",
+      "description": "Organisations in Warsaw that give foreigners free consultations and support on legal and everyday matters.",
+      "intro": "Stuck with a document, a landlord or an office? These organisations in Warsaw offer free advice to foreigners.",
+      "links": [
+        {
+          "title": "Help Center for Foreigners",
+          "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
+          "site": "Ocalenie Foundation"
+        },
+        {
+          "title": "Warsaw Multicultural Centre",
+          "url": "https://warszawa19115.pl/en/-/warszawskie-centrum-wielokulturowe",
+          "site": "warszawa19115.pl"
+        }
+      ],
+      "tagline": "Free advice for foreigners"
+    },
+    "pl": {
+      "name": "Bezpłatna pomoc",
+      "title": "Bezpłatna pomoc i porady dla cudzoziemców w Warszawie",
+      "description": "Organizacje w Warszawie, które oferują cudzoziemcom bezpłatne konsultacje i wsparcie w sprawach prawnych i codziennych.",
+      "intro": "Problem z dokumentem, wynajmującym albo urzędem? Te organizacje w Warszawie udzielają cudzoziemcom bezpłatnych porad.",
+      "links": [
+        {
+          "title": "Centrum Pomocy Cudzoziemcom",
+          "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
+          "site": "Fundacja Ocalenie"
+        },
+        {
+          "title": "Warszawskie Centrum Wielokulturowe",
+          "url": "https://warszawa19115.pl/en/-/warszawskie-centrum-wielokulturowe",
+          "site": "warszawa19115.pl"
+        }
+      ],
+      "tagline": "Bezpłatne porady dla cudzoziemców"
+    }
+  }
+]

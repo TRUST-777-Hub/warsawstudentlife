@@ -1,0 +1,190 @@
+{
+  "slug": "residence-card",
+  "topic": "documents",
+  "image": "pkin",
+  "lastChecked": "2026-12-04",
+  "related": [
+    "pesel",
+    "nfz"
+  ],
+  "sources": {
+    "mos": {
+      "name": "gov.pl, Office for Foreigners: Basic information about the MOS system",
+      "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system"
+    },
+    "qa": {
+      "name": "gov.pl, Office for Foreigners: MOS questions and answers",
+      "url": "https://www.gov.pl/web/udsc-en/mos-QA"
+    },
+    "pz": {
+      "name": "gov.pl: Profil Zaufany",
+      "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany"
+    }
+  },
+  "en": {
+    "title": "Residence card (TRC) for studies in Warsaw: how to apply online in MOS (2026)",
+    "h1": "How to apply for a residence card for studies",
+    "description": "Since 27 April 2026, a temporary residence permit for studies is applied for online in the MOS portal. Fees, documents, the university step and what happens after you send it.",
+    "summary": "A temporary residence permit (and the residence card that comes with it) lets you stay in Poland for your studies. Since 27 April 2026, the application is made only online, in the MOS portal, and paper applications are no longer examined.",
+    "glance": [
+      [
+        "Where",
+        "Online only, in the MOS portal (since 27 April 2026)",
+        "mos"
+      ],
+      [
+        "You need",
+        "A Trusted Profile (Profil Zaufany) to log in",
+        "qa"
+      ],
+      [
+        "Cost",
+        "Stamp duty of 340 to 640 PLN depending on the permit type, plus 100 PLN for the card",
+        "mos"
+      ],
+      [
+        "When",
+        "Before your current legal stay ends, not on the last day",
+        "mos"
+      ]
+    ],
+    "who": "For students from outside the EU who want to stay in Poland longer than their visa allows. Renewing or replacing an existing residence card is still done on paper.",
+    "steps": [
+      {
+        "title": "Get a Trusted Profile first",
+        "body": "You log in to MOS through login.gov.pl, and a MOS account holder must have a Trusted Profile (Profil Zaufany). Old MOS accounts were deleted, so everyone creates a new one. Never share your login details, even with someone who is helping you.",
+        "src": [
+          "qa",
+          "pz"
+        ]
+      },
+      {
+        "title": "Create your account and start the form",
+        "body": "Go to <a href=\"https://www.mos.cudzoziemcy.gov.pl/en/\" rel=\"noopener\">mos.cudzoziemcy.gov.pl</a>, click Log in, confirm your identity, then fill in the registration form. An activation link is sent to your e-mail. A saved draft can be continued within 45 days of your last change.",
+        "src": [
+          "qa"
+        ]
+      },
+      {
+        "title": "Ask your university to sign its part",
+        "body": "In the form you enter your university's e-mail address. MOS sends the university a link to its attachment, valid for 30 days. You cannot send the application until the university signs it, and this can take a long time, so start early.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      },
+      {
+        "title": "Upload your documents",
+        "body": "You need a photo taken in the last 6 months (35x45 mm, JPG at least 684x883 px, up to 2.5 MB), a scan of every page of your passport, and proof that you paid the stamp duty and the 100 PLN card fee. Other files can be up to 10 MB each, 50 MB in total.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      },
+      {
+        "title": "Sign and send",
+        "body": "Sign the application electronically with your Trusted Profile, a qualified electronic signature or a personal signature. After sending, you cannot edit it. Download the PDF and the Official Confirmation of Receipt (UPO). No e-mail confirmation is sent, and no stamp is put in your passport.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      },
+      {
+        "title": "Wait for the office to invite you",
+        "body": "The voivodeship office reviews your case and then asks you to come in person to give fingerprints and a signature sample and to show your original passport. MOS has no booking calendar: the office sets the date. The decision is sent by post to the address you gave.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      }
+    ],
+    "tips": [
+      "Do not wait until the last day of your legal stay. If MOS is down on that day, you have 3 working days after it comes back.",
+      "Changes of address or purpose of stay, and appeals, are sent outside MOS: by letter or e-Doręczenia to the voivode."
+    ],
+    "short": "Residence card"
+  },
+  "pl": {
+    "title": "Karta pobytu na studia w Warszawie: jak złożyć wniosek online w MOS (2026)",
+    "h1": "Jak złożyć wniosek o kartę pobytu na studia",
+    "description": "Od 27 kwietnia 2026 r. wniosek o zezwolenie na pobyt czasowy w celu studiów składa się wyłącznie online w portalu MOS. Opłaty, dokumenty, rola uczelni i co dzieje się po wysłaniu.",
+    "summary": "Zezwolenie na pobyt czasowy (i wydawana z nim karta pobytu) pozwala zostać w Polsce na czas studiów. Od 27 kwietnia 2026 r. wniosek składa się tylko elektronicznie w portalu MOS, a wnioski papierowe nie są rozpatrywane.",
+    "glance": [
+      [
+        "Gdzie",
+        "Tylko online, w portalu MOS (od 27 kwietnia 2026 r.)",
+        "mos"
+      ],
+      [
+        "Potrzebujesz",
+        "Profilu Zaufanego, aby się zalogować",
+        "qa"
+      ],
+      [
+        "Koszt",
+        "Opłata skarbowa od 340 do 640 zł zależnie od rodzaju zezwolenia oraz 100 zł za kartę",
+        "mos"
+      ],
+      [
+        "Kiedy",
+        "Przed końcem obecnego legalnego pobytu, nie w ostatnim dniu",
+        "mos"
+      ]
+    ],
+    "who": "Dla studentów spoza UE, którzy chcą zostać w Polsce dłużej, niż pozwala wiza. Wymiana lub wydanie nowej karty pobytu nadal odbywa się w formie papierowej.",
+    "steps": [
+      {
+        "title": "Najpierw załóż Profil Zaufany",
+        "body": "Do MOS logujesz się przez login.gov.pl, a właściciel konta w MOS musi mieć Profil Zaufany. Stare konta w MOS zostały usunięte, więc każdy zakłada nowe. Nigdy nie udostępniaj danych logowania, nawet osobie, która Ci pomaga.",
+        "src": [
+          "qa",
+          "pz"
+        ]
+      },
+      {
+        "title": "Załóż konto i rozpocznij wniosek",
+        "body": "Wejdź na <a href=\"https://www.mos.cudzoziemcy.gov.pl/\" rel=\"noopener\">mos.cudzoziemcy.gov.pl</a>, kliknij Zaloguj, potwierdź tożsamość i wypełnij formularz rejestracyjny. Link aktywacyjny przyjdzie na Twój e-mail. Zapisany wniosek możesz dokończyć w ciągu 45 dni od ostatniej zmiany.",
+        "src": [
+          "qa"
+        ]
+      },
+      {
+        "title": "Poproś uczelnię o podpisanie załącznika",
+        "body": "We wniosku wpisujesz adres e-mail uczelni. MOS wyśle uczelni link do załącznika, ważny 30 dni. Nie wyślesz wniosku, dopóki uczelnia go nie podpisze, a to może potrwać, więc zacznij wcześnie.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      },
+      {
+        "title": "Dodaj dokumenty",
+        "body": "Potrzebujesz zdjęcia zrobionego w ciągu ostatnich 6 miesięcy (35x45 mm, JPG co najmniej 684x883 px, do 2,5 MB), skanu wszystkich stron paszportu oraz potwierdzenia opłaty skarbowej i opłaty 100 zł za kartę. Pozostałe pliki mogą mieć do 10 MB każdy, łącznie 50 MB.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      },
+      {
+        "title": "Podpisz i wyślij",
+        "body": "Podpisz wniosek elektronicznie: Profilem Zaufanym, kwalifikowanym podpisem elektronicznym albo podpisem osobistym. Po wysłaniu nie można go zmienić. Pobierz PDF i Urzędowe Poświadczenie Odbioru (UPO). Nie dostaniesz potwierdzenia e-mailem, a w paszporcie nie pojawi się stempel.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      },
+      {
+        "title": "Poczekaj na wezwanie z urzędu",
+        "body": "Urząd wojewódzki sprawdzi wniosek, a potem wezwie Cię osobiście, aby pobrać odciski palców i wzór podpisu oraz zobaczyć oryginał paszportu. W MOS nie ma kalendarza rezerwacji: termin wyznacza urząd. Decyzja przyjdzie pocztą na podany adres.",
+        "src": [
+          "mos",
+          "qa"
+        ]
+      }
+    ],
+    "tips": [
+      "Nie czekaj do ostatniego dnia legalnego pobytu. Jeśli MOS nie działa tego dnia, masz 3 dni robocze od przywrócenia systemu.",
+      "Zmiany adresu lub celu pobytu oraz odwołania składa się poza MOS: listownie lub przez e-Doręczenia do wojewody."
+    ],
+    "short": "Karta pobytu"
+  }
+}

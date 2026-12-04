@@ -1,0 +1,200 @@
+{
+  "slug": "nfz",
+  "topic": "health",
+  "image": "bench",
+  "lastChecked": "2026-12-04",
+  "related": [
+    "residence-card",
+    "pesel"
+  ],
+  "sources": {
+    "nfz": {
+      "name": "NFZ: voluntary health insurance, step by step",
+      "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie"
+    },
+    "moh": {
+      "name": "Ministry of Health: voluntary insurance",
+      "url": "https://www.gov.pl/web/zdrowie/ubezpiecz-sie-dobrowolnie"
+    },
+    "study": {
+      "name": "Study in Poland: health insurance",
+      "url": "https://study.gov.pl/health-insurance"
+    }
+  },
+  "en": {
+    "title": "NFZ health insurance for international students in Warsaw (2026)",
+    "h1": "NFZ public health insurance for international students",
+    "description": "How non-EU students in Warsaw sign a voluntary NFZ health insurance agreement: who can join, documents, the 55.80 PLN monthly contribution and ZUS payments.",
+    "summary": "If you study in Poland, come from outside the EU and are not insured in any other way, you can join the Polish public health system by signing a voluntary health insurance agreement with NFZ, the National Health Fund.",
+    "glance": [
+      [
+        "Monthly cost for non-EU students",
+        "55.80 PLN",
+        "nfz"
+      ],
+      [
+        "One-off additional fee",
+        "Not charged to foreign students studying in Poland",
+        "nfz"
+      ],
+      [
+        "Family members",
+        "Cannot be added by foreign students",
+        "nfz"
+      ],
+      [
+        "Coverage starts",
+        "On the date in your agreement, never before the day you apply",
+        "nfz"
+      ],
+      [
+        "Students from the EU",
+        "Usually use the European Health Insurance Card (EHIC) instead",
+        "study"
+      ]
+    ],
+    "who": "You can sign the agreement if you live in Poland, you are not insured compulsorily (for example through an employment contract), you are not insured as a family member of someone else, and you are not covered by a health system in an EU or EFTA country.",
+    "steps": [
+      {
+        "title": "Prepare your documents",
+        "body": "<ul><li>Copy of the first page of your passport</li><li>Copy of your current student visa or residence card (both sides)</li><li>Certificate of student status from your university, issued no more than 30 days earlier</li><li>Copy of proof of where you live in Poland, such as a dormitory certificate or rental agreement</li><li>The NFZ application form for voluntary health insurance, in 2 copies, with the statement on page 2</li><li>The ZUS ZZA form (registration for health insurance)</li></ul>",
+        "src": [
+          "nfz"
+        ]
+      },
+      {
+        "title": "Submit the application to NFZ",
+        "body": "Send it to the NFZ regional branch for the place where you live. In Warsaw this is the Mazowiecki branch. NFZ accepts applications in person, by post or through e-Doręczenia.",
+        "src": [
+          "nfz"
+        ]
+      },
+      {
+        "title": "Sign the agreement",
+        "body": "NFZ prepares your agreement and you sign it. Coverage starts on the date in the agreement, but never earlier than the day you submitted your application. Agreements cannot be backdated.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      },
+      {
+        "title": "Register with ZUS",
+        "body": "Submit the ZUS ZZA form to the ZUS branch for your place of residence. The Ministry of Health says to do this within 7 days of signing. ZUS then gives you an individual account number for your payments.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      },
+      {
+        "title": "Pay every month",
+        "body": "Pay <strong>55.80 PLN</strong> to your ZUS account and file a ZUS DRA statement for each month. NFZ says to pay by the 20th of the following month. Some older official guides say the 15th, so paying by the 15th is the safe choice.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      },
+      {
+        "title": "Keep it active, or end it properly",
+        "body": "If you stop paying for one full month, the agreement ends. To end it yourself, write to your NFZ branch with the end date, then deregister in ZUS.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      }
+    ],
+    "tips": [
+      "Keep every payment confirmation. They prove you were insured.",
+      "With NFZ insurance, you use clinics and hospitals that have a contract with NFZ.",
+      "In an emergency, call 112."
+    ],
+    "short": "NFZ health insurance"
+  },
+  "pl": {
+    "title": "Ubezpieczenie NFZ dla studentów zagranicznych w Warszawie (2026)",
+    "h1": "Publiczne ubezpieczenie zdrowotne NFZ dla studentów zagranicznych",
+    "description": "Jak studenci spoza UE w Warszawie zawierają umowę o dobrowolne ubezpieczenie zdrowotne z NFZ: kto może, dokumenty, składka 55,80 zł miesięcznie i płatności do ZUS.",
+    "summary": "Jeśli studiujesz w Polsce, pochodzisz spoza UE i nie masz innego ubezpieczenia, możesz korzystać z publicznej opieki zdrowotnej, zawierając umowę o dobrowolne ubezpieczenie zdrowotne z Narodowym Funduszem Zdrowia (NFZ).",
+    "glance": [
+      [
+        "Miesięczny koszt dla studentów spoza UE",
+        "55,80 zł",
+        "nfz"
+      ],
+      [
+        "Jednorazowa opłata dodatkowa",
+        "Nie dotyczy cudzoziemców studiujących w Polsce",
+        "nfz"
+      ],
+      [
+        "Członkowie rodziny",
+        "Studenci zagraniczni nie mogą ich zgłosić",
+        "nfz"
+      ],
+      [
+        "Początek ubezpieczenia",
+        "Data z umowy, nie wcześniej niż dzień złożenia wniosku",
+        "nfz"
+      ],
+      [
+        "Studenci z UE",
+        "Zwykle korzystają z Europejskiej Karty Ubezpieczenia Zdrowotnego (EKUZ)",
+        "study"
+      ]
+    ],
+    "who": "Umowę możesz zawrzeć, jeśli mieszkasz w Polsce, nie podlegasz obowiązkowemu ubezpieczeniu (na przykład z umowy o pracę), nie jesteś ubezpieczony jako członek rodziny innej osoby i nie jesteś objęty systemem zdrowotnym w państwie UE lub EFTA.",
+    "steps": [
+      {
+        "title": "Przygotuj dokumenty",
+        "body": "<ul><li>Kopia pierwszej strony paszportu</li><li>Kopia aktualnej wizy studenckiej lub karty pobytu (obie strony)</li><li>Zaświadczenie z uczelni o statusie studenta, wydane nie wcześniej niż 30 dni temu</li><li>Kopia dokumentu potwierdzającego miejsce zamieszkania w Polsce, np. zaświadczenie z akademika lub umowa najmu</li><li>Wniosek NFZ o objęcie dobrowolnym ubezpieczeniem zdrowotnym w 2 egzemplarzach, z oświadczeniem na stronie 2</li><li>Formularz ZUS ZZA (zgłoszenie do ubezpieczenia zdrowotnego)</li></ul>",
+        "src": [
+          "nfz"
+        ]
+      },
+      {
+        "title": "Złóż wniosek w NFZ",
+        "body": "Wyślij go do oddziału wojewódzkiego NFZ właściwego dla miejsca zamieszkania. W Warszawie jest to Mazowiecki Oddział Wojewódzki NFZ. Wniosek można złożyć osobiście, pocztą lub przez e-Doręczenia.",
+        "src": [
+          "nfz"
+        ]
+      },
+      {
+        "title": "Podpisz umowę",
+        "body": "NFZ przygotowuje umowę, a Ty ją podpisujesz. Ubezpieczenie zaczyna się w dniu wskazanym w umowie, ale nie wcześniej niż w dniu złożenia wniosku. Umowy nie można zawrzeć wstecz.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      },
+      {
+        "title": "Zgłoś się do ZUS",
+        "body": "Złóż formularz ZUS ZZA w oddziale ZUS właściwym dla miejsca zamieszkania. Według Ministerstwa Zdrowia trzeba to zrobić w ciągu 7 dni od podpisania umowy. ZUS nada Ci indywidualny numer rachunku do wpłat.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      },
+      {
+        "title": "Płać co miesiąc",
+        "body": "Wpłacaj <strong>55,80 zł</strong> na swój rachunek w ZUS i składaj deklarację ZUS DRA za każdy miesiąc. Według NFZ składkę płaci się do 20. dnia następnego miesiąca. Niektóre starsze oficjalne poradniki podają 15. dzień, więc najbezpieczniej płacić do 15.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      },
+      {
+        "title": "Utrzymuj umowę lub zakończ ją prawidłowo",
+        "body": "Jeśli nie zapłacisz przez cały miesiąc, umowa wygasa. Aby ją rozwiązać, złóż pisemny wniosek w oddziale NFZ z datą zakończenia, a potem wyrejestruj się w ZUS.",
+        "src": [
+          "nfz",
+          "moh"
+        ]
+      }
+    ],
+    "tips": [
+      "Zachowuj wszystkie potwierdzenia wpłat. To dowód, że byłeś ubezpieczony.",
+      "Z ubezpieczeniem NFZ korzystasz z przychodni i szpitali, które mają umowę z NFZ.",
+      "W nagłym wypadku dzwoń pod numer 112."
+    ],
+    "short": "Ubezpieczenie NFZ"
+  }
+}

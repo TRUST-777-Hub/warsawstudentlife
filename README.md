@@ -3,28 +3,31 @@
 Clear, sourced guidance for international students in Warsaw. By TRUST777.
 Live at https://warsawstudentlife.com (English) and https://warsawstudentlife.com/pl/ (Polish).
 
-## How it is built
+## How it works
 
-| Part | Tool | Where |
-|---|---|---|
-| Pages | Vite + plain HTML/CSS/JS | `index.html`, `pl/index.html`, `src/styles/` |
-| Design tokens | CSS variables | `src/styles/tokens.css` |
-| Server code | Cloudflare Worker | `src/worker.js` |
-| Hosting + domain | Cloudflare Workers static assets, Git-connected | `wrangler.jsonc` |
-| SEO basics | robots, sitemap with hreflang, canonical, JSON-LD | `public/` and page `<head>` |
-
-## Commands (Windows PowerShell)
-
-```powershell
-npm install --force   # install (always --force on this PC, Smart App Control)
-npm run dev           # local preview at http://localhost:5173
-npm run build         # build the site into dist/
+```
+content/*.json  ->  scripts/generate.mjs  ->  pages/*.html  ->  vite build  ->  dist/  ->  Cloudflare Worker
 ```
 
-Cloudflare builds and deploys automatically on every `git push` to `main`.
+- `content/site.json`: site name, menu order and every button or label, in English and Polish.
+- `content/topics.json`: the four top tabs (Documents, Health, Scholarships, Free help) and their official links.
+- `content/guides/*.json`: one file per step-by-step guide. Every step lists its sources, and `lastChecked` shows on the page.
+- `content/images.json`: photo sizes and alt text (English and Polish). Photos live in `public/img/`.
+- `src/`: the Worker (`worker.js`), styles and the small script for the slider and phone menu.
+- `pages/` and `dist/` are generated. Never edit them by hand; they are not in Git.
 
-## Content rules
+## Commands (PowerShell)
 
-- Every legal or health fact links to an official source and shows a "last checked" date.
-- No personal data about the author anywhere in the site, metadata or commits.
-- No emojis or placeholder text on the live site.
+```
+npm install --force     # once, or after package.json changes
+npm run build           # generate pages + build dist/ + sitemap.xml
+npm run preview         # build, then run the real Worker locally at http://localhost:8787
+```
+
+Cloudflare builds and deploys automatically after every `git push` to `main`.
+
+## Adding a guide
+
+1. Copy `content/guides/pesel.json` to a new file and change the text in both `en` and `pl`.
+2. Add its slug to the right topic's `guides` list in `content/topics.json`.
+3. Every fact needs a source in `sources`, and update `lastChecked` when you check them.
