@@ -352,5 +352,6 @@
     "soundOn": "Dźwięk włączony",
     "soundOff": "Dźwięk wyłączony"
   },
-  "analyticsToken": ""
+  "analyticsToken": "",
+  "turnstileSiteKey": "0x4AAAAAAGhasoLm2l3qMJiY"
 }

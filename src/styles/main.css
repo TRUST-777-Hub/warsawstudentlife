@@ -608,3 +608,63 @@ html { scroll-padding-top: 100px; }
 .sound-toggle:hover { background: var(--tile-green); }
 .sound-toggle.muted { color: var(--muted); background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
 .sound-toggle.muted .wave { opacity: 0; }
+
+/* ---------- community: tips, events, rent prices, admin ---------- */
+.cm { padding-block: 28px 56px; }
+.cm-msg { color: var(--muted); font-weight: 600; padding: 18px 0; }
+.cm-tips { list-style: none; margin: 14px 0 0; padding: 0; columns: 3 300px; column-gap: 16px; }
+.cm-tip { break-inside: avoid; margin: 0 0 16px; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; background: #fff; }
+.cm-tip p { margin: 8px 0 0; }
+.cm-meta { color: var(--muted); font-size: 0.9rem; }
+.cm-events { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.cm-event { display: flex; gap: 18px; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.cm-day { flex: none; width: 64px; height: 68px; border-radius: 14px; background: var(--soft); color: var(--green); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; }
+.cm-day b { font-size: 1.6rem; }
+.cm-day span { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; }
+.cm-ebody h3 { margin: 0 0 4px; font-size: 1.12rem; }
+.cm-ebody p { margin: 4px 0 0; }
+.cm-erow { display: flex; gap: 14px; align-items: center; margin-top: 8px !important; }
+.cm-count { font-weight: 600; color: var(--green); }
+.cm-table { overflow-x: auto; }
+.cm-rent td.cm-n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cm-form-box { margin-top: 36px; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; background: var(--soft); max-width: 760px; }
+.cm-form-box h2 { margin-top: 0; }
+.cm-note { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); font-size: 0.95rem; }
+.cm-note svg { flex: none; margin-top: 3px; color: var(--green); }
+.cm-form { display: grid; gap: 14px; }
+.cm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cm-field { display: flex; flex-direction: column; gap: 6px; }
+.cm-field label { font-weight: 700; }
+.cm-field small, .cm-check small { font-weight: 500; color: var(--muted); }
+.cm-form input:not([type='checkbox']), .cm-form select, .cm-form textarea, .adm-login input { font: inherit; padding: 11px 14px; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); width: 100%; }
+.cm-form textarea { resize: vertical; }
+.cm-form :focus-visible { border-color: var(--green); }
+.cm-check { display: flex; gap: 10px; align-items: center; font-weight: 600; }
+.cm-check input { width: 20px; height: 20px; accent-color: var(--green); }
+.cm-form .btn { justify-self: start; }
+.cm-status { margin: 0; font-weight: 600; min-height: 1.5em; }
+.cm-status.ok { color: var(--green); }
+.cm-status.bad { color: #b3261e; }
+.cm-cta { margin-top: 12px; }
+.hub-body > .cm-cta { margin: 0 0 8px; }
+.adm-login { display: grid; gap: 10px; max-width: 420px; }
+.adm-login .btn { justify-self: start; }
+.adm-list { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 14px; }
+.adm-item { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.adm-item.flag { border-color: #e8b4b0; background: #fdf6f5; }
+.adm-ai { font-weight: 700; margin: 6px 0; }
+.adm-ai.ok { color: var(--green); }
+.adm-ai.bad { color: #b3261e; }
+.adm-data { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 8px 0 12px; }
+.adm-data dt { color: var(--muted); }
+.adm-data dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 640px) { .cm-row { grid-template-columns: 1fr; } .cm-form-box { padding: 18px 16px; } .cm-event { gap: 12px; } }
+.cm-form input:not([type='checkbox']), .cm-form select { min-height: 50px; }
+@media (max-width: 640px) {
+  .cm-rent, .cm-rent tbody, .cm-rent tr, .cm-rent th, .cm-rent td { display: block; width: 100%; }
+  .cm-rent thead { display: none; }
+  .cm-rent tr { border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 16px; margin-bottom: 12px; }
+  .cm-rent th[scope='row'] { font-size: 1.15rem; padding: 4px 0 8px; border: 0; }
+  .cm-rent td { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border: 0; border-top: 1px solid var(--line); text-align: right; }
+  .cm-rent td::before { content: attr(data-label); font-weight: 600; color: var(--muted); text-align: left; }
+}

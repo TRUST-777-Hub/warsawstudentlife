@@ -4,6 +4,7 @@
 
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
+import { TIP_TOPICS, DISTRICTS, ROOMS } from '../src/community.js'; // same lists as the server checks
 
 const ROOT = join(import.meta.dirname, '..');
 const OUT = join(ROOT, 'pages');
@@ -15,6 +16,7 @@ const images = read('content/images.json');
 const info = read('content/pages.json'); // About, Contact, Privacy
 const plan = read('content/checklist.json'); // First 30 days
 const answers = read('content/answers.json'); // Quick answers
+const community = read('content/community.json'); // Tips, events, rent prices
 const OG = existsSync(join(ROOT, 'public/og')) ? new Set(readdirSync(join(ROOT, 'public/og'))) : new Set();
 const guides = Object.fromEntries(
   readdirSync(join(ROOT, 'content/guides'))
@@ -207,7 +209,7 @@ ${body}
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><button class="sound-toggle" type="button" aria-pressed="true" data-on="${esc(t.soundOn)}" data-off="${esc(t.soundOff)}" hidden>${icon('sound', 18)}<span>${esc(t.soundOn)}</span></button><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal"><li><a href="${url(lang, `/${answers.slug}/`)}">${esc(answers[lang].name)}</a></li>${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><button class="sound-toggle" type="button" aria-pressed="true" data-on="${esc(t.soundOn)}" data-off="${esc(t.soundOff)}" hidden>${icon('sound', 18)}<span>${esc(t.soundOn)}</span></button><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal"><li><a href="${url(lang, `/${community.hub.slug}/`)}">${esc(community[lang].name)}</a></li><li><a href="${url(lang, `/${answers.slug}/`)}">${esc(answers[lang].name)}</a></li>${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
 </footer>
 <dialog class="sitesearch" aria-label="${esc(t.searchLabel)}" data-lang="${lang}" data-none="${esc(t.searchNone)}" data-hint="${esc(t.searchHint)}">
   <form class="search-form" method="dialog">${icon('search', 22)}<label class="vh" for="search-q">${esc(t.searchLabel)}</label><input id="search-q" type="search" autocomplete="off" placeholder="${esc(t.searchPlaceholder)}"><button class="search-close" type="button" aria-label="${esc(t.galleryClose)}">Esc</button></form>
@@ -269,7 +271,7 @@ function home(lang) {
   <h2>${esc(t.topicsTitle)}</h2>
   <ul class="tiles">${tiles}</ul>
 </div></section>
-<section class="sec compact"><div class="wrap"><a class="plan-cta" href="${url(lang, `/${plan.slug}/`)}"><span class="ic ic1">${icon('check', 28)}</span><span><strong>${esc(plan[lang].title)}</strong><span>${esc(t.planCta)}</span></span>${icon('arrow', 22)}</a><a class="plan-cta ans-cta" href="${url(lang, `/${answers.slug}/`)}"><span class="ic ic0">${icon('info', 28)}</span><span><strong>${esc(answers[lang].name)}</strong><span>${esc(answers[lang].cta)}</span></span>${icon('arrow', 22)}</a>${HAS_MAP ? `<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>` : ''}</div></section>
+<section class="sec compact"><div class="wrap"><a class="plan-cta" href="${url(lang, `/${plan.slug}/`)}"><span class="ic ic1">${icon('check', 28)}</span><span><strong>${esc(plan[lang].title)}</strong><span>${esc(t.planCta)}</span></span>${icon('arrow', 22)}</a><a class="plan-cta cm-cta" href="${url(lang, `/${community.hub.slug}/`)}"><span class="ic ic1">${icon('user', 28)}</span><span><strong>${esc(community[lang].name)}</strong><span>${esc(community[lang].cta)}</span></span>${icon('arrow', 22)}</a><a class="plan-cta ans-cta" href="${url(lang, `/${answers.slug}/`)}"><span class="ic ic0">${icon('info', 28)}</span><span><strong>${esc(answers[lang].name)}</strong><span>${esc(answers[lang].cta)}</span></span>${icon('arrow', 22)}</a>${HAS_MAP ? `<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>` : ''}</div></section>
 <section class="sec compact tint" id="guides"><div class="wrap">
   <h2>${esc(t.guidesTitle)}</h2>
   <ul class="gcards swipe">${Object.keys(guides).map((s) => guideCard(s, lang)).join('')}</ul>
@@ -350,6 +352,8 @@ function hub(tp, lang) {
   const dir = tp.directory ? directories[tp.directory] : null;
   const parts = [];
   if (tp.office) parts.push(officeCard(dir.office, lang));
+  if (tp.slug === 'housing') parts.push(`<a class="plan-cta cm-cta" href="${url(lang, '/rent-prices/')}"><span class="ic ic1">${icon('home', 28)}</span><span><strong>${esc(community[lang].rent.title)}</strong><span>${esc(community[lang].rent.description)}</span></span>${icon('arrow', 22)}</a>`);
+  if (tp.slug === 'explore') parts.push(`<a class="plan-cta cm-cta" href="${url(lang, '/events/')}"><span class="ic ic1">${icon('user', 28)}</span><span><strong>${esc(community[lang].event.title)}</strong><span>${esc(community[lang].event.description)}</span></span>${icon('arrow', 22)}</a>`);
   if (tp.slug === 'explore' && HAS_MAP) parts.push(`<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>`);
   if (d.agency) parts.push(`<section class="note-box"><h2>${esc(d.agencyTitle)}</h2><p>${esc(d.agency)}</p></section>`);
   if (tp.guides.length) parts.push(`<h2>${esc(t.guidesTitle)}</h2><ul class="gcards">${tp.guides.map((s) => guideCard(s, lang)).join('')}</ul>`);
@@ -619,6 +623,84 @@ ${groups.map((g) => `  <section><h2><a href="${url(lang, `/guides/${g.slug}/`)}"
   return layout({ lang, path, title: `${A.seo} | ${site.name}`, description: A.description, body, jsonld, ogImage: answers.image });
 }
 
+// ---------- community: tips wall, events, rent prices (data comes live from the database via /api/community/) ----------
+const field = (id, label, input, hint = '') => `<div class="cm-field"><label for="${id}">${label}${hint ? ` <small>${esc(hint)}</small>` : ''}</label>${input}</div>`;
+function communityForm(kind, lang) {
+  const C = community[lang];
+  const k = C[kind];
+  const opt = `<small>(${esc(C.optional)})</small>`;
+  let fields = '';
+  if (kind === 'tip') {
+    fields = field('f-text', esc(k.fText), `<textarea id="f-text" name="text" required minlength="20" maxlength="500" rows="4"></textarea>`, k.fTextHint)
+      + `<div class="cm-row">${field('f-topic', esc(k.fTopic), `<select id="f-topic" name="topic" required>${TIP_TOPICS.map((x) => `<option value="${x}">${esc(k.topics[x])}</option>`).join('')}</select>`)}`
+      + `${field('f-name', `${esc(k.fName)} ${opt}`, `<input id="f-name" name="name" maxlength="30" autocomplete="nickname">`)}</div>`;
+  } else if (kind === 'event') {
+    fields = field('f-title', esc(k.fTitle), `<input id="f-title" name="title" required minlength="4" maxlength="90">`)
+      + `<div class="cm-row">${field('f-date', esc(k.fDate), `<input id="f-date" name="date" type="date" required>`)}${field('f-time', `${esc(k.fTime)} ${opt}`, `<input id="f-time" name="time" type="time">`)}</div>`
+      + field('f-place', esc(k.fPlace), `<input id="f-place" name="place" required minlength="3" maxlength="120">`)
+      + field('f-text', `${esc(k.fText)} ${opt}`, `<textarea id="f-text" name="text" maxlength="300" rows="3"></textarea>`)
+      + field('f-link', `${esc(k.fLink)} ${opt}`, `<input id="f-link" name="link" type="url" pattern="https://.*" maxlength="300" placeholder="https://">`)
+      + `<label class="cm-check"><input type="checkbox" name="free"> ${esc(k.fFree)}</label>`;
+  } else {
+    fields = `<div class="cm-row">${field('f-district', esc(k.fDistrict), `<select id="f-district" name="district" required>${DISTRICTS.map((x) => `<option>${x}</option>`).join('')}</select>`)}`
+      + `${field('f-room', esc(k.fRoom), `<select id="f-room" name="room" required>${ROOMS.map((x) => `<option value="${x}">${esc(k.rooms[x])}</option>`).join('')}</select>`)}</div>`
+      + `<div class="cm-row">${field('f-price', esc(k.fPrice), `<input id="f-price" name="price" type="number" inputmode="numeric" required min="300" max="12000" step="1">`)}${field('f-month', esc(k.fMonth), `<input id="f-month" name="month" type="month" required min="2024-01">`)}</div>`
+      + `<label class="cm-check"><input type="checkbox" name="bills"> ${esc(k.fBills)}</label>`;
+  }
+  return `<section class="cm-form-box" aria-labelledby="cm-form-h"><h2 id="cm-form-h">${esc(k.formTitle)}</h2><p class="cm-note">${icon('info', 18)}<span>${esc(C.note)}</span></p>
+  <form class="cm-form" data-kind="${kind}" novalidate>${fields}<div class="cm-captcha"></div><button class="btn pri" type="submit">${esc(C.send)}</button><p class="cm-status" role="status" aria-live="polite"></p></form></section>`;
+}
+
+function communityPage(pg, lang) {
+  const t = site[lang];
+  const C = community[lang];
+  const k = C[pg.kind];
+  const path = `/${pg.slug}/`;
+  const trail = [[t.home, url(lang, '/')], [C.name, url(lang, `/${community.hub.slug}/`)], [k.name, url(lang, path)]];
+  const strings = { loading: C.loading, notReady: C.notReady, error: C.error, empty: k.empty.replace('{min}', 3), send: C.send, sending: C.sending, thanks: C.thanks, thanksLive: C.thanksLive, invalid: C.failInvalid, captcha: C.failCaptcha, limit: C.failLimit, server: C.failServer, ...(pg.kind === 'tip' ? { by: k.by, all: k.all, topics: k.topics } : {}), ...(pg.kind === 'event' ? { free: k.free, more: k.more } : {}), ...(pg.kind === 'rent' ? { shared: k.shared, rooms: k.rooms, cols: [k.cDistrict, k.cRoom, k.cMedian, k.cRange, k.cCount, k.cBills] } : {}) };
+  const body = `
+<section class="page-head"><div class="wrap head-grid">
+  <div>${crumbs(lang, trail)}<span class="kicker">${icon('user', 20)}${esc(C.name)}</span><h1>${esc(k.title)}</h1><p class="lead">${esc(k.intro.replace('{min}', 3))}</p></div>
+  <div class="head-img">${picture(pg.image, lang, { eager: true })}</div>
+</div></section>
+<div class="wrap cm" data-kind="${pg.kind}" data-lang="${lang}" data-sitekey="${esc(site.turnstileSiteKey || '')}">
+  <section class="cm-list" aria-live="polite"><p class="cm-msg">${esc(C.loading)}</p></section>
+  ${pg.kind === 'rent' ? `<p><a class="more" href="${url(lang, '/housing/')}">${esc(k.housing)} ${icon('arrow', 18)}</a></p>` : ''}
+  ${communityForm(pg.kind, lang)}
+</div>
+<script type="application/json" id="cm-strings">${JSON.stringify(strings).replace(/</g, '\\u003c')}</script>`;
+  return layout({ lang, path, title: `${k.seo} | ${site.name}`, description: k.description, body, jsonld: [crumbsLd(trail)], ogImage: pg.image });
+}
+
+function communityHub(lang) {
+  const t = site[lang];
+  const C = community[lang];
+  const path = `/${community.hub.slug}/`;
+  const trail = [[t.home, url(lang, '/')], [C.name, url(lang, path)]];
+  const body = `
+<section class="page-head"><div class="wrap head-grid">
+  <div>${crumbs(lang, trail)}<span class="kicker">${icon('user', 20)}${esc(C.name)}</span><h1>${esc(C.title)}</h1><p class="lead">${esc(C.intro)}</p></div>
+  <div class="head-img">${picture(community.hub.image, lang, { eager: true })}</div>
+</div></section>
+<div class="wrap hub-body"><ul class="gcards">${community.pages.map((pg) => `<li class="gcard"><a href="${url(lang, `/${pg.slug}/`)}"><div class="gimg">${picture(pg.image, lang, { sizes: '(max-width: 640px) 100vw, 380px' })}</div><div class="gbody"><h3>${esc(C[pg.kind].name)}</h3><p>${esc(C[pg.kind].description)}</p><span class="more">${esc(C[pg.kind].formTitle)} ${icon('arrow', 18)}</span></div></a></li>`).join('')}</ul></div>`;
+  return layout({ lang, path, title: `${C.seo} | ${site.name}`, description: C.description, body, jsonld: [crumbsLd(trail)], ogImage: community.hub.image });
+}
+
+function adminPage() {
+  const A = community.en.admin;
+  const body = `<section class="sec"><div class="wrap adm" data-strings='${esc(JSON.stringify(A))}'>
+  <h1>${esc(A.title)}</h1>
+  <form class="adm-login"><label for="adm-token">${esc(A.token)}</label><input id="adm-token" type="password" autocomplete="current-password" required><button class="btn pri" type="submit">${esc(A.login)}</button><p class="adm-msg" role="status"></p></form>
+  <div class="adm-main" hidden>
+    <div class="chips-row"><button type="button" class="chip on" data-status="pending">${esc(A.pending)}</button><button type="button" class="chip" data-status="approved">${esc(A.approved)}</button><button type="button" class="btn soft sm adm-all">${esc(A.approveAll)}</button></div>
+    <ul class="adm-list"></ul>
+  </div>
+</div></section>`;
+  return layout({ lang: 'en', path: '/admin/', title: `${A.title} | ${site.name}`, description: A.title, body })
+    .replace('<meta name="description"', '<meta name="robots" content="noindex, nofollow">\n<meta name="description"')
+    .replace(' data-pagefind-body', '');
+}
+
 // ---------- write everything ----------
 rmSync(OUT, { recursive: true, force: true });
 const written = [];
@@ -637,10 +719,13 @@ for (const lang of LANGS) {
   for (const g of Object.values(guides)) write(lang, `/guides/${g.slug}/`, guide(g, lang));
   write(lang, `/${plan.slug}/`, checklistPage(lang));
   write(lang, `/${answers.slug}/`, answersHub(lang));
+  write(lang, `/${community.hub.slug}/`, communityHub(lang));
+  for (const pg of community.pages) write(lang, `/${pg.slug}/`, communityPage(pg, lang));
   for (const x of answers.items) write(lang, `/${answers.slug}/${x.slug}/`, answerPage(x, lang));
   if (HAS_MAP) write(lang, '/map/', mapPage(lang));
   for (const pg of info.pages) write(lang, `/${pg.slug}/`, infoPage(pg, lang));
   write(lang, '/404.html', notFound(lang));
+  if (lang === 'en') write(lang, '/admin/', adminPage());
   write(lang, '/offline.html', offlinePage(lang));
 }
 console.log(`generate: wrote ${written.length} pages to pages/`);
@@ -651,6 +736,8 @@ for (const lang of LANGS) {
   for (const tp of topics) ogList.push({ key: ogKey(lang, `/${tp.slug}/`), title: tp[lang].seo || tp[lang].title, kicker: tp[lang].name, image: tp.image });
   for (const g of Object.values(guides)) ogList.push({ key: ogKey(lang, `/guides/${g.slug}/`), title: g[lang].seo || g[lang].h1, kicker: site[lang].guideWord, image: g.image });
   ogList.push({ key: ogKey(lang, `/${plan.slug}/`), title: plan[lang].title, kicker: plan[lang].name, image: plan.image });
+  ogList.push({ key: ogKey(lang, `/${community.hub.slug}/`), title: community[lang].title, kicker: community[lang].name, image: community.hub.image });
+  for (const pg of community.pages) ogList.push({ key: ogKey(lang, `/${pg.slug}/`), title: community[lang][pg.kind].title, kicker: community[lang].name, image: pg.image });
   ogList.push({ key: ogKey(lang, `/${answers.slug}/`), title: answers[lang].title, kicker: answers[lang].name, image: answers.image });
   for (const x of answers.items) ogList.push({ key: ogKey(lang, `/${answers.slug}/${x.slug}/`), title: x[lang].q, kicker: answers[lang].name, image: guides[x.guide].image });
   if (HAS_MAP) ogList.push({ key: ogKey(lang, '/map/'), title: site[lang].map.title, kicker: site[lang].map.name, image: 'skyline' });

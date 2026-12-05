@@ -15,7 +15,7 @@ const walk = (dir) =>
 // Collect the English paths ('/', '/health/', '/guides/nfz/' ...) that also exist in Polish.
 const paths = walk(DIST)
   .map((f) => '/' + relative(DIST, f).replace(/\\/g, '/').replace(/index\.html$/, ''))
-  .filter((p) => !p.startsWith('/pl/'))
+  .filter((p) => !p.startsWith('/pl/') && p !== '/admin/') // the private approval page stays out of Google
   .sort();
 
 const today = new Date().toISOString().slice(0, 10);

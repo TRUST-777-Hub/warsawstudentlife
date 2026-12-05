@@ -1,0 +1,128 @@
+{
+  "hub": { "slug": "community", "image": "group" },
+  "pages": [
+    { "kind": "tip", "slug": "tips", "image": "library" },
+    { "kind": "event", "slug": "events", "image": "oldtownpark" },
+    { "kind": "rent", "slug": "rent-prices", "image": "skyline" }
+  ],
+  "en": {
+    "name": "Community",
+    "seo": "Student community in Warsaw",
+    "title": "Student community: tips, events and real rent prices",
+    "description": "Tips from international students in Warsaw, upcoming student events, and anonymous room prices by district.",
+    "intro": "Learn from students who arrived before you, find something to do this week, and see what students really pay for a room. Every post is checked before it appears.",
+    "cta": "Tips, events and real rent prices from students",
+    "note": "Every post is checked before it appears on the site. Please do not include personal data such as phone numbers, emails or home addresses.",
+    "loading": "Loading",
+    "notReady": "This section is opening soon.",
+    "error": "Could not load right now. Please try again later.",
+    "send": "Send",
+    "sending": "Sending",
+    "thanks": "Thank you. Your post will appear after it is checked.",
+    "thanksLive": "Thank you. Your post is now live.",
+    "failInvalid": "Please check the fields and try again.",
+    "failCaptcha": "The spam check did not pass. Please try again.",
+    "failLimit": "You are posting very fast. Please wait a minute.",
+    "failServer": "Something went wrong. Please try again later.",
+    "optional": "optional",
+    "tip": {
+      "name": "Student tips", "seo": "Tips from students in Warsaw",
+      "title": "Tips from international students in Warsaw",
+      "description": "Practical tips from international students in Warsaw about housing, documents, health, money, transport, food and studies.",
+      "intro": "Short, practical tips from students who have been through it. Filter by topic, or share what you wish you had known.",
+      "empty": "No tips yet. Be the first to share one.",
+      "formTitle": "Share a tip",
+      "fText": "Your tip", "fTextHint": "20 to 500 characters", "fTopic": "Topic", "fName": "First name or nickname",
+      "by": "from", "all": "All",
+      "topics": { "housing": "Housing", "documents": "Documents", "health": "Health", "money": "Money", "transport": "Transport", "food": "Food", "study": "Studies", "city": "City life" }
+    },
+    "event": {
+      "name": "Student events", "seo": "Student events in Warsaw",
+      "title": "Upcoming student events in Warsaw",
+      "description": "Upcoming events for international students in Warsaw: meetups, language exchanges, parties, trips and university events.",
+      "intro": "Meetups, language exchanges, trips and university events shared by students and organisations. Past events disappear by themselves.",
+      "empty": "No upcoming events yet. Know one? Add it below.",
+      "formTitle": "Add an event",
+      "fTitle": "Event name", "fDate": "Date", "fTime": "Start time", "fPlace": "Place or address", "fText": "Short description", "fLink": "Link (https://...)", "fFree": "Free entry",
+      "free": "Free", "more": "Details"
+    },
+    "rent": {
+      "name": "Rent prices", "seo": "Student rent prices in Warsaw",
+      "title": "What students really pay for a room in Warsaw",
+      "description": "Anonymous monthly rents shared by students in Warsaw, by district and room type, with the median and the range.",
+      "intro": "Students share what they pay each month, anonymously. A district appears once at least {min} students have shared, so no single person can be identified.",
+      "empty": "Not enough prices yet. A district appears once {min} students have shared theirs.",
+      "shared": "{n} prices shared in the last 12 months",
+      "formTitle": "Share your rent",
+      "fDistrict": "District", "fRoom": "Type of place", "fPrice": "Monthly rent in PLN", "fMonth": "Month you paid this", "fBills": "Bills included (electricity, internet, heating)",
+      "cDistrict": "District", "cRoom": "Type", "cMedian": "Typical (median)", "cRange": "Range", "cCount": "Prices", "cBills": "With bills",
+      "rooms": { "shared": "Room in a shared flat", "studio": "Studio", "flat1": "One-bedroom flat", "dorm": "Dormitory" },
+      "housing": "Looking for a place? See the housing directory"
+    },
+    "admin": {
+      "title": "Approve posts", "token": "Admin password", "login": "Open", "pending": "Waiting", "approved": "Live",
+      "approve": "Approve", "reject": "Reject", "delete": "Delete", "approveAll": "Approve all that AI marked OK",
+      "empty": "Nothing here.", "wrong": "Wrong password, or the ADMIN_TOKEN secret is not set.", "aiOk": "AI: looks fine", "aiBad": "AI: check this"
+    }
+  },
+  "pl": {
+    "name": "Społeczność",
+    "seo": "Społeczność studentów w Warszawie",
+    "title": "Społeczność studentów: porady, wydarzenia i prawdziwe ceny pokoi",
+    "description": "Porady studentów zagranicznych w Warszawie, nadchodzące wydarzenia studenckie i anonimowe ceny pokoi według dzielnic.",
+    "intro": "Ucz się od studentów, którzy przyjechali przed Tobą, znajdź coś do zrobienia w tym tygodniu i zobacz, ile studenci naprawdę płacą za pokój. Każdy wpis jest sprawdzany przed publikacją.",
+    "cta": "Porady, wydarzenia i prawdziwe ceny pokoi od studentów",
+    "note": "Każdy wpis jest sprawdzany przed publikacją. Nie podawaj danych osobowych, takich jak numer telefonu, e-mail czy adres zamieszkania.",
+    "loading": "Ładowanie",
+    "notReady": "Ta sekcja wkrótce ruszy.",
+    "error": "Nie udało się wczytać. Spróbuj ponownie później.",
+    "send": "Wyślij",
+    "sending": "Wysyłanie",
+    "thanks": "Dziękujemy. Wpis pojawi się po sprawdzeniu.",
+    "thanksLive": "Dziękujemy. Wpis jest już widoczny.",
+    "failInvalid": "Sprawdź pola i spróbuj ponownie.",
+    "failCaptcha": "Weryfikacja antyspamowa nie powiodła się. Spróbuj ponownie.",
+    "failLimit": "Wysyłasz wpisy bardzo szybko. Odczekaj minutę.",
+    "failServer": "Coś poszło nie tak. Spróbuj ponownie później.",
+    "optional": "opcjonalnie",
+    "tip": {
+      "name": "Porady studentów", "seo": "Porady studentów w Warszawie",
+      "title": "Porady studentów zagranicznych w Warszawie",
+      "description": "Praktyczne porady studentów zagranicznych w Warszawie: mieszkanie, dokumenty, zdrowie, pieniądze, komunikacja, jedzenie i studia.",
+      "intro": "Krótkie, praktyczne porady od studentów, którzy już przez to przeszli. Filtruj według tematu albo podziel się tym, co warto było wiedzieć wcześniej.",
+      "empty": "Nie ma jeszcze porad. Dodaj pierwszą.",
+      "formTitle": "Podziel się poradą",
+      "fText": "Twoja porada", "fTextHint": "od 20 do 500 znaków", "fTopic": "Temat", "fName": "Imię lub pseudonim",
+      "by": "od", "all": "Wszystkie",
+      "topics": { "housing": "Mieszkanie", "documents": "Dokumenty", "health": "Zdrowie", "money": "Pieniądze", "transport": "Komunikacja", "food": "Jedzenie", "study": "Studia", "city": "Życie w mieście" }
+    },
+    "event": {
+      "name": "Wydarzenia studenckie", "seo": "Wydarzenia studenckie w Warszawie",
+      "title": "Nadchodzące wydarzenia studenckie w Warszawie",
+      "description": "Nadchodzące wydarzenia dla studentów zagranicznych w Warszawie: spotkania, wymiany językowe, imprezy, wycieczki i wydarzenia uczelni.",
+      "intro": "Spotkania, wymiany językowe, wycieczki i wydarzenia uczelni dodane przez studentów i organizacje. Minione wydarzenia znikają same.",
+      "empty": "Brak nadchodzących wydarzeń. Znasz jakieś? Dodaj je poniżej.",
+      "formTitle": "Dodaj wydarzenie",
+      "fTitle": "Nazwa wydarzenia", "fDate": "Data", "fTime": "Godzina rozpoczęcia", "fPlace": "Miejsce lub adres", "fText": "Krótki opis", "fLink": "Link (https://...)", "fFree": "Wstęp wolny",
+      "free": "Za darmo", "more": "Szczegóły"
+    },
+    "rent": {
+      "name": "Ceny pokoi", "seo": "Ceny pokoi dla studentów w Warszawie",
+      "title": "Ile studenci naprawdę płacą za pokój w Warszawie",
+      "description": "Anonimowe miesięczne czynsze podane przez studentów w Warszawie, według dzielnicy i rodzaju lokalu, z medianą i zakresem.",
+      "intro": "Studenci anonimowo podają, ile płacą miesięcznie. Dzielnica pojawia się, gdy podzieli się co najmniej {min} studentów, więc nikogo nie da się rozpoznać.",
+      "empty": "Za mało cen. Dzielnica pojawi się, gdy podzieli się {min} studentów.",
+      "shared": "{n} cen podanych w ostatnich 12 miesiącach",
+      "formTitle": "Podaj swój czynsz",
+      "fDistrict": "Dzielnica", "fRoom": "Rodzaj lokalu", "fPrice": "Czynsz miesięczny w zł", "fMonth": "Miesiąc, za który tyle płacisz", "fBills": "Opłaty w cenie (prąd, internet, ogrzewanie)",
+      "cDistrict": "Dzielnica", "cRoom": "Rodzaj", "cMedian": "Typowo (mediana)", "cRange": "Zakres", "cCount": "Ceny", "cBills": "Z opłatami",
+      "rooms": { "shared": "Pokój we wspólnym mieszkaniu", "studio": "Kawalerka", "flat1": "Mieszkanie dwupokojowe", "dorm": "Akademik" },
+      "housing": "Szukasz lokum? Zobacz katalog zakwaterowania"
+    },
+    "admin": {
+      "title": "Zatwierdzanie wpisów", "token": "Hasło administratora", "login": "Otwórz", "pending": "Oczekujące", "approved": "Opublikowane",
+      "approve": "Zatwierdź", "reject": "Odrzuć", "delete": "Usuń", "approveAll": "Zatwierdź wszystkie oznaczone przez AI jako OK",
+      "empty": "Pusto.", "wrong": "Złe hasło albo brak sekretu ADMIN_TOKEN.", "aiOk": "AI: wygląda dobrze", "aiBad": "AI: sprawdź to"
+    }
+  }
+}

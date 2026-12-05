@@ -25,12 +25,17 @@
 
   // Max 10 chat messages per visitor per minute.
   "ratelimits": [
-    { "name": "ASK_LIMIT", "namespace_id": "7771", "simple": { "limit": 10, "period": 60 } }
+    { "name": "ASK_LIMIT", "namespace_id": "7771", "simple": { "limit": 10, "period": 60 } },
+    // Max 5 community posts per visitor per minute.
+    { "name": "POST_LIMIT", "namespace_id": "7772", "simple": { "limit": 5, "period": 60 } }
   ],
 
   // AI Gateway: chat requests show up in the dashboard (AI > AI Gateway > default) with logs, cost and speed.
   // TOOLS: "on" lets the assistant plan with tool calling first; set "off" to go back to plain search.
-  "vars": { "AI_GATEWAY": "default", "TOOLS": "on" },
+  "vars": { "AI_GATEWAY": "default", "TOOLS": "on", "MODERATION": "manual" },
+
+  // Community posts (tips, events, room prices). The table is created by the Worker on first use.
+  "d1_databases": [{ "binding": "DB", "database_name": "warsawstudentlife", "database_id": "0d4a1cdb-a3fa-4d31-97fc-e94859c50564" }],
 
   // Turn on logs in the dashboard (free).
   "observability": { "enabled": true }

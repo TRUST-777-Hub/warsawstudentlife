@@ -357,3 +357,4 @@ if (installBox && !matchMedia('(display-mode: standalone)').matches && !navigato
   }
 }
 import './piano.js';
+import './community-ui.js';
