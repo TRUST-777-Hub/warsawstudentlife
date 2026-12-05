@@ -1,0 +1,192 @@
+{
+  "id": "universities",
+  "collected": "2026-12-05",
+  "note": {
+    "en": "Names and descriptions come from each university's profile on study.gov.pl (the Polish government's study portal) and its own website, checked on {date}. Fees, programmes and deadlines change every year, so confirm on the university's website before you apply.",
+    "pl": "Nazwy i opisy pochodzą z profili uczelni na study.gov.pl (rządowy portal o studiach w Polsce) oraz ze stron uczelni, sprawdzonych {date}. Opłaty, kierunki i terminy zmieniają się co roku, więc przed złożeniem wniosku sprawdź je na stronie uczelni."
+  },
+  "types": {
+    "public": {"en": "Public", "pl": "Publiczna", "enPlural": "Public", "plPlural": "Publiczne"},
+    "private": {"en": "Private", "pl": "Niepubliczna", "enPlural": "Private", "plPlural": "Niepubliczne"}
+  },
+  "items": [
+    {
+      "key": "uw",
+      "name": {"en": "University of Warsaw", "pl": "Uniwersytet Warszawski"},
+      "type": "public",
+      "address": "Krakowskie Przedmieście 26/28, 00-927 Warszawa",
+      "website": "https://en.uw.edu.pl/",
+      "profile": "https://study.gov.pl/university/university-warsaw",
+      "focus": {"en": "Humanities, social sciences, natural sciences", "pl": "Nauki humanistyczne, społeczne i przyrodnicze"},
+      "why": {"en": "Poland's largest university, with about 20 study programmes taught in English and one of the strongest exchange records in Europe.", "pl": "Największa uczelnia w Polsce, z około 20 kierunkami po angielsku i jedną z najsilniejszych ofert wymian w Europie."}
+    },
+    {
+      "key": "pw",
+      "name": {"en": "Warsaw University of Technology", "pl": "Politechnika Warszawska"},
+      "type": "public",
+      "address": "Plac Politechniki 1, 00-661 Warszawa",
+      "website": "https://www.pw.edu.pl/",
+      "profile": "https://study.gov.pl/university/warsaw-university-technology",
+      "focus": {"en": "Engineering, architecture, IT, biotechnology", "pl": "Inżynieria, architektura, informatyka, biotechnologia"},
+      "why": {"en": "The oldest technical research university in Poland, covering the full range of engineering from civil engineering to biomedical engineering.", "pl": "Najstarsza techniczna uczelnia badawcza w Polsce, z pełnym zakresem inżynierii, od budownictwa po inżynierię biomedyczną."}
+    },
+    {
+      "key": "wum",
+      "name": {"en": "Medical University of Warsaw", "pl": "Warszawski Uniwersytet Medyczny"},
+      "type": "public",
+      "address": "Żwirki i Wigury 61, 02-091 Warszawa",
+      "website": "https://www.wum.edu.pl/en",
+      "profile": "https://study.gov.pl/university/medical-university-warsaw",
+      "focus": {"en": "Medicine, dentistry, pharmacy, health sciences", "pl": "Medycyna, stomatologia, farmacja, nauki o zdrowiu"},
+      "why": {"en": "One of Poland's oldest medical schools, with five affiliated teaching hospitals and accreditation recognised by the U.S. Department of Education.", "pl": "Jedna z najstarszych szkół medycznych w Polsce, z pięcioma szpitalami klinicznymi i akredytacją uznawaną przez Departament Edukacji USA."}
+    },
+    {
+      "key": "sgh",
+      "name": {"en": "SGH Warsaw School of Economics", "pl": "SGH Szkoła Główna Handlowa"},
+      "type": "public",
+      "address": "al. Niepodległości 162, 02-554 Warszawa",
+      "website": "https://www.sgh.waw.pl/en",
+      "profile": "https://study.gov.pl/university/sgh-warsaw-school-economics",
+      "focus": {"en": "Economics, finance, management, public policy", "pl": "Ekonomia, finanse, zarządzanie, polityka publiczna"},
+      "why": {"en": "Ranked Poland's top research university in economic sciences, with an excellence grade from the Ministry of Science.", "pl": "Najlepsza uczelnia badawcza w Polsce w naukach ekonomicznych, z najwyższą oceną Ministerstwa Nauki."}
+    },
+    {
+      "key": "sggw",
+      "name": {"en": "Warsaw University of Life Sciences (SGGW)", "pl": "Szkoła Główna Gospodarstwa Wiejskiego (SGGW)"},
+      "type": "public",
+      "address": "Nowoursynowska 166, 02-787 Warszawa",
+      "website": "https://www.sggw.edu.pl/en/",
+      "focus": {"en": "Life sciences, food science, veterinary medicine, environment", "pl": "Nauki przyrodnicze, technologia żywności, weterynaria, środowisko"},
+      "why": {"en": "A large green campus in Ursynów with its own student housing, close to metro line M1.", "pl": "Duży, zielony kampus na Ursynowie z własnymi akademikami, blisko linii metra M1."}
+    },
+    {
+      "key": "uksw",
+      "name": {"en": "Cardinal Stefan Wyszyński University", "pl": "Uniwersytet Kardynała Stefana Wyszyńskiego (UKSW)"},
+      "type": "public",
+      "address": "Dewajtis 5, 01-815 Warszawa",
+      "website": "https://uksw.edu.pl/en/",
+      "profile": "https://study.gov.pl/university/cardinal-stefan-wyszynski-university",
+      "focus": {"en": "Humanities, law, social sciences, science", "pl": "Nauki humanistyczne, prawo, nauki społeczne i ścisłe"},
+      "why": {"en": "About 16,000 students in 10 faculties, taking part in Erasmus+, CEEPUS and Visegrad Fund scholarship programmes.", "pl": "Około 16 000 studentów na 10 wydziałach, udział w programach Erasmus+, CEEPUS i Funduszu Wyszehradzkiego."}
+    },
+    {
+      "key": "aps",
+      "name": {"en": "Maria Grzegorzewska University", "pl": "Akademia Pedagogiki Specjalnej im. Marii Grzegorzewskiej (APS)"},
+      "type": "public",
+      "address": "Szczęśliwicka 40, 02-353 Warszawa",
+      "website": "https://www.aps.edu.pl/",
+      "profile": "https://study.gov.pl/university/maria-grzegorzewska-university",
+      "focus": {"en": "Psychology, pedagogy, special education, social work", "pl": "Psychologia, pedagogika, pedagogika specjalna, praca socjalna"},
+      "why": {"en": "A specialist university founded in 1922, focused on education, psychology and disability studies.", "pl": "Specjalistyczna uczelnia założona w 1922 r., skupiona na edukacji, psychologii i studiach nad niepełnosprawnością."}
+    },
+    {
+      "key": "wat",
+      "name": {"en": "Military University of Technology", "pl": "Wojskowa Akademia Techniczna (WAT)"},
+      "type": "public",
+      "address": "gen. Sylwestra Kaliskiego 2, 00-908 Warszawa",
+      "website": "https://www.wat.edu.pl/",
+      "profile": "https://study.gov.pl/university/military-university-technology",
+      "focus": {"en": "Cybernetics, electronics, mechanics, civil engineering", "pl": "Cybernetyka, elektronika, mechanika, budownictwo"},
+      "why": {"en": "Poland's largest military technical university, with 18 fields of study open to civilian students as well.", "pl": "Największa wojskowa uczelnia techniczna w Polsce, z 18 kierunkami dostępnymi także dla studentów cywilnych."}
+    },
+    {
+      "key": "chopin",
+      "name": {"en": "Chopin University of Music", "pl": "Uniwersytet Muzyczny Fryderyka Chopina"},
+      "type": "public",
+      "address": "Okólnik 2, 00-368 Warszawa",
+      "website": "https://chopin.edu.pl/",
+      "focus": {"en": "Music performance, composition, conducting", "pl": "Wykonawstwo, kompozycja, dyrygentura"},
+      "why": {"en": "Poland's leading music university, in the city centre next to Nowy Świat.", "pl": "Najważniejsza uczelnia muzyczna w Polsce, w centrum miasta obok Nowego Światu."}
+    },
+    {
+      "key": "kozminski",
+      "name": {"en": "Kozminski University", "pl": "Akademia Leona Koźmińskiego"},
+      "type": "private",
+      "address": "Jagiellońska 57/59, 03-301 Warszawa",
+      "website": "https://www.kozminski.edu.pl/en",
+      "profile": "https://study.gov.pl/university/kozminski-university",
+      "focus": {"en": "Business, management, finance, law", "pl": "Biznes, zarządzanie, finanse, prawo"},
+      "why": {"en": "Holds the triple business school accreditation (AACSB, EQUIS, AMBA) and offers Bachelor, Master, MBA and PhD programmes in English.", "pl": "Ma potrójną akredytację szkół biznesu (AACSB, EQUIS, AMBA) i prowadzi studia licencjackie, magisterskie, MBA i doktoranckie po angielsku."}
+    },
+    {
+      "key": "lazarski",
+      "name": {"en": "Lazarski University", "pl": "Uczelnia Łazarskiego"},
+      "type": "private",
+      "address": "Świeradowska 43, 02-662 Warszawa",
+      "website": "https://www.lazarski.pl/en",
+      "profile": "https://study.gov.pl/university/lazarski-university",
+      "focus": {"en": "Law, economics, international relations, medicine", "pl": "Prawo, ekonomia, stosunki międzynarodowe, medycyna"},
+      "why": {"en": "One of Poland's most international universities: more than 80% of students on its English programmes come from abroad.", "pl": "Jedna z najbardziej międzynarodowych uczelni w Polsce: ponad 80% studentów kierunków anglojęzycznych pochodzi z zagranicy."}
+    },
+    {
+      "key": "vistula",
+      "name": {"en": "Vistula University", "pl": "Akademia Finansów i Biznesu Vistula"},
+      "type": "private",
+      "address": "Stokłosy 3, 02-787 Warszawa",
+      "website": "https://vistula.edu.pl/en",
+      "profile": "https://study.gov.pl/university/vistula-university",
+      "focus": {"en": "Finance, management, international relations, IT", "pl": "Finanse, zarządzanie, stosunki międzynarodowe, informatyka"},
+      "why": {"en": "Accredited by ACCA and CIMA for finance and accounting, so students can get exemptions from professional exams.", "pl": "Akredytacje ACCA i CIMA w finansach i rachunkowości, dzięki którym studenci mogą uzyskać zwolnienia z egzaminów zawodowych."}
+    },
+    {
+      "key": "swps",
+      "name": {"en": "SWPS University", "pl": "Uniwersytet SWPS"},
+      "type": "private",
+      "address": "Chodakowska 19/31, 03-815 Warszawa",
+      "website": "https://english.swps.pl/",
+      "profile": "https://study.gov.pl/university/swps-university-social-sciences-and-humanities",
+      "focus": {"en": "Psychology, social sciences, design, law", "pl": "Psychologia, nauki społeczne, projektowanie, prawo"},
+      "why": {"en": "Poland's first private university (1996), with more than 14 programmes in English and a strong psychology research base.", "pl": "Pierwsza niepubliczna uczelnia w Polsce (1996), z ponad 14 kierunkami po angielsku i silnym zapleczem badań psychologicznych."}
+    },
+    {
+      "key": "pjatk",
+      "name": {"en": "Polish-Japanese Academy of Information Technology", "pl": "Polsko-Japońska Akademia Technik Komputerowych (PJATK)"},
+      "type": "private",
+      "address": "Koszykowa 86, 02-008 Warszawa",
+      "website": "https://www.pja.edu.pl/",
+      "profile": "https://study.gov.pl/university/polish-japanese-academy-information-technology",
+      "focus": {"en": "Computer science, new media art, interior design", "pl": "Informatyka, sztuka nowych mediów, architektura wnętrz"},
+      "why": {"en": "A practical IT university in central Warsaw, with modern computer and graphic design labs.", "pl": "Praktyczna uczelnia informatyczna w centrum Warszawy, z nowoczesnymi laboratoriami komputerowymi i graficznymi."}
+    },
+    {
+      "key": "civitas",
+      "name": {"en": "Civitas University", "pl": "Uniwersytet Civitas"},
+      "type": "private",
+      "address": "Pałac Kultury i Nauki (12th floor), pl. Defilad 1, 00-901 Warszawa",
+      "website": "https://civitas.edu.pl/en/",
+      "profile": "https://study.gov.pl/university/collegium-civitas",
+      "focus": {"en": "International relations, social sciences, journalism, management", "pl": "Stosunki międzynarodowe, nauki społeczne, dziennikarstwo, zarządzanie"},
+      "why": {"en": "Based inside the Palace of Culture and Science. Formerly Collegium Civitas, it became Civitas University on 8 April 2025.", "pl": "Mieści się w Pałacu Kultury i Nauki. Dawniej Collegium Civitas, od 8 kwietnia 2025 r. Uniwersytet Civitas."}
+    },
+    {
+      "key": "san",
+      "name": {"en": "University of Social Sciences (Warsaw campus)", "pl": "Społeczna Akademia Nauk (kampus w Warszawie)"},
+      "type": "private",
+      "address": "Łucka 11, 00-842 Warszawa",
+      "website": "https://san.edu.pl/",
+      "profile": "https://study.gov.pl/university/university-social-sciences",
+      "focus": {"en": "Business, computer science, tourism, physiotherapy", "pl": "Biznes, informatyka, turystyka, fizjoterapia"},
+      "why": {"en": "A large private university with campuses in Warsaw, Łódź and Kraków, and American Master's programmes run with Clark University.", "pl": "Duża uczelnia niepubliczna z kampusami w Warszawie, Łodzi i Krakowie oraz amerykańskimi studiami magisterskimi z Clark University."}
+    },
+    {
+      "key": "wsf",
+      "name": {"en": "Warsaw Film School", "pl": "Warszawska Szkoła Filmowa"},
+      "type": "private",
+      "address": "Generała Zajączka 7, 01-518 Warszawa",
+      "website": "https://szkolafilmowa.pl/",
+      "profile": "https://study.gov.pl/university/warsaw-film-school",
+      "focus": {"en": "Film directing, production, acting, sound", "pl": "Reżyseria, produkcja filmowa, aktorstwo, dźwięk"},
+      "why": {"en": "One of three film schools in Poland that grant BA diplomas, with a BA programme taught fully in English.", "pl": "Jedna z trzech szkół filmowych w Polsce nadających tytuł licencjata, z kierunkiem prowadzonym w całości po angielsku."}
+    },
+    {
+      "key": "lukaszewski",
+      "name": {"en": "Łukaszewski University (former Warsaw College of Personnel Management)", "pl": "Uczelnia Łukaszewski (d. Wyższa Szkoła Zarządzania Personelem)"},
+      "type": "private",
+      "address": "Cybernetyki 21, Warszawa",
+      "website": "https://www.ulu.edu.pl/",
+      "profile": "https://study.gov.pl/university/warsaw-college-personal-management",
+      "focus": {"en": "Management, international business", "pl": "Zarządzanie, biznes międzynarodowy"},
+      "why": {"en": "A small college with a three-year Bachelor in Management taught in English, in the Służewiec business district.", "pl": "Mała uczelnia z trzyletnimi studiami licencjackimi z zarządzania po angielsku, w biznesowej części Służewca."}
+    }
+  ]
+}

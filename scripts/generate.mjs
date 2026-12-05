@@ -51,7 +51,7 @@ const tr = (v, lang) => (v && typeof v === 'object' ? v[lang] : v);
 const countFor = (tp) => (tp.directory ? directories[tp.directory].items.length : 0);
 const fill = (s, tp) => String(s).replace('{n}', countFor(tp));
 const mapsUrl = (name, address, placeId) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${address}`)}&query_place_id=${placeId}`;
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${address}`)}${placeId ? `&query_place_id=${placeId}` : ''}`;
 const telHref = (p) => `tel:${p.replace(/[^+0-9]/g, '')}`;
 
 const ICONS = {
@@ -213,25 +213,29 @@ function home(lang) {
   return layout({ lang, path: '/', title: t.homeTitle, description: t.homeDescription, body, jsonld });
 }
 
+const dormCount = (key) => (key && directories.housing ? directories.housing.items.filter((i) => i.university === key).length : 0);
+
 function entryCard(it, dir, lang) {
   const t = site[lang];
   const name = tr(it.name, lang);
   const type = dir.types[it.type][lang];
-  const search = [tr(it.name, 'en'), tr(it.name, 'pl'), it.address, dir.types[it.type].en, dir.types[it.type].pl, it.who && it.who.en, it.who && it.who.pl, it.university && dir.universities[it.university].pl].filter(Boolean).join(' ').toLowerCase();
+  const search = [tr(it.name, 'en'), tr(it.name, 'pl'), it.address, dir.types[it.type].en, dir.types[it.type].pl, it.who && it.who.en, it.who && it.who.pl, it.university && dir.universities[it.university].pl, it.focus && it.focus.en, it.focus && it.focus.pl].filter(Boolean).join(' ').toLowerCase();
   const rows = [
     `<p class="e-row">${icon('pin', 18)}<span>${esc(it.address)}</span></p>`,
+    it.focus ? `<p class="e-row">${icon('cap', 18)}<span>${esc(it.focus[lang])}</span></p>` : '',
     it.who ? `<p class="e-row">${icon('user', 18)}<span>${esc(it.who[lang])}</span></p>` : '',
     it.why ? `<p class="e-why">${esc(it.why[lang])}</p>` : '',
     it.note ? `<p class="e-row e-note">${icon('info', 18)}<span>${esc(it.note[lang])}</span></p>` : '',
     it.time ? `<p class="e-row">${icon('clock', 18)}<span>${esc(t.dirAllow)}: ${esc(it.time[lang])}</span></p>` : '',
+    dormCount(it.key) ? `<p class="e-row">${icon('home', 18)}<a href="${url(lang, '/housing/')}#list">${esc(t.dirDorms.replace('{n}', dormCount(it.key)))}</a></p>` : '',
   ].join('');
   const call = it.phone
     ? `<a class="btn soft sm" href="${telHref(it.phone)}">${icon('phone', 18)}<span>${esc(it.phone)}</span></a>`
     : `<span class="e-nophone">${esc(t.dirNoPhone)}</span>`;
-  const actions = `<div class="e-actions"><a class="btn pri sm" href="${mapsUrl(tr(it.name, 'en'), it.address, it.placeId)}" rel="noopener" target="_blank">${icon('pin', 18)}<span>${esc(t.dirMap)}</span></a>${'phone' in it ? call : ''}</div>`;
+  const actions = `<div class="e-actions"><a class="btn pri sm" href="${mapsUrl(tr(it.name, 'en'), it.address, it.placeId)}" rel="noopener" target="_blank">${icon('pin', 18)}<span>${esc(t.dirMap)}</span></a>${'phone' in it ? call : ''}${it.website ? `<a class="btn soft sm" href="${it.website}" rel="noopener" target="_blank">${icon('ext', 18)}<span>${esc(t.dirWebsite)}</span></a>` : ''}${it.profile ? `<a class="btn soft sm" href="${it.profile}" rel="noopener" target="_blank">${icon('ext', 18)}<span>${esc(t.dirProfile)}</span></a>` : ''}</div>`;
   return `<li class="entry" data-type="${it.type}" data-search="${esc(search)}">
     <div class="e-head"><span class="badge b-${it.type}">${esc(type)}</span><h3>${esc(name)}</h3>
-    <p class="rating">${icon('star', 18)}<strong>${fmtRating(it.rating, lang)}</strong><span>${fmtNum(it.reviews, lang)} ${esc(t.dirReviews)}</span></p></div>
+    ${it.rating ? `<p class="rating">${icon('star', 18)}<strong>${fmtRating(it.rating, lang)}</strong><span>${fmtNum(it.reviews, lang)} ${esc(t.dirReviews)}</span></p>` : ''}</div>
     ${rows}${actions}</li>`;
 }
 
@@ -251,7 +255,7 @@ function directory(dir, lang, { title, intro } = {}) {
   </div>
   <ul class="entries">${dir.items.map((it) => entryCard(it, dir, lang)).join('')}</ul>
   <p class="dir-none" hidden>${esc(t.dirNone)}</p>
-  <p class="dir-note">${icon('info', 18)}<span>${esc(t.dirNote.replace('{date}', fmtDate(dir.collected, lang)))} ${esc(t.dirNotEndorsed)}</span></p>
+  <p class="dir-note">${icon('info', 18)}<span>${esc((dir.note ? dir.note[lang] : t.dirNote).replace('{date}', fmtDate(dir.collected, lang)))} ${esc(t.dirNotEndorsed)}</span></p>
 </section>`;
 }
 
@@ -306,7 +310,7 @@ function hub(tp, lang) {
       '@type': 'ItemList',
       name: d.dirTitle || d.title,
       numberOfItems: dir.items.length,
-      itemListElement: dir.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: tr(it.name, lang), url: mapsUrl(tr(it.name, 'en'), it.address, it.placeId) })),
+      itemListElement: dir.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: tr(it.name, lang), url: it.website || mapsUrl(tr(it.name, 'en'), it.address, it.placeId) })),
     });
   return layout({ lang, path, title: `${d.title} | ${site.name}`, description: fill(d.description, tp), active: tp.slug, body, jsonld, ogImage: tp.image });
 }

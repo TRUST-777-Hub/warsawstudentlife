@@ -3,6 +3,7 @@
   "name": "Warsaw Student Life",
   "lastChecked": "2026-12-04",
   "nav": [
+    "universities",
     "housing",
     "residence-card",
     "documents",
@@ -66,7 +67,10 @@
     "dirListTitle": "Directory",
     "dirNotEndorsed": "Listings are for reference and are not paid placements.",
     "footerText": "Practical, verified guidance for international students in Warsaw. Requirements can change, so please confirm details with the linked official sources.",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "dirWebsite": "Official website",
+    "dirProfile": "study.gov.pl profile",
+    "dirDorms": "{n} university dorms in our housing list"
   },
   "pl": {
     "lang": "pl",
@@ -123,6 +127,9 @@
     "dirListTitle": "Katalog",
     "dirNotEndorsed": "Wpisy mają charakter informacyjny i nie są płatnymi reklamami.",
     "footerText": "Praktyczne, sprawdzone informacje dla studentów zagranicznych w Warszawie. Przepisy mogą się zmieniać, dlatego potwierdzaj szczegóły w podlinkowanych oficjalnych źródłach.",
-    "rights": "Wszelkie prawa zastrzeżone."
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "dirWebsite": "Strona uczelni",
+    "dirProfile": "Profil na study.gov.pl",
+    "dirDorms": "Akademiki tej uczelni w naszej liście: {n}"
   }
 }
