@@ -148,6 +148,9 @@ function layout({ lang, path, title, description, active = '', body, jsonld = []
 <link rel="alternate" hreflang="en" href="${abs(url('en', path))}">
 <link rel="alternate" hreflang="pl" href="${abs(url('pl', path))}">
 <link rel="alternate" hreflang="x-default" href="${abs(url('en', path))}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="${isHome ? 'website' : 'article'}">
@@ -246,7 +249,8 @@ function home(lang) {
   <ul class="gcards swipe">${Object.keys(guides).map((s) => guideCard(s, lang)).join('')}</ul>
 </div></section>`;
   const jsonld = [
-    { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(url(lang, '/')), inLanguage: lang, publisher: { '@type': 'Organization', name: 'TRUST777' } },
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, alternateName: ['WarsawStudentLife', 'warsawstudentlife.com'], url: abs(url(lang, '/')), inLanguage: lang, publisher: { '@type': 'Organization', name: 'TRUST777' } },
+    { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: abs('/'), logo: abs('/favicon-512.png') },
   ];
   return layout({ lang, path: '/', title: t.homeTitle, description: t.homeDescription, body, jsonld });
 }
