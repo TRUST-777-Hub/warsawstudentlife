@@ -1,0 +1,104 @@
+{
+  "email": "hello@warsawstudentlife.com",
+  "updated": "2026-12-05",
+  "pages": [
+    {
+      "slug": "about",
+      "image": "oldtownpark",
+      "en": {
+        "name": "About us",
+        "seo": "About Warsaw Student Life",
+        "title": "About Warsaw Student Life",
+        "description": "Who we are, what Warsaw Student Life covers, how we check information and how our AI assistant works.",
+        "intro": "Warsaw Student Life helps international students handle their first months in Warsaw: university, housing, documents, health and everyday life, in one place, in English and Polish.",
+        "sections": [
+          { "h": "What we do", "body": "<p>Moving to a new country means dozens of small, confusing steps. We turn them into clear guides and searchable directories: universities, student housing, residence card offices and agencies, scholarships, free legal help and places to explore.</p>" },
+          { "h": "How we check information", "body": "<ul><li>Every legal and health fact links to its official source, such as the Mazowiecki Voivodeship Office, NFZ, gov.pl or study.gov.pl.</li><li>Guides show the date the sources were last checked.</li><li>Directory entries come from official websites and public listings, with the date the data was collected.</li><li>Rules change. When a detail matters, confirm it with the linked official source.</li></ul>" },
+          { "h": "Our AI assistant", "body": "<p>The assistant in the corner of every page answers questions about student life using this website's guides and directories, and links to the page each answer comes from. For general questions it can use its own general knowledge and says so. It can make mistakes, so always check important details with the official sources.</p>" },
+          { "h": "What we are not", "body": "<p>We are not a government office, a university or a law firm, and we do not give legal advice. For a personal case, contact one of the organisations on our <a href=\"/free-help/\">Free help</a> page.</p>" },
+          { "h": "Who runs it", "body": "<p>Warsaw Student Life is a TRUST777 project. Questions, corrections and partnership ideas are welcome on our <a href=\"/contact/\">contact page</a>.</p>" }
+        ]
+      },
+      "pl": {
+        "name": "O nas",
+        "seo": "O Warsaw Student Life",
+        "title": "O Warsaw Student Life",
+        "description": "Kim jesteśmy, co obejmuje Warsaw Student Life, jak sprawdzamy informacje i jak działa nasz asystent AI.",
+        "intro": "Warsaw Student Life pomaga studentom zagranicznym przejść przez pierwsze miesiące w Warszawie: studia, mieszkanie, dokumenty, zdrowie i codzienne życie, w jednym miejscu, po angielsku i po polsku.",
+        "sections": [
+          { "h": "Czym się zajmujemy", "body": "<p>Przeprowadzka do nowego kraju to dziesiątki małych, zawiłych kroków. Zamieniamy je w jasne poradniki i katalogi z wyszukiwarką: uczelnie, mieszkania dla studentów, urząd i agencje od karty pobytu, stypendia, bezpłatna pomoc prawna i miejsca do odwiedzenia.</p>" },
+          { "h": "Jak sprawdzamy informacje", "body": "<ul><li>Każda informacja prawna i zdrowotna ma link do oficjalnego źródła, np. Mazowieckiego Urzędu Wojewódzkiego, NFZ, gov.pl lub study.gov.pl.</li><li>Poradniki pokazują datę ostatniego sprawdzenia źródeł.</li><li>Wpisy w katalogach pochodzą z oficjalnych stron i publicznych wykazów, z datą zebrania danych.</li><li>Przepisy się zmieniają. Gdy szczegół ma znaczenie, potwierdź go w podlinkowanym oficjalnym źródle.</li></ul>" },
+          { "h": "Nasz asystent AI", "body": "<p>Asystent w rogu każdej strony odpowiada na pytania o życie studenckie na podstawie poradników i katalogów tej strony i podaje link do strony, z której pochodzi odpowiedź. Na ogólne pytania może odpowiadać z własnej wiedzy i wtedy to zaznacza. Może popełniać błędy, więc ważne szczegóły zawsze sprawdzaj w oficjalnych źródłach.</p>" },
+          { "h": "Czym nie jesteśmy", "body": "<p>Nie jesteśmy urzędem, uczelnią ani kancelarią i nie udzielamy porad prawnych. W indywidualnej sprawie skontaktuj się z jedną z organizacji ze strony <a href=\"/pl/free-help/\">Bezpłatna pomoc</a>.</p>" },
+          { "h": "Kto prowadzi stronę", "body": "<p>Warsaw Student Life to projekt TRUST777. Pytania, poprawki i propozycje współpracy przyjmujemy przez <a href=\"/pl/contact/\">stronę kontaktową</a>.</p>" }
+        ]
+      }
+    },
+    {
+      "slug": "contact",
+      "image": "tramstop",
+      "en": {
+        "name": "Contact",
+        "seo": "Contact Warsaw Student Life",
+        "title": "Contact us",
+        "description": "How to contact Warsaw Student Life: corrections, suggestions for the directories and partnership ideas.",
+        "intro": "Found an outdated detail, want your organisation listed, or have an idea for a guide? Write to us.",
+        "sections": [
+          { "h": "Email", "body": "<p class=\"mail\"><a class=\"btn pri\" href=\"mailto:{email}\">{email}</a></p><p>We read every message and usually reply within a few working days.</p>" },
+          { "h": "Good reasons to write", "body": "<ul><li>A fact, address, phone number or opening time is wrong or out of date.</li><li>You run a dorm, agency, student organisation or free help service in Warsaw and want to be listed.</li><li>You are a university or student organisation and want to share the guides with your students.</li><li>You have an idea for a new guide or feature.</li></ul>" },
+          { "h": "Need help with your own case?", "body": "<p>We cannot give legal advice or handle individual immigration cases. For quick answers, ask the assistant in the corner of this page. For a personal legal question, contact one of the free organisations on our <a href=\"/free-help/\">Free help</a> page. Please do not send passport numbers or other personal documents by email.</p>" }
+        ]
+      },
+      "pl": {
+        "name": "Kontakt",
+        "seo": "Kontakt z Warsaw Student Life",
+        "title": "Kontakt",
+        "description": "Jak skontaktować się z Warsaw Student Life: poprawki, propozycje do katalogów i współpraca.",
+        "intro": "Znalazłeś nieaktualną informację, chcesz dodać swoją organizację albo masz pomysł na poradnik? Napisz do nas.",
+        "sections": [
+          { "h": "E-mail", "body": "<p class=\"mail\"><a class=\"btn pri\" href=\"mailto:{email}\">{email}</a></p><p>Czytamy każdą wiadomość i zwykle odpowiadamy w ciągu kilku dni roboczych.</p>" },
+          { "h": "Kiedy warto napisać", "body": "<ul><li>Informacja, adres, telefon lub godziny otwarcia są błędne albo nieaktualne.</li><li>Prowadzisz w Warszawie akademik, agencję, organizację studencką lub bezpłatną pomoc i chcesz znaleźć się w katalogu.</li><li>Reprezentujesz uczelnię lub organizację studencką i chcesz udostępnić poradniki studentom.</li><li>Masz pomysł na nowy poradnik lub funkcję.</li></ul>" },
+          { "h": "Potrzebujesz pomocy w swojej sprawie?", "body": "<p>Nie udzielamy porad prawnych i nie prowadzimy indywidualnych spraw. Na szybkie pytania odpowie asystent w rogu tej strony. W indywidualnej sprawie prawnej skontaktuj się z jedną z bezpłatnych organizacji ze strony <a href=\"/pl/free-help/\">Bezpłatna pomoc</a>. Nie wysyłaj e-mailem numerów paszportu ani innych dokumentów.</p>" }
+        ]
+      }
+    },
+    {
+      "slug": "privacy",
+      "image": "winter",
+      "en": {
+        "name": "Privacy",
+        "seo": "Privacy policy",
+        "title": "Privacy policy",
+        "description": "What data Warsaw Student Life processes, why, for how long, and your rights under the GDPR.",
+        "intro": "Short version: no accounts, no ads, no tracking cookies. We process only what is needed to run the website and the AI assistant, and delete it quickly.",
+        "sections": [
+          { "h": "Who is responsible", "body": "<p>Warsaw Student Life is run by TRUST777 (the data controller). Contact for any privacy question: <a href=\"mailto:{email}\">{email}</a>.</p>" },
+          { "h": "When you visit the website", "body": "<p>The website is hosted on Cloudflare. To deliver pages and protect the site from attacks, Cloudflare processes technical data such as your IP address, browser type and the pages requested. Legal basis: our legitimate interest in a secure, working website (Art. 6(1)(f) GDPR).</p>" },
+          { "h": "Visitor statistics", "body": "<p>We use Cloudflare Web Analytics to count visits and see which pages are useful. It does not use cookies, does not build a profile of you and does not track you across other websites.</p>" },
+          { "h": "When you use the AI assistant", "body": "<ul><li>Your question and the recent messages of the conversation are sent to our server and to an AI model run by Cloudflare Workers AI to write the answer.</li><li>We log the question text, the answer status and any thumbs up or down, so we can fix wrong answers. These logs are deleted automatically after Cloudflare's log retention period (a few days).</li><li>The conversation history is kept only in your own browser (session storage) and disappears when you close the tab.</li><li>To prevent abuse, the number of messages per visitor is limited using the IP address.</li><li>Please do not type personal data such as your name, passport number or case number into the chat.</li></ul>" },
+          { "h": "When you email us", "body": "<p>We use your email address and message only to reply, and delete the conversation when it is no longer needed.</p>" },
+          { "h": "Cookies and local storage", "body": "<p>We do not set tracking or advertising cookies. The website stores small technical settings in your browser, such as whether the chat is open, its history during your visit and your progress on checklists. They never leave your device.</p>" },
+          { "h": "Links to other websites", "body": "<p>We link to official websites, Google Maps and organisations listed in our directories. Their own privacy policies apply when you visit them.</p>" },
+          { "h": "Your rights", "body": "<p>Under the GDPR you can ask for access to, correction or deletion of your data, restrict or object to processing, and complain to the Polish data protection authority, the <a href=\"https://uodo.gov.pl/en\" rel=\"noopener\" target=\"_blank\">President of the Personal Data Protection Office (UODO)</a>.</p>" }
+        ]
+      },
+      "pl": {
+        "name": "Prywatność",
+        "seo": "Polityka prywatności",
+        "title": "Polityka prywatności",
+        "description": "Jakie dane przetwarza Warsaw Student Life, w jakim celu, jak długo i jakie masz prawa wynikające z RODO.",
+        "intro": "W skrócie: bez kont, bez reklam, bez śledzących plików cookie. Przetwarzamy tylko to, co potrzebne do działania strony i asystenta AI, i szybko to usuwamy.",
+        "sections": [
+          { "h": "Kto odpowiada za dane", "body": "<p>Warsaw Student Life prowadzi TRUST777 (administrator danych). Kontakt w sprawach prywatności: <a href=\"mailto:{email}\">{email}</a>.</p>" },
+          { "h": "Gdy odwiedzasz stronę", "body": "<p>Strona działa na infrastrukturze Cloudflare. Aby wyświetlać strony i chronić je przed atakami, Cloudflare przetwarza dane techniczne, takie jak adres IP, typ przeglądarki i odwiedzane strony. Podstawa prawna: nasz prawnie uzasadniony interes w bezpiecznym i działającym serwisie (art. 6 ust. 1 lit. f RODO).</p>" },
+          { "h": "Statystyki odwiedzin", "body": "<p>Korzystamy z Cloudflare Web Analytics, aby liczyć odwiedziny i sprawdzać, które strony są przydatne. Narzędzie nie używa plików cookie, nie tworzy Twojego profilu i nie śledzi Cię na innych stronach.</p>" },
+          { "h": "Gdy korzystasz z asystenta AI", "body": "<ul><li>Twoje pytanie i ostatnie wiadomości rozmowy trafiają na nasz serwer i do modelu AI uruchamianego przez Cloudflare Workers AI, który pisze odpowiedź.</li><li>Zapisujemy treść pytania, status odpowiedzi i ewentualną ocenę (kciuk w górę lub w dół), aby poprawiać błędne odpowiedzi. Te logi są automatycznie usuwane po okresie przechowywania logów w Cloudflare (kilka dni).</li><li>Historia rozmowy jest przechowywana tylko w Twojej przeglądarce (session storage) i znika po zamknięciu karty.</li><li>Aby zapobiegać nadużyciom, liczba wiadomości od jednej osoby jest ograniczana na podstawie adresu IP.</li><li>Nie wpisuj do czatu danych osobowych, takich jak imię i nazwisko, numer paszportu czy numer sprawy.</li></ul>" },
+          { "h": "Gdy piszesz do nas e-mail", "body": "<p>Twój adres e-mail i wiadomość wykorzystujemy tylko do odpowiedzi i usuwamy korespondencję, gdy nie jest już potrzebna.</p>" },
+          { "h": "Pliki cookie i pamięć przeglądarki", "body": "<p>Nie używamy śledzących ani reklamowych plików cookie. Strona zapisuje w Twojej przeglądarce drobne ustawienia techniczne, np. czy czat jest otwarty, jego historię w trakcie wizyty i postęp na listach kontrolnych. Nie opuszczają one Twojego urządzenia.</p>" },
+          { "h": "Linki do innych stron", "body": "<p>Linkujemy do oficjalnych serwisów, Map Google i organizacji z naszych katalogów. Po przejściu do nich obowiązują ich własne polityki prywatności.</p>" },
+          { "h": "Twoje prawa", "body": "<p>Na podstawie RODO możesz żądać dostępu do swoich danych, ich sprostowania lub usunięcia, ograniczenia lub sprzeciwu wobec przetwarzania, a także złożyć skargę do <a href=\"https://uodo.gov.pl\" rel=\"noopener\" target=\"_blank\">Prezesa Urzędu Ochrony Danych Osobowych (UODO)</a>.</p>" }
+        ]
+      }
+    }
+  ]
+}

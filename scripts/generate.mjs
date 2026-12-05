@@ -2,7 +2,7 @@
 // Vite then bundles those pages into dist/. Run with: node scripts/generate.mjs
 // You never edit pages/ by hand: edit content/*.json and rebuild.
 
-import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -12,6 +12,8 @@ const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 const site = read('content/site.json');
 const topics = read('content/topics.json');
 const images = read('content/images.json');
+const info = read('content/pages.json'); // About, Contact, Privacy
+const OG = existsSync(join(ROOT, 'public/og')) ? new Set(readdirSync(join(ROOT, 'public/og'))) : new Set();
 const guides = Object.fromEntries(
   readdirSync(join(ROOT, 'content/guides'))
     .filter((f) => f.endsWith('.json'))
@@ -121,6 +123,16 @@ function chatWidget(lang, active) {
 </section>`;
 }
 
+// Share card for WhatsApp, LinkedIn, Facebook: a designed 1200x630 image from public/og/ when one exists,
+// otherwise the page photo. Cards are made by scripts/og-cards.py (run it after adding pages).
+const ogKey = (lang, path) => `${lang}${path === '/' ? '-home' : path.replace(/\/$/, '').replace(/\//g, '-')}.jpg`;
+function ogTags(lang, path, image, title) {
+  const key = ogKey(lang, path);
+  if (OG.has(key))
+    return `<meta property="og:image" content="${site.domain}/og/${key}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${esc(title)}">`;
+  return `<meta property="og:image" content="${site.domain}/img/${image}-1600.webp">\n<meta property="og:image:alt" content="${esc(images[image]?.[lang] || title)}">`;
+}
+
 // ---------- page shell ----------
 function layout({ lang, path, title, description, active = '', body, jsonld = [], ogImage = 'group' }) {
   const t = site[lang];
@@ -159,8 +171,9 @@ function layout({ lang, path, title, description, active = '', body, jsonld = []
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${self}">
 <meta property="og:locale" content="${t.locale}">
-<meta property="og:image" content="${site.domain}/img/${ogImage}-1600.webp">
-<meta name="twitter:card" content="summary_large_image">
+${ogTags(lang, path, ogImage, title)}
+<meta name="twitter:card" content="summary_large_image">${site.analyticsToken ? `
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${site.analyticsToken}"}'></script>` : ''}
 ${ld}
 <script type="module" src="/src/main.js"></script>
 </head>
@@ -187,7 +200,7 @@ ${body}
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><ul class="foot-legal">${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
 </footer>
 ${chatWidget(lang, active)}
 </body>
@@ -427,6 +440,23 @@ function guide(g, lang) {
   return layout({ lang, path, title: `${d.seo || d.title} | ${site.name}`, description: d.description, active: tp.slug, body, jsonld, ogImage: g.image });
 }
 
+function infoPage(pg, lang) {
+  const t = site[lang];
+  const d = pg[lang];
+  const path = `/${pg.slug}/`;
+  const trail = [[t.home, url(lang, '/')], [d.name, url(lang, path)]];
+  const fillIn = (h) => h.replaceAll('{email}', info.email);
+  const body = `
+<section class="page-head"><div class="wrap head-grid">
+  <div>${crumbs(lang, trail)}<h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p>${pg.slug === 'privacy' ? `<p class="checked">${icon('check', 18)}<span>${esc(t.updated)}: <time datetime="${info.updated}">${fmtDate(info.updated, lang)}</time></span></p>` : ''}</div>
+  <div class="head-img">${picture(pg.image, lang, { eager: true })}</div>
+</div></section>
+<div class="wrap prose">
+${d.sections.map((x) => `  <section><h2>${esc(x.h)}</h2>${fillIn(x.body)}</section>`).join('\n')}
+</div>`;
+  return layout({ lang, path, title: `${d.seo} | ${site.name}`, description: d.description, body, jsonld: [crumbsLd(trail)], ogImage: pg.image });
+}
+
 function notFound(lang) {
   const t = site[lang];
   const body = `<section class="sec nf"><div class="wrap"><h1>${esc(t.notFoundTitle)}</h1><p class="lead">${esc(t.notFoundText)}</p><p><a class="btn pri" href="${url(lang, '/')}">${esc(t.backHome)}</a></p>
@@ -451,9 +481,19 @@ for (const lang of LANGS) {
   write(lang, '/', home(lang));
   for (const tp of topics) write(lang, `/${tp.slug}/`, hub(tp, lang));
   for (const g of Object.values(guides)) write(lang, `/guides/${g.slug}/`, guide(g, lang));
+  for (const pg of info.pages) write(lang, `/${pg.slug}/`, infoPage(pg, lang));
   write(lang, '/404.html', notFound(lang));
 }
 console.log(`generate: wrote ${written.length} pages to pages/`);
+// List of pages for scripts/og-cards.py (title, section name and photo of each page).
+const ogList = [];
+for (const lang of LANGS) {
+  ogList.push({ key: ogKey(lang, '/'), title: site[lang].ogHome, kicker: site.name, image: 'group' });
+  for (const tp of topics) ogList.push({ key: ogKey(lang, `/${tp.slug}/`), title: tp[lang].seo || tp[lang].title, kicker: tp[lang].name, image: tp.image });
+  for (const g of Object.values(guides)) ogList.push({ key: ogKey(lang, `/guides/${g.slug}/`), title: g[lang].seo || g[lang].h1, kicker: site[lang].guideWord, image: g.image });
+  for (const pg of info.pages) ogList.push({ key: ogKey(lang, `/${pg.slug}/`), title: pg[lang].title, kicker: site.name, image: pg.image });
+}
+writeFileSync(join(OUT, 'og-list.json'), JSON.stringify(ogList, null, 1));
 
 // ---------- AI assistant knowledge base (RAG): every fact on the site, in small chunks ----------
 // The Worker searches these chunks for each question and gives the best ones to the AI model.
@@ -495,6 +535,7 @@ for (const lang of LANGS) {
       add(lang, tr(it.name, lang), `/${tp.slug}/`, parts.join(' '));
     }
   }
+  for (const pg of info.pages) add(lang, pg[lang].title, `/${pg.slug}/`, [pg[lang].intro, ...pg[lang].sections.map((x) => `${x.h}: ${x.body.replaceAll('{email}', info.email)}`)].join('\n'));
   for (const g of Object.values(guides)) {
     const d = g[lang];
     const path = `/guides/${g.slug}/`;

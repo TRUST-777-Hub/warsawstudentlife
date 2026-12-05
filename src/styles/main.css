@@ -459,3 +459,18 @@ html { scroll-padding-top: 100px; }
 .lb-prev { left: 12px; top: calc(50% - 40px); }
 .lb-next { right: 12px; top: calc(50% - 40px); }
 @media (max-width: 640px) { .gal-grid { columns: 2; column-gap: 10px; } .gal-grid li { margin-bottom: 10px; } .gal-grid a { border-radius: 12px; } .lb-prev, .lb-next { top: auto; bottom: 8px; } .lightbox figcaption { padding: 12px 60px 14px; font-size: 0.9rem; } }
+
+/* ---------- About, Contact, Privacy ---------- */
+.prose { max-width: 780px; padding-block: 36px 64px; }
+.prose section { margin-bottom: 30px; }
+.prose h2 { font-size: 1.45rem; margin-bottom: 8px; }
+.prose p, .prose li { color: #2c3546; }
+.prose ul { padding-left: 1.2em; }
+.prose li { margin: 6px 0; }
+.prose .mail { margin: 6px 0 12px; }
+.prose .mail .btn { font-size: 1.05rem; }
+.foot-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; }
+.foot-legal { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.foot-legal a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.foot-legal a:hover { color: var(--green); }
+.foot-bottom { padding-bottom: 104px; }

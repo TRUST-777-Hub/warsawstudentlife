@@ -149,7 +149,10 @@
     "galleryIntro": "A look at the city you will study in: the Palace of Culture, the Old Town, trams, metro and the Vistula, through the seasons. Tap a photo to see it bigger.",
     "galleryClose": "Close",
     "galleryPrev": "Previous photo",
-    "galleryNext": "Next photo"
+    "galleryNext": "Next photo",
+    "updated": "Last updated",
+    "ogHome": "Your first months in Warsaw, made simple",
+    "guideWord": "Step-by-step guide"
   },
   "pl": {
     "lang": "pl",
@@ -288,6 +291,10 @@
     "galleryIntro": "Miasto, w którym będziesz studiować: Pałac Kultury, Stare Miasto, tramwaje, metro i Wisła o każdej porze roku. Kliknij zdjęcie, aby je powiększyć.",
     "galleryClose": "Zamknij",
     "galleryPrev": "Poprzednie zdjęcie",
-    "galleryNext": "Następne zdjęcie"
-  }
+    "galleryNext": "Następne zdjęcie",
+    "updated": "Ostatnia aktualizacja",
+    "ogHome": "Pierwsze miesiące w Warszawie, po prostu",
+    "guideWord": "Poradnik krok po kroku"
+  },
+  "analyticsToken": ""
 }
