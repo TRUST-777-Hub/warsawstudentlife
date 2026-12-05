@@ -20,6 +20,14 @@
     { "pattern": "www.warsawstudentlife.com", "custom_domain": true }
   ],
 
+  // Workers AI for the guide helper (free daily allowance, answers are cached).
+  "ai": { "binding": "AI" },
+
+  // Max 10 uncached AI answers per visitor per minute.
+  "ratelimits": [
+    { "name": "ASK_LIMIT", "namespace_id": "7771", "simple": { "limit": 10, "period": 60 } }
+  ],
+
   // Turn on logs in the dashboard (free).
   "observability": { "enabled": true }
 }

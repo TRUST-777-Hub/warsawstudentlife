@@ -1,5 +1,6 @@
 // Warsaw Student Life: the Worker in front of the static site.
-// Milestone 0 jobs: send www to the main domain, add security headers, answer /api/health.
+// Jobs: send www to the main domain, add security headers, answer /api/health and /api/ask (AI helper).
+import { handleAsk } from './ask.js';
 
 const SITE = 'https://warsawstudentlife.com';
 
@@ -20,7 +21,7 @@ function withSecurityHeaders(response) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
     // 1. One address only: www.warsawstudentlife.com -> warsawstudentlife.com (better for SEO)
@@ -35,7 +36,12 @@ export default {
       );
     }
 
-    // 3. Everything else: the built pages from dist/
+    // 3. The AI helper on guide pages
+    if (url.pathname === '/api/ask') {
+      return withSecurityHeaders(await handleAsk(request, env, ctx));
+    }
+
+    // 4. Everything else: the built pages from dist/
     return withSecurityHeaders(await env.ASSETS.fetch(request));
   },
 };

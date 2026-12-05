@@ -71,7 +71,16 @@
     "dirWebsite": "Official website",
     "dirProfile": "study.gov.pl profile",
     "dirDorms": "{n} university dorms in our housing list",
-    "dirLangs": "Languages"
+    "dirLangs": "Languages",
+    "askTitle": "Quick help",
+    "askIntro": "Short answers written by AI from this guide only. Pick a question:",
+    "ask_simple": "Explain it simply",
+    "ask_need": "What do I need?",
+    "ask_mistakes": "Common mistakes to avoid",
+    "askLoading": "Writing your answer...",
+    "askError": "The helper is busy right now. Please try again in a minute.",
+    "askLimit": "Too many questions at once. Please wait a minute and try again.",
+    "askNote": "AI summary of this guide. It can make mistakes, so always follow the steps and official sources below."
   },
   "pl": {
     "lang": "pl",
@@ -132,6 +141,15 @@
     "dirWebsite": "Oficjalna strona",
     "dirProfile": "Profil na study.gov.pl",
     "dirDorms": "Akademiki tej uczelni w naszej liście: {n}",
-    "dirLangs": "Języki"
+    "dirLangs": "Języki",
+    "askTitle": "Szybka pomoc",
+    "askIntro": "Krótkie odpowiedzi napisane przez AI wyłącznie na podstawie tego poradnika. Wybierz pytanie:",
+    "ask_simple": "Wyjaśnij prosto",
+    "ask_need": "Czego potrzebuję?",
+    "ask_mistakes": "Najczęstsze błędy",
+    "askLoading": "Piszę odpowiedź...",
+    "askError": "Pomocnik jest teraz zajęty. Spróbuj ponownie za minutę.",
+    "askLimit": "Za dużo pytań naraz. Odczekaj minutę i spróbuj ponownie.",
+    "askNote": "Podsumowanie AI tego poradnika. Może zawierać błędy, więc zawsze kieruj się krokami i oficjalnymi źródłami poniżej."
   }
 }

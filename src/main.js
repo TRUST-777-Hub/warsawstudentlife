@@ -116,3 +116,53 @@ for (const dir of document.querySelectorAll('.dir')) {
   tools.hidden = false;
   apply();
 }
+
+// ---------- AI helper on guide pages ----------
+const ask = document.querySelector('.ask');
+if (ask) {
+  ask.hidden = false;
+  const out = ask.querySelector('.ask-out');
+  const note = ask.querySelector('.ask-note');
+  const buttons = [...ask.querySelectorAll('button[data-action]')];
+  const render = (text) => {
+    out.replaceChildren();
+    let list = null;
+    for (const raw of text.split('\n')) {
+      const line = raw.trim();
+      if (!line) { list = null; continue; }
+      if (line.startsWith('- ')) {
+        if (!list) { list = document.createElement('ul'); out.append(list); }
+        const li = document.createElement('li');
+        li.textContent = line.slice(2);
+        list.append(li);
+      } else {
+        list = null;
+        const p = document.createElement('p');
+        p.textContent = line;
+        out.append(p);
+      }
+    }
+  };
+  const message = (text) => { out.replaceChildren(); const p = document.createElement('p'); p.className = 'ask-msg'; p.textContent = text; out.append(p); };
+  for (const btn of buttons) {
+    btn.addEventListener('click', async () => {
+      buttons.forEach((b) => { b.disabled = true; b.classList.toggle('on', b === btn); });
+      out.hidden = false;
+      note.hidden = true;
+      message(ask.dataset.loading);
+      try {
+        const res = await fetch('/api/ask', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ guide: ask.dataset.guide, lang: ask.dataset.lang, action: btn.dataset.action }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.answer) { render(data.answer); note.hidden = false; }
+        else message(res.status === 429 ? ask.dataset.limit : ask.dataset.error);
+      } catch {
+        message(ask.dataset.error);
+      }
+      buttons.forEach((b) => { b.disabled = false; });
+    });
+  }
+}

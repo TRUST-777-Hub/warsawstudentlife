@@ -364,3 +364,22 @@ html { scroll-padding-top: 100px; }
   .menu-btn span { display: none; }
   .menu-btn { padding: 10px; }
 }
+
+/* ---------- AI helper on guide pages (Milestone 6) ---------- */
+.ask { margin-top: 26px; padding: 22px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, var(--soft), #fff 70%); }
+.ask h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 1.3rem; }
+.ask h2 svg { color: #e0a100; fill: #ffc928; }
+.ask > p { margin: 0 0 14px; color: var(--muted); }
+.ask-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.ask-btns .btn.on { background: var(--green); color: #fff; }
+.ask-btns .btn:disabled { opacity: 0.7; cursor: wait; }
+.ask-out { margin-top: 16px; padding: 16px 18px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.ask-out p { margin: 0 0 8px; }
+.ask-out p:last-child { margin-bottom: 0; }
+.ask-out ul { margin: 0 0 8px; padding-left: 1.2em; }
+.ask-out li { margin: 4px 0; }
+.ask-msg { color: var(--muted); }
+.ask-note { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0 0; font-size: 0.9rem; color: var(--muted); }
+.ask-note svg { flex: none; margin-top: 2px; }
+@media (max-width: 640px) { .ask { padding: 18px 16px; } .ask-btns .btn { flex: 1 1 100%; justify-content: center; } }
+.ask-btns .btn { border: 0; font: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
