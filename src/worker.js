@@ -1,6 +1,6 @@
 // Warsaw Student Life: the Worker in front of the static site.
-// Jobs: send www to the main domain, add security headers, answer /api/health and /api/ask (AI helper).
-import { handleAsk } from './ask.js';
+// Jobs: send www to the main domain, add security headers, answer /api/health, /api/chat (AI assistant) and /api/feedback.
+import { handleChat, handleFeedback } from './chat.js';
 
 const SITE = 'https://warsawstudentlife.com';
 
@@ -36,10 +36,9 @@ export default {
       );
     }
 
-    // 3. The AI helper on guide pages
-    if (url.pathname === '/api/ask') {
-      return withSecurityHeaders(await handleAsk(request, env, ctx));
-    }
+    // 3. The AI assistant (chat widget on every page)
+    if (url.pathname === '/api/chat') return withSecurityHeaders(await handleChat(request, env, ctx));
+    if (url.pathname === '/api/feedback') return withSecurityHeaders(await handleFeedback(request));
 
     // 4. Everything else: the built pages from dist/
     return withSecurityHeaders(await env.ASSETS.fetch(request));

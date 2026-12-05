@@ -72,15 +72,79 @@
     "dirProfile": "study.gov.pl profile",
     "dirDorms": "{n} university dorms in our housing list",
     "dirLangs": "Languages",
-    "askTitle": "Quick help",
-    "askIntro": "Short answers written by AI from this guide only. Pick a question:",
-    "ask_simple": "Explain it simply",
-    "ask_need": "What do I need?",
-    "ask_mistakes": "Common mistakes to avoid",
-    "askLoading": "Writing your answer...",
-    "askError": "The helper is busy right now. Please try again in a minute.",
-    "askLimit": "Too many questions at once. Please wait a minute and try again.",
-    "askNote": "AI summary of this guide. It can make mistakes, so always follow the steps and official sources below."
+    "chat": {
+      "fabTitle": "Need help?",
+      "fabSub": "Ask our AI assistant",
+      "title": "Warsaw Student Life",
+      "status": "AI assistant, online",
+      "morning": "Good morning, how can I help you today?",
+      "afternoon": "Good afternoon, how can I help you today?",
+      "evening": "Good evening, how can I help you today?",
+      "greet": "Hi, how can I help you today?",
+      "intro": "Ask me anything about studying and living in Warsaw. I answer from this site's guides and directories, with links to the source.",
+      "start": "Where should we start?",
+      "placeholder": "Type your question...",
+      "send": "Send",
+      "close": "Close chat",
+      "restart": "New conversation",
+      "thinking": "Thinking",
+      "error": "The assistant is busy right now. Please try again in a minute.",
+      "limit": "You are sending messages very fast. Please wait a minute and try again.",
+      "tooLong": "Please keep your question under 600 characters.",
+      "sources": "From these pages",
+      "thanks": "Thanks for the feedback.",
+      "good": "Helpful",
+      "bad": "Not helpful",
+      "disclaimer": "AI can make mistakes. Double check with the official sources linked in each answer.",
+      "suggest": {
+        "default": [
+          "How do I get a PESEL number?",
+          "Which universities in Warsaw teach in English?",
+          "Where can I find student housing?",
+          "Is there free legal help for foreigners?"
+        ],
+        "universities": [
+          "Which universities in Warsaw teach in English?",
+          "Which universities have student dorms?",
+          "Where can I search all study programmes?"
+        ],
+        "housing": [
+          "Which student housing companies are in Warsaw?",
+          "What should I check before signing a rental contract?",
+          "How much does a student room cost?"
+        ],
+        "residence-card": [
+          "How do I apply for a residence card (TRC)?",
+          "Which documents do I need for a TRC?",
+          "Can I travel while my TRC is processing?"
+        ],
+        "documents": [
+          "How do I get a PESEL number?",
+          "What is a Trusted Profile (Profil Zaufany)?",
+          "How do I open a bank account in Poland?"
+        ],
+        "health": [
+          "How do I get NFZ health insurance as a student?",
+          "What does NFZ insurance cost?",
+          "How do I find a GP (family doctor)?"
+        ],
+        "explore": [
+          "Which museums in Warsaw are free?",
+          "Which places are good for students on a budget?",
+          "How does public transport work in Warsaw?"
+        ],
+        "scholarships": [
+          "Which scholarships can international students get?",
+          "What is the NAWA scholarship?",
+          "Can I get a scholarship from my university?"
+        ],
+        "free-help": [
+          "Is there free legal help for foreigners?",
+          "Where can I get help with my residence card case?",
+          "Who helps foreigners integrate in Warsaw?"
+        ]
+      }
+    }
   },
   "pl": {
     "lang": "pl",
@@ -142,14 +206,78 @@
     "dirProfile": "Profil na study.gov.pl",
     "dirDorms": "Akademiki tej uczelni w naszej liście: {n}",
     "dirLangs": "Języki",
-    "askTitle": "Szybka pomoc",
-    "askIntro": "Krótkie odpowiedzi napisane przez AI wyłącznie na podstawie tego poradnika. Wybierz pytanie:",
-    "ask_simple": "Wyjaśnij prosto",
-    "ask_need": "Czego potrzebuję?",
-    "ask_mistakes": "Najczęstsze błędy",
-    "askLoading": "Piszę odpowiedź...",
-    "askError": "Pomocnik jest teraz zajęty. Spróbuj ponownie za minutę.",
-    "askLimit": "Za dużo pytań naraz. Odczekaj minutę i spróbuj ponownie.",
-    "askNote": "Podsumowanie AI tego poradnika. Może zawierać błędy, więc zawsze kieruj się krokami i oficjalnymi źródłami poniżej."
+    "chat": {
+      "fabTitle": "Potrzebujesz pomocy?",
+      "fabSub": "Zapytaj asystenta AI",
+      "title": "Warsaw Student Life",
+      "status": "Asystent AI, online",
+      "morning": "Dzień dobry, jak mogę dziś pomóc?",
+      "afternoon": "Dzień dobry, jak mogę dziś pomóc?",
+      "evening": "Dobry wieczór, jak mogę dziś pomóc?",
+      "greet": "Cześć, jak mogę dziś pomóc?",
+      "intro": "Zapytaj o studia i życie w Warszawie. Odpowiadam na podstawie poradników i katalogów tej strony, z linkami do źródeł.",
+      "start": "Od czego zaczniemy?",
+      "placeholder": "Wpisz pytanie...",
+      "send": "Wyślij",
+      "close": "Zamknij czat",
+      "restart": "Nowa rozmowa",
+      "thinking": "Myślę",
+      "error": "Asystent jest teraz zajęty. Spróbuj ponownie za minutę.",
+      "limit": "Wysyłasz wiadomości bardzo szybko. Odczekaj minutę i spróbuj ponownie.",
+      "tooLong": "Pytanie może mieć maksymalnie 600 znaków.",
+      "sources": "Na podstawie stron",
+      "thanks": "Dziękujemy za opinię.",
+      "good": "Pomocne",
+      "bad": "Niepomocne",
+      "disclaimer": "AI może popełniać błędy. Sprawdź informacje w oficjalnych źródłach podanych w odpowiedzi.",
+      "suggest": {
+        "default": [
+          "Jak uzyskać numer PESEL?",
+          "Które uczelnie w Warszawie uczą po angielsku?",
+          "Gdzie znaleźć mieszkanie dla studenta?",
+          "Czy jest bezpłatna pomoc prawna dla cudzoziemców?"
+        ],
+        "universities": [
+          "Które uczelnie w Warszawie uczą po angielsku?",
+          "Które uczelnie mają akademiki?",
+          "Gdzie wyszukać wszystkie kierunki studiów?"
+        ],
+        "housing": [
+          "Jakie firmy oferują mieszkania studenckie w Warszawie?",
+          "Co sprawdzić przed podpisaniem umowy najmu?",
+          "Ile kosztuje pokój dla studenta?"
+        ],
+        "residence-card": [
+          "Jak złożyć wniosek o kartę pobytu?",
+          "Jakie dokumenty są potrzebne do karty pobytu?",
+          "Czy mogę podróżować w trakcie postępowania?"
+        ],
+        "documents": [
+          "Jak uzyskać numer PESEL?",
+          "Czym jest Profil Zaufany?",
+          "Jak założyć konto w banku w Polsce?"
+        ],
+        "health": [
+          "Jak student może ubezpieczyć się w NFZ?",
+          "Ile kosztuje ubezpieczenie NFZ?",
+          "Jak znaleźć lekarza rodzinnego?"
+        ],
+        "explore": [
+          "Które muzea w Warszawie są bezpłatne?",
+          "Jakie miejsca są dobre dla studentów z małym budżetem?",
+          "Jak działa komunikacja miejska w Warszawie?"
+        ],
+        "scholarships": [
+          "Jakie stypendia mogą dostać studenci zagraniczni?",
+          "Czym jest stypendium NAWA?",
+          "Czy mogę dostać stypendium od uczelni?"
+        ],
+        "free-help": [
+          "Czy jest bezpłatna pomoc prawna dla cudzoziemców?",
+          "Gdzie uzyskać pomoc w sprawie karty pobytu?",
+          "Kto pomaga cudzoziemcom w integracji w Warszawie?"
+        ]
+      }
+    }
   }
 }

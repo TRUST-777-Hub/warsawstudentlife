@@ -85,6 +85,42 @@ function picture(name, lang, { cls = '', eager = false, sizes = '(max-width: 860
   return `<img class="${cls}" src="/img/${name}-1600.webp" srcset="/img/${name}-800.webp 800w, /img/${name}-1600.webp 1600w" sizes="${sizes}" width="${im.w}" height="${im.h}" alt="${esc(im[lang])}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
+// ---------- AI chat assistant (every page) ----------
+// The panel is plain HTML so it costs nothing until opened; src/main.js wires it up.
+// Its texts travel as JSON (not executed, so it is allowed by the strict CSP).
+const SPARK = (size) =>
+  `<svg viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true"><path fill="currentColor" d="M12 2.5c.5 4.6 2.9 7 7.5 7.5-4.6.5-7 2.9-7.5 7.5-.5-4.6-2.9-7-7.5-7.5 4.6-.5 7-2.9 7.5-7.5z"/><path fill="currentColor" d="M19 15c.2 1.8 1.2 2.8 3 3-1.8.2-2.8 1.2-3 3-.2-1.8-1.2-2.8-3-3 1.8-.2 2.8-1.2 3-3z"/></svg>`;
+function chatWidget(lang, active) {
+  const c = site[lang].chat;
+  const ideas = c.suggest[active] || c.suggest.default;
+  const strings = { thinking: c.thinking, error: c.error, limit: c.limit, tooLong: c.tooLong, sources: c.sources, thanks: c.thanks, good: c.good, bad: c.bad, morning: c.morning, afternoon: c.afternoon, evening: c.evening, restart: c.restart };
+  return `<button class="chat-fab" type="button" aria-controls="chat" aria-expanded="false">${SPARK(22)}<span><b>${esc(c.fabTitle)}</b><small>${esc(c.fabSub)}</small></span></button>
+<section id="chat" class="chat" hidden aria-label="${esc(c.title)}" data-lang="${lang}">
+  <header class="chat-head">
+    <span class="chat-av">${SPARK(20)}</span>
+    <div><b>${esc(c.title)}</b><small><i class="chat-dot"></i>${esc(c.status)}</small></div>
+    <button class="chat-ico chat-new" type="button" aria-label="${esc(c.restart)}" title="${esc(c.restart)}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.5"/><path d="M4 4v4.5h4.5"/></svg></button>
+    <button class="chat-ico chat-close" type="button" aria-label="${esc(c.close)}" title="${esc(c.close)}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </header>
+  <div class="chat-log" aria-live="polite">
+    <div class="chat-hello">
+      <span class="chat-av big">${SPARK(26)}</span>
+      <h2 class="chat-greet">${esc(c.greet)}</h2>
+      <p>${esc(c.intro)}</p>
+      <p class="chat-start">${esc(c.start)}</p>
+      <ul class="chat-ideas">${ideas.map((q) => `<li><button type="button">${esc(q)}</button></li>`).join('')}</ul>
+    </div>
+  </div>
+  <form class="chat-form">
+    <label class="vh" for="chat-q">${esc(c.placeholder)}</label>
+    <textarea id="chat-q" rows="1" maxlength="600" placeholder="${esc(c.placeholder)}" enterkeyhint="send"></textarea>
+    <button class="chat-send" type="submit" aria-label="${esc(c.send)}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></button>
+  </form>
+  <p class="chat-foot">${esc(c.disclaimer)}</p>
+  <script type="application/json" class="chat-i18n">${JSON.stringify(strings).replace(/</g, '\\u003c')}</script>
+</section>`;
+}
+
 // ---------- page shell ----------
 function layout({ lang, path, title, description, active = '', body, jsonld = [], ogImage = 'group' }) {
   const t = site[lang];
@@ -150,6 +186,7 @@ ${body}
   </div>
   <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p></div>
 </footer>
+${chatWidget(lang, active)}
 </body>
 </html>
 `;
@@ -339,13 +376,6 @@ function guide(g, lang) {
       <dl>${d.glance.map(([k, v, s]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)} ${cite([s])}</dd></div>`).join('')}</dl>
     </section>
     <p class="who">${icon('info', 22)}<span>${esc(d.who)}</span></p>
-    <section class="ask" hidden data-guide="${g.slug}" data-lang="${lang}" data-loading="${esc(t.askLoading)}" data-error="${esc(t.askError)}" data-limit="${esc(t.askLimit)}" aria-labelledby="ask-h">
-      <h2 id="ask-h">${icon('star', 22)}${esc(t.askTitle)}</h2>
-      <p>${esc(t.askIntro)}</p>
-      <div class="ask-btns">${['simple', 'need', 'mistakes'].map((a) => `<button type="button" class="btn soft sm" data-action="${a}">${esc(t['ask_' + a])}</button>`).join('')}</div>
-      <div class="ask-out" aria-live="polite" hidden></div>
-      <p class="ask-note" hidden>${icon('info', 18)}<span>${esc(t.askNote)}</span></p>
-    </section>
     <h2>${esc(t.stepsTitle)}</h2>
     <ol class="gsteps">${d.steps.map((s, i) => `<li><span class="num" aria-hidden="true">${i + 1}</span><div><h3>${esc(s.title)}</h3><div class="sbody">${s.body.includes('<ul') || s.body.includes('<p') ? s.body : `<p>${s.body}</p>`}<p class="cites">${cite(s.src)}</p></div></div></li>`).join('')}</ol>
     <div class="stepnav" hidden data-of="${esc(t.stepOf)}" data-all="${esc(t.stepAll)}" data-one="${esc(t.stepOne)}">
@@ -413,24 +443,57 @@ for (const lang of LANGS) {
 }
 console.log(`generate: wrote ${written.length} pages to pages/`);
 
-// ---------- AI helper content: plain text of every guide, bundled into the Worker ----------
-const plain = (h) => String(h).replace(/<li>/g, '\n- ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/[ \t]+/g, ' ').trim();
-const aiGuides = {};
-for (const g of Object.values(guides)) {
-  aiGuides[g.slug] = {};
-  for (const lang of LANGS) {
+// ---------- AI assistant knowledge base (RAG): every fact on the site, in small chunks ----------
+// The Worker searches these chunks for each question and gives the best ones to the AI model.
+const strip = (h) => String(h ?? '').replace(/<li>/g, '\n- ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').trim();
+const kb = [];
+const add = (lang, title, path, text) => kb.push({ lang, title, url: url(lang, path), text: strip(text) });
+const dirHub = Object.fromEntries(topics.filter((tp) => tp.directory).map((tp) => [tp.directory, tp]));
+for (const lang of LANGS) {
+  const t = site[lang];
+  add(lang, site.name, '/', `${site.name} is a reference website for international students in Warsaw, in English and Polish. Sections: ${topics.map((tp) => `${tp[lang].name} (${url(lang, `/${tp.slug}/`)})`).join(', ')}. Guides: ${Object.values(guides).map((g) => `${g[lang].short} (${url(lang, `/guides/${g.slug}/`)})`).join(', ')}.`);
+  for (const tp of topics) {
+    const d = tp[lang];
+    const path = `/${tp.slug}/`;
+    add(lang, d.name, path, [d.title, d.intro, ...(d.tips || []), ...(d.links || []).map((l) => `Official link: ${l.title} ${l.url}`)].join('\n'));
+    if (d.agency) add(lang, d.agencyTitle, path, d.agency);
+    if (tp.checklist) add(lang, d.checkTitle, path, [d.checkIntro, ...d.checks.map((c) => `- ${c}`), d.flagsTitle, ...d.flags.map((c) => `- ${c}`)].join('\n'));
+    const dir = tp.directory ? directories[tp.directory] : null;
+    if (dir && dir.office) add(lang, dir.office.name[lang], path, `${t.dirOffice}: ${dir.office.name[lang]}. Address: ${dir.office.address}. Phone: ${dir.office.phone}. ${t.dirHours}: ${dir.office.hours[lang]}.`);
+    if (dir && tp.freeDays) add(lang, d.freeTitle, path, [d.freeIntro, ...dir.freeDays.map((r) => `- ${r[lang]}: ${r.places[lang]}`)].join('\n'));
+  }
+  for (const [id, dir] of Object.entries(directories)) {
+    const tp = dirHub[id];
+    if (!tp) continue;
+    for (const it of dir.items) {
+      const parts = [`${dir.types[it.type][lang]}: ${tr(it.name, lang)}${tr(it.name, 'en') !== tr(it.name, lang) ? ` (${tr(it.name, 'en')})` : ''}.`];
+      if (it.address) parts.push(`Address: ${it.address}.`);
+      if (it.phone) parts.push(`Phone: ${it.phone}.`);
+      if (it.website) parts.push(`Website: ${it.website}`);
+      if (it.profile) parts.push(`study.gov.pl profile: ${it.profile}`);
+      if (it.hours) parts.push(`Hours: ${it.hours[lang]}.`);
+      if (it.langs) parts.push(`Languages: ${it.langs[lang]}.`);
+      if (it.focus) parts.push(`Fields: ${it.focus[lang]}.`);
+      if (it.who) parts.push(`Who: ${it.who[lang]}.`);
+      if (it.why) parts.push(it.why[lang]);
+      if (it.note) parts.push(it.note[lang] + '.');
+      if (it.time) parts.push(`Time to allow: ${it.time[lang]}.`);
+      if (it.university && dir.universities) parts.push(`University: ${dir.universities[it.university][lang]}.`);
+      if (it.rating) parts.push(`Google rating ${it.rating} from ${it.reviews} reviews (collected ${dir.collected}).`);
+      add(lang, tr(it.name, lang), `/${tp.slug}/`, parts.join(' '));
+    }
+  }
+  for (const g of Object.values(guides)) {
     const d = g[lang];
-    aiGuides[g.slug][lang] = [
-      `TITLE: ${d.h1}`, `SUMMARY: ${d.summary}`, `WHO: ${plain(d.who)}`,
-      'KEY FACTS:', ...d.glance.map(([k, v]) => `- ${k}: ${v}`),
-      'STEPS:', ...d.steps.map((st, i) => `${i + 1}. ${st.title}: ${plain(st.body)}`),
-      'TIPS:', ...d.tips.map((x) => `- ${plain(x)}`),
-      `LAST CHECKED: ${g.lastChecked}`,
-    ].join('\n');
+    const path = `/guides/${g.slug}/`;
+    const srcs = Object.values(g.sources).map((x) => `${x.name}: ${x.url}`).join('; ');
+    add(lang, d.h1, path, [d.summary, d.who, ...d.glance.map(([k, v]) => `- ${k}: ${v}`), `Sources (checked ${g.lastChecked}): ${srcs}`].join('\n'));
+    d.steps.forEach((st, i) => add(lang, `${d.short}, step ${i + 1}: ${st.title}`, path, st.body));
+    add(lang, `${d.short}: tips`, path, d.tips.join('\n'));
   }
 }
-const aiJson = JSON.stringify(aiGuides);
+const kbJson = JSON.stringify(kb);
 let hash = 0;
-for (let i = 0; i < aiJson.length; i++) hash = (hash * 31 + aiJson.charCodeAt(i)) | 0;
-writeFileSync(join(ROOT, 'src/ai-guides.gen.js'), `// Generated by scripts/generate.mjs. Do not edit by hand.\nexport const VERSION = '${(hash >>> 0).toString(36)}';\nexport const GUIDES = ${aiJson};\n`);
-console.log(`generate: AI content for ${Object.keys(aiGuides).length} guides`);
+for (let i = 0; i < kbJson.length; i++) hash = (hash * 31 + kbJson.charCodeAt(i)) | 0;
+writeFileSync(join(ROOT, 'src/knowledge.gen.js'), `// Generated by scripts/generate.mjs from content/. Do not edit by hand.\nexport const VERSION = '${(hash >>> 0).toString(36)}';\nexport const CHUNKS = ${kbJson};\n`);
+console.log(`generate: knowledge base with ${kb.length} chunks`);
