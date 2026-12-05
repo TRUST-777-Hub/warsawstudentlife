@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Warsaw Student Life",
+  "short_name": "Warsaw Student",
+  "description": "Guides, universities, housing, residence card help and free help for international students in Warsaw.",
+  "lang": "en",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["education", "travel", "reference"],
+  "icons": [
+    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "First 30 days", "url": "/first-30-days/?source=app", "icons": [{ "src": "/favicon-192.png", "sizes": "192x192" }] },
+    { "name": "Residence card", "url": "/residence-card/?source=app", "icons": [{ "src": "/favicon-192.png", "sizes": "192x192" }] },
+    { "name": "Housing", "url": "/housing/?source=app", "icons": [{ "src": "/favicon-192.png", "sizes": "192x192" }] }
+  ]
+}

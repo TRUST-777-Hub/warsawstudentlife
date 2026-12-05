@@ -326,3 +326,33 @@ async function initMap(el) {
     }),
   );
 }
+
+// Installable app (PWA): register the offline helper and show an "Install the app" button when the browser allows it.
+if ('serviceWorker' in navigator && !import.meta.env.DEV) {
+  addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+const installBox = document.querySelector('.install');
+if (installBox && !matchMedia('(display-mode: standalone)').matches && !navigator.standalone) {
+  const btn = installBox.querySelector('.install-btn');
+  let deferred = null;
+  addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferred = e;
+    installBox.hidden = false;
+    btn.hidden = false;
+  });
+  btn.addEventListener('click', async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    await deferred.userChoice;
+    deferred = null;
+    installBox.hidden = true;
+  });
+  addEventListener('appinstalled', () => (installBox.hidden = true));
+  // iPhone Safari has no install prompt, so show the two taps instead.
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios) {
+    installBox.hidden = false;
+    installBox.querySelector('.install-ios').hidden = false;
+  }
+}

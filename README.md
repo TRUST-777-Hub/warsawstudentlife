@@ -40,6 +40,12 @@ It only looks up places that are new, saves them in `content/geo.json`, and prin
 could not find. Commit `content/geo.json` with the rest. To fix a wrong pin, edit its numbers in that file
 (latitude, longitude; copy them from Google Maps by right-clicking the place).
 
+## Install as an app (PWA)
+
+`public/manifest.webmanifest` makes the site installable. `src/sw.js` is the offline helper: after each build,
+`scripts/sw.mjs` copies it to `dist/sw.js` and saves the home page, First 30 days, every guide and the offline
+page for use without internet. Pages a visitor opens are saved too. Nothing to do by hand.
+
 ## Adding a guide
 
 1. Copy `content/guides/pesel.json` to a new file and change the text in both `en` and `pl`.

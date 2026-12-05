@@ -172,7 +172,13 @@
       "cta": "Universities, dorms, offices and free help on one map",
       "hint": "Click the map to zoom with the mouse wheel",
       "loading": "Loading map"
-    }
+    },
+    "install": "Install the app",
+    "installIos": "To install on iPhone: tap Share, then Add to Home Screen.",
+    "offlineTitle": "You are offline",
+    "offlineText": "No internet right now. Pages you opened before, the First 30 days checklist and every guide still work. Try again when you are back online.",
+    "offlineRetry": "Try again",
+    "offlineSaved": "Saved for offline"
   },
   "pl": {
     "lang": "pl",
@@ -334,7 +340,13 @@
       "cta": "Uczelnie, akademiki, urzędy i darmowa pomoc na jednej mapie",
       "hint": "Kliknij mapę, aby przybliżać kółkiem myszy",
       "loading": "Ładowanie mapy"
-    }
+    },
+    "install": "Zainstaluj aplikację",
+    "installIos": "Instalacja na iPhonie: stuknij Udostępnij, potem Do ekranu początkowego.",
+    "offlineTitle": "Jesteś offline",
+    "offlineText": "Brak internetu. Strony otwarte wcześniej, lista Pierwsze 30 dni i wszystkie poradniki nadal działają. Spróbuj ponownie po powrocie do sieci.",
+    "offlineRetry": "Spróbuj ponownie",
+    "offlineSaved": "Zapisane offline"
   },
   "analyticsToken": ""
 }

@@ -64,6 +64,7 @@ const ICONS = {
   uni: '<path d="M3 9.5L12 4l9 5.5"/><path d="M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3 20h18"/>',
   help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><circle cx="12" cy="17" r=".6"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
   ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
@@ -166,6 +167,8 @@ function layout({ lang, path, title, description, active = '', body, jsonld = []
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Warsaw Student">
 <meta property="og:type" content="${isHome ? 'website' : 'article'}">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:title" content="${esc(title)}">
@@ -191,7 +194,7 @@ ${ld}
     </nav>
   </div>
 </header>
-<main id="main"${path === '/404.html' ? '' : ' data-pagefind-body'}>
+<main id="main"${path.endsWith('.html') ? '' : ' data-pagefind-body'}>
 ${body}
 </main>
 <footer class="foot">
@@ -202,7 +205,7 @@ ${body}
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><ul class="foot-legal">${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal">${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
 </footer>
 <dialog class="sitesearch" aria-label="${esc(t.searchLabel)}" data-lang="${lang}" data-none="${esc(t.searchNone)}" data-hint="${esc(t.searchHint)}">
   <form class="search-form" method="dialog">${icon('search', 22)}<label class="vh" for="search-q">${esc(t.searchLabel)}</label><input id="search-q" type="search" autocomplete="off" placeholder="${esc(t.searchPlaceholder)}"><button class="search-close" type="button" aria-label="${esc(t.galleryClose)}">Esc</button></form>
@@ -487,6 +490,15 @@ ${d.sections.map((x) => `  <section><h2>${esc(x.h)}</h2>${fillIn(x.body)}</secti
   return layout({ lang, path, title: `${d.seo} | ${site.name}`, description: d.description, body, jsonld: [crumbsLd(trail)], ogImage: pg.image });
 }
 
+function offlinePage(lang) {
+  const t = site[lang];
+  const links = [[plan[lang].name, `/${plan.slug}/`], ...Object.values(guides).map((x) => [x[lang].h1, `/guides/${x.slug}/`])];
+  const body = `<section class="sec nf"><div class="wrap"><h1>${esc(t.offlineTitle)}</h1><p class="lead">${esc(t.offlineText)}</p><p><a class="btn pri" href="${url(lang, '/')}">${esc(t.offlineRetry)}</a></p>
+  <h2>${esc(t.offlineSaved)}</h2><ul class="offline-list">${links.map(([n, p]) => `<li><a href="${url(lang, p)}">${esc(n)}</a></li>`).join('')}</ul></div></section>`;
+  return layout({ lang, path: '/offline.html', title: `${t.offlineTitle} | ${site.name}`, description: t.offlineText, body })
+    .replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"');
+}
+
 function notFound(lang) {
   const t = site[lang];
   const body = `<section class="sec nf"><div class="wrap"><h1>${esc(t.notFoundTitle)}</h1><p class="lead">${esc(t.notFoundText)}</p><p><a class="btn pri" href="${url(lang, '/')}">${esc(t.backHome)}</a></p>
@@ -563,6 +575,7 @@ for (const lang of LANGS) {
   if (HAS_MAP) write(lang, '/map/', mapPage(lang));
   for (const pg of info.pages) write(lang, `/${pg.slug}/`, infoPage(pg, lang));
   write(lang, '/404.html', notFound(lang));
+  write(lang, '/offline.html', offlinePage(lang));
 }
 console.log(`generate: wrote ${written.length} pages to pages/`);
 // List of pages for scripts/og-cards.py (title, section name and photo of each page).
@@ -576,6 +589,8 @@ for (const lang of LANGS) {
   for (const pg of info.pages) ogList.push({ key: ogKey(lang, `/${pg.slug}/`), title: pg[lang].title, kicker: site.name, image: pg.image });
 }
 writeFileSync(join(OUT, 'og-list.json'), JSON.stringify(ogList, null, 1));
+// Pages the offline helper (scripts/sw.mjs) saves on install, in English; it adds the Polish twins.
+writeFileSync(join(OUT, 'sw-pages.json'), JSON.stringify(['/', '/offline', `/${plan.slug}/`, ...Object.keys(guides).map((s) => `/guides/${s}/`)]));
 
 // ---------- AI assistant knowledge base (RAG): every fact on the site, in small chunks ----------
 // The Worker searches these chunks for each question and gives the best ones to the AI model.

@@ -41,6 +41,9 @@ export default {
     if (url.pathname === '/api/feedback') return withSecurityHeaders(await handleFeedback(request));
 
     // 4. Everything else: the built pages from dist/
-    return withSecurityHeaders(await env.ASSETS.fetch(request));
+    const res = withSecurityHeaders(await env.ASSETS.fetch(request));
+    // The offline helper must never be stale, or phones would keep an old copy of the site.
+    if (url.pathname === '/sw.js') res.headers.set('Cache-Control', 'no-cache');
+    return res;
   },
 };
