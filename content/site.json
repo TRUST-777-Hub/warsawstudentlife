@@ -98,7 +98,7 @@
       "disclaimer": "AI can make mistakes. Double check with the official sources linked in each answer.",
       "suggest": {
         "default": [
-          "How do I get a PESEL number?",
+          "What should I do in my first week in Warsaw?",
           "Which universities in Warsaw teach in English?",
           "Where can I find student housing?",
           "Is there free legal help for foreigners?"
@@ -152,7 +152,27 @@
     "galleryNext": "Next photo",
     "updated": "Last updated",
     "ogHome": "Your first months in Warsaw, made simple",
-    "guideWord": "Step-by-step guide"
+    "guideWord": "Step-by-step guide",
+    "planCta": "13 tasks in the right order, from housing to your residence card. Tick them off as you go.",
+    "searchLabel": "Search the site",
+    "searchPlaceholder": "Search guides, universities, dorms, offices...",
+    "searchHint": "Type at least 2 letters. Tip: press / to search from any page.",
+    "searchNone": "No results. Try another word, or ask the assistant.",
+    "map": {
+      "name": "Map",
+      "seo": "Map of student places in Warsaw",
+      "title": "Map of student places in Warsaw",
+      "description": "One map with Warsaw universities, student housing, residence card offices and agencies, free legal help and places to visit. Tap a pin for the address.",
+      "intro": "Universities, dorms, residence card offices, free help and places to visit on one map. Tap a pin for the address and directions.",
+      "all": "All places",
+      "open": "Directions in Google Maps",
+      "see": "More in {section}",
+      "list": "All {n} places on the map",
+      "note": "Pins are placed from the street address, so they can be a few metres off. Check the address before you go.",
+      "cta": "Universities, dorms, offices and free help on one map",
+      "hint": "Click the map to zoom with the mouse wheel",
+      "loading": "Loading map"
+    }
   },
   "pl": {
     "lang": "pl",
@@ -240,7 +260,7 @@
       "disclaimer": "AI może popełniać błędy. Sprawdź informacje w oficjalnych źródłach podanych w odpowiedzi.",
       "suggest": {
         "default": [
-          "Jak uzyskać numer PESEL?",
+          "Co załatwić w pierwszym tygodniu w Warszawie?",
           "Które uczelnie w Warszawie uczą po angielsku?",
           "Gdzie znaleźć mieszkanie dla studenta?",
           "Czy jest bezpłatna pomoc prawna dla cudzoziemców?"
@@ -294,7 +314,27 @@
     "galleryNext": "Następne zdjęcie",
     "updated": "Ostatnia aktualizacja",
     "ogHome": "Pierwsze miesiące w Warszawie, po prostu",
-    "guideWord": "Poradnik krok po kroku"
+    "guideWord": "Poradnik krok po kroku",
+    "planCta": "13 zadań we właściwej kolejności, od mieszkania po kartę pobytu. Odhaczaj je na bieżąco.",
+    "searchLabel": "Szukaj na stronie",
+    "searchPlaceholder": "Szukaj poradników, uczelni, akademików, urzędów...",
+    "searchHint": "Wpisz co najmniej 2 litery. Wskazówka: naciśnij / na dowolnej stronie.",
+    "searchNone": "Brak wyników. Spróbuj innego słowa albo zapytaj asystenta.",
+    "map": {
+      "name": "Mapa",
+      "seo": "Mapa miejsc dla studentów w Warszawie",
+      "title": "Mapa miejsc dla studentów w Warszawie",
+      "description": "Jedna mapa z uczelniami, akademikami, urzędem i agencjami od karty pobytu, darmową pomocą prawną i miejscami do zwiedzania w Warszawie.",
+      "intro": "Uczelnie, akademiki, urzędy od karty pobytu, darmowa pomoc i miejsca do zwiedzania na jednej mapie. Kliknij pinezkę, aby zobaczyć adres i dojazd.",
+      "all": "Wszystkie miejsca",
+      "open": "Dojazd w Mapach Google",
+      "see": "Więcej w dziale {section}",
+      "list": "Wszystkie miejsca na mapie ({n})",
+      "note": "Pinezki są ustawione według adresu, więc mogą być przesunięte o kilka metrów. Sprawdź adres przed wyjściem.",
+      "cta": "Uczelnie, akademiki, urzędy i darmowa pomoc na jednej mapie",
+      "hint": "Kliknij mapę, aby przybliżać kółkiem myszy",
+      "loading": "Ładowanie mapy"
+    }
   },
   "analyticsToken": ""
 }

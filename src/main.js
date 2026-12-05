@@ -153,3 +153,176 @@ if (gallery) {
     x0 = null;
   });
 }
+
+// ---------- First 30 days checklist: ticks are saved on this device (localStorage) ----------
+const plan = document.querySelector('.plan');
+if (plan) {
+  const boxes = [...plan.querySelectorAll('input[type="checkbox"]')];
+  const bar = plan.querySelector('.plan-bar');
+  const meter = plan.querySelector('.plan-meter span');
+  const count = plan.querySelector('.plan-count');
+  const KEY = plan.dataset.key;
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY)) || {}; } catch { /* private mode */ }
+  const update = () => {
+    const done = boxes.filter((b) => b.checked).length;
+    meter.style.width = `${(done / boxes.length) * 100}%`;
+    count.textContent = done === boxes.length ? plan.dataset.done : plan.dataset.progress.replace('{done}', done).replace('{total}', boxes.length);
+    plan.classList.toggle('complete', done === boxes.length);
+    boxes.forEach((b) => b.closest('.plan-item').classList.toggle('done', b.checked));
+  };
+  boxes.forEach((b) => {
+    b.checked = !!saved[b.dataset.id];
+    b.addEventListener('change', () => {
+      saved[b.dataset.id] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch { /* ignore */ }
+      update();
+    });
+  });
+  plan.querySelector('.plan-reset').addEventListener('click', () => {
+    saved = {};
+    boxes.forEach((b) => { b.checked = false; });
+    try { localStorage.removeItem(KEY); } catch { /* ignore */ }
+    update();
+  });
+  bar.hidden = false;
+  update();
+}
+
+// ---------- Site search (Pagefind): the index is built after `vite build` into /pagefind/ ----------
+// It loads only when someone opens search, so it costs nothing on normal page views.
+const searchBox = document.querySelector('dialog.sitesearch');
+const searchBtn = document.querySelector('.search-btn');
+if (searchBox && searchBtn) {
+  const input = searchBox.querySelector('input');
+  const list = searchBox.querySelector('.search-results');
+  const status = searchBox.querySelector('.search-status');
+  let pagefind = null;
+  let timer = null;
+  const load = async () => {
+    if (!pagefind) {
+      pagefind = await import(/* @vite-ignore */ '/pagefind/pagefind.js');
+      await pagefind.options({ excerptLength: 22 });
+    }
+    return pagefind;
+  };
+  const open = () => {
+    searchBox.showModal();
+    input.focus();
+    load().catch(() => {});
+  };
+  const run = async () => {
+    const q = input.value.trim();
+    list.replaceChildren();
+    if (q.length < 2) { status.textContent = searchBox.dataset.hint; return; }
+    try {
+      const pf = await load();
+      const res = await pf.debouncedSearch(q, {}, 200);
+      if (!res) return; // a newer search replaced this one
+      const items = await Promise.all(res.results.slice(0, 8).map((r) => r.data()));
+      if (!items.length) { status.textContent = searchBox.dataset.none; return; }
+      status.textContent = '';
+      for (const it of items) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = it.url;
+        const h = document.createElement('strong');
+        h.textContent = it.meta.title?.split(' | ')[0] || it.url;
+        const p = document.createElement('span');
+        p.innerHTML = it.excerpt; // Pagefind escapes page text and only adds <mark> tags
+        a.append(h, p);
+        li.append(a);
+        list.append(li);
+      }
+    } catch {
+      status.textContent = searchBox.dataset.none;
+    }
+  };
+  searchBtn.hidden = false;
+  searchBtn.addEventListener('click', open);
+  searchBox.querySelector('.search-close').addEventListener('click', () => searchBox.close());
+  searchBox.addEventListener('click', (e) => { if (e.target === searchBox) searchBox.close(); });
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 120); });
+  document.addEventListener('keydown', (e) => {
+    const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '');
+    if (e.key === '/' && !typing && !searchBox.open) { e.preventDefault(); open(); }
+  });
+}
+
+// Map page: Leaflet + OpenStreetMap tiles, loaded only on /map/. Pins come from the JSON in #map-data.
+const mapEl = document.querySelector('.map-canvas');
+if (mapEl) initMap(mapEl);
+
+async function initMap(el) {
+  const COLORS = { universities: '#1c8a5f', housing: '#2f6fd6', trc: '#7a4cc2', help: '#0f8b8d', places: '#e07a1f' };
+  const [L] = await Promise.all([import('leaflet'), import('leaflet/dist/leaflet.css')]);
+  const data = JSON.parse(document.getElementById('map-data').textContent);
+  el.textContent = '';
+  const hover = matchMedia('(hover: hover)').matches;
+  const map = L.map(el, { scrollWheelZoom: false, zoomControl: hover }).setView([52.2297, 21.0122], 12);
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com" rel="noopener" target="_blank">Leaflet</a>');
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>',
+  }).addTo(map);
+  // Mouse-wheel zoom only after a click, so the page still scrolls past the map.
+  map.on('click', () => map.scrollWheelZoom.enable());
+  map.on('mouseout', () => map.scrollWheelZoom.disable());
+
+  const link = (href, text, cls, external) => {
+    const a = document.createElement('a');
+    a.href = href;
+    a.textContent = text;
+    a.className = cls;
+    if (external) Object.assign(a, { rel: 'noopener', target: '_blank' });
+    return a;
+  };
+  const popup = (p) => {
+    const box = document.createElement('div');
+    box.className = 'pop';
+    const tag = document.createElement('span');
+    tag.className = `pop-tag m-${p.g}`;
+    tag.textContent = p.t;
+    const h = document.createElement('strong');
+    h.textContent = p.n;
+    const addr = document.createElement('span');
+    addr.className = 'pop-addr';
+    addr.textContent = p.a;
+    box.append(tag, h, addr, link(p.m, data.open, 'pop-btn', true), link(p.s, data.see.replace('{section}', data.sections[p.g]), 'pop-more'));
+    return box;
+  };
+
+  const layers = {};
+  const all = [];
+  for (const p of data.points) {
+    layers[p.g] ||= L.featureGroup().addTo(map);
+    const m = L.circleMarker(p.p, { radius: 9, color: '#fff', weight: 2.5, fillColor: COLORS[p.g] || '#1c8a5f', fillOpacity: 1 })
+      .bindPopup(() => popup(p), { maxWidth: 280, autoPanPaddingTopLeft: [56, 16], autoPanPadding: [16, 16] });
+    // Name on hover for mouse users; hidden while the popup is open so they never overlap.
+    if (hover) {
+      m.bindTooltip(p.n, { direction: 'top', offset: [0, -8] });
+      m.on('popupopen', () => m.closeTooltip());
+    }
+    layers[p.g].addLayer(m);
+    all.push(p.p);
+  }
+  const fit = (pts) => pts.length && map.fitBounds(pts, { padding: [36, 36], maxZoom: 15 });
+  fit(all);
+
+  const chips = [...document.querySelectorAll('.map-chips .chip')];
+  chips.forEach((chip) =>
+    chip.addEventListener('click', () => {
+      const g = chip.dataset.group;
+      chips.forEach((c) => {
+        c.classList.toggle('on', c === chip);
+        c.setAttribute('aria-pressed', String(c === chip));
+      });
+      map.closePopup();
+      for (const [id, layer] of Object.entries(layers)) {
+        if (g === 'all' || g === id) layer.addTo(map);
+        else layer.remove();
+      }
+      fit(data.points.filter((p) => g === 'all' || p.g === g).map((p) => p.p));
+    }),
+  );
+}

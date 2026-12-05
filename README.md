@@ -27,6 +27,19 @@ npm run preview         # build, then run the real Worker locally at http://loca
 
 Cloudflare builds and deploys automatically after every `git push` to `main`.
 
+## The map (/map/)
+
+The map page appears once `content/geo.json` has coordinates. After you add or change an address in
+`content/directories/*.json`, run this on your own computer (it needs internet, about 1 second per new place):
+
+```
+node scripts/geocode.mjs
+```
+
+It only looks up places that are new, saves them in `content/geo.json`, and prints `MISS` for any address it
+could not find. Commit `content/geo.json` with the rest. To fix a wrong pin, edit its numbers in that file
+(latitude, longitude; copy them from Google Maps by right-clicking the place).
+
 ## Adding a guide
 
 1. Copy `content/guides/pesel.json` to a new file and change the text in both `en` and `pl`.

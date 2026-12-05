@@ -1,0 +1,294 @@
+{
+ "help:Ocalenie Foundation: Help Center for Foreigners": [
+  52.225225,
+  21.020326
+ ],
+ "help:Warsaw Multicultural Centre": [
+  52.259067,
+  21.02703
+ ],
+ "help:Helsinki Foundation for Human Rights": [
+  52.226874,
+  21.025173
+ ],
+ "help:Association for Legal Intervention (SIP)": [
+  52.232238,
+  20.976024
+ ],
+ "help:Law Clinic, University of Warsaw": [
+  52.240662,
+  21.020285
+ ],
+ "help:Polish Migration Forum": [
+  52.232996,
+  21.014866
+ ],
+ "help:Caritas migrant help point (city centre)": [
+  52.245232,
+  21.014529
+ ],
+ "help:Fu Shenfu Migrant Centre": [
+  52.235497,
+  21.0952
+ ],
+ "housing:Basecamp by Xior Warsaw Wenedów": [
+  52.258465,
+  21.005282
+ ],
+ "housing:Xior Warsaw Wolska": [
+  52.225271,
+  20.939422
+ ],
+ "housing:StudentSpace": [
+  52.18229,
+  21.003068
+ ],
+ "housing:Studio Campus": [
+  52.187089,
+  20.876015
+ ],
+ "housing:ZEITRAUM Solec": [
+  52.23288,
+  21.038354
+ ],
+ "housing:Student Depot Warszawa Wilanowska": [
+  52.180754,
+  21.014523
+ ],
+ "housing:Student Depot Warszawa (Suwak)": [
+  52.188193,
+  20.987356
+ ],
+ "housing:Student House (Domaniewska)": [
+  52.183899,
+  21.022236
+ ],
+ "housing:SHED Warsaw – Sky Living": [
+  52.194916,
+  20.982088
+ ],
+ "housing:Student House (Kazimierzowska)": [
+  52.199117,
+  21.01783
+ ],
+ "housing:EasyRent Erasmus Accommodation": [
+  52.233432,
+  20.983547
+ ],
+ "housing:WawaRoom & RoomFinder": [
+  52.231586,
+  20.998756
+ ],
+ "housing:Dziekanka (Chopin University of Music)": [
+  52.244464,
+  21.015018
+ ],
+ "housing:Dormitory No. 4 University of Warsaw": [
+  52.250415,
+  20.995237
+ ],
+ "housing:Riviera (Warsaw Univ. of Technology)": [
+  52.216276,
+  21.016262
+ ],
+ "housing:Sabinki (SGH)": [
+  52.204863,
+  21.00848
+ ],
+ "housing:Dormitory No. 1 University of Warsaw": [
+  52.212343,
+  20.987753
+ ],
+ "housing:Dormitory No. 2 University of Warsaw": [
+  52.211872,
+  20.987464
+ ],
+ "housing:Pineska-Tulipan (Warsaw Univ. of Technology)": [
+  52.217858,
+  20.985435
+ ],
+ "housing:Grosik, Dormitory No. 3 SGH": [
+  52.204166,
+  21.015863
+ ],
+ "housing:Alcatraz (Warsaw Univ. of Technology)": [
+  52.217635,
+  20.984005
+ ],
+ "places:Warsaw Uprising Museum": [
+  52.232102,
+  20.981378
+ ],
+ "places:POLIN Museum of the History of Polish Jews": [
+  52.249372,
+  20.993161
+ ],
+ "places:Copernicus Science Centre": [
+  52.241776,
+  21.0286
+ ],
+ "places:National Museum in Warsaw": [
+  52.231694,
+  21.024771
+ ],
+ "places:Museum of Warsaw": [
+  52.250335,
+  21.011916
+ ],
+ "places:Fryderyk Chopin Museum": [
+  52.23648,
+  21.022969
+ ],
+ "places:melt museum": [
+  52.234105,
+  21.014923
+ ],
+ "places:Royal Castle": [
+  52.247901,
+  21.015279
+ ],
+ "places:Wilanów Palace": [
+  52.164234,
+  21.088142
+ ],
+ "places:Old Town Market Square": [
+  52.249766,
+  21.012518
+ ],
+ "places:New Town Market Square": [
+  52.25291,
+  21.008374
+ ],
+ "places:Royal Łazienki Park": [
+  52.215011,
+  21.035533
+ ],
+ "places:Saxon Garden": [
+  52.242295,
+  21.003639
+ ],
+ "places:Wilanów Park": [
+  52.164234,
+  21.088142
+ ],
+ "places:Palace of Culture and Science viewing terrace": [
+  52.231766,
+  21.005798
+ ],
+ "places:University of Warsaw Library roof garden": [
+  52.251925,
+  21.249719
+ ],
+ "places:St. Anne's Church bell tower terrace": [
+  52.246212,
+  21.01436
+ ],
+ "trc:Mazowiecki Voivodeship Office, Department for Foreigners": [
+  52.214747,
+  21.020667
+ ],
+ "trc:EUROPE CONSULTING": [
+  52.227352,
+  20.989263
+ ],
+ "trc:Burman Robinson": [
+  52.224589,
+  20.991467
+ ],
+ "trc:Karta-Pobytu.pl Centrum Obsługi Cudzoziemca": [
+  52.208611,
+  21.021215
+ ],
+ "trc:Anna Trylińska Immigration Lawyer": [
+  52.2248,
+  21.015347
+ ],
+ "trc:Residence Angels": [
+  52.228021,
+  21.011924
+ ],
+ "trc:Workein": [
+  52.218706,
+  21.022562
+ ],
+ "trc:POLegal": [
+  52.2375,
+  21.014513
+ ],
+ "trc:Grant Consult": [
+  52.240619,
+  21.000235
+ ],
+ "universities:University of Warsaw": [
+  52.240662,
+  21.020285
+ ],
+ "universities:Warsaw University of Technology": [
+  52.221639,
+  21.007377
+ ],
+ "universities:Medical University of Warsaw": [
+  52.205945,
+  20.98549
+ ],
+ "universities:SGH Warsaw School of Economics": [
+  52.209143,
+  21.009485
+ ],
+ "universities:Warsaw University of Life Sciences (SGGW)": [
+  52.16343,
+  21.048012
+ ],
+ "universities:Cardinal Stefan Wyszyński University": [
+  52.295105,
+  20.961124
+ ],
+ "universities:Maria Grzegorzewska University": [
+  52.217246,
+  20.96994
+ ],
+ "universities:Military University of Technology": [
+  52.249167,
+  20.900072
+ ],
+ "universities:Chopin University of Music": [
+  52.235728,
+  21.022877
+ ],
+ "universities:Kozminski University": [
+  52.271502,
+  21.013968
+ ],
+ "universities:Lazarski University": [
+  52.177616,
+  21.015654
+ ],
+ "universities:Vistula University": [
+  52.15888,
+  21.034193
+ ],
+ "universities:SWPS University": [
+  52.248306,
+  21.06539
+ ],
+ "universities:Polish-Japanese Academy of Information Technology": [
+  52.223936,
+  20.994374
+ ],
+ "universities:Civitas University": [
+  52.232005,
+  21.006047
+ ],
+ "universities:University of Social Sciences (Warsaw campus)": [
+  52.231924,
+  20.988508
+ ],
+ "universities:Warsaw Film School": [
+  52.260425,
+  20.992588
+ ],
+ "universities:Łukaszewski University (former Warsaw College of Personnel Management)": [
+  52.176873,
+  20.988481
+ ]
+}

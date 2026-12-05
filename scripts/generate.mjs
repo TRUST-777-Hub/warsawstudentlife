@@ -13,6 +13,7 @@ const site = read('content/site.json');
 const topics = read('content/topics.json');
 const images = read('content/images.json');
 const info = read('content/pages.json'); // About, Contact, Privacy
+const plan = read('content/checklist.json'); // First 30 days
 const OG = existsSync(join(ROOT, 'public/og')) ? new Set(readdirSync(join(ROOT, 'public/og'))) : new Set();
 const guides = Object.fromEntries(
   readdirSync(join(ROOT, 'content/guides'))
@@ -182,6 +183,7 @@ ${ld}
 <header class="top"><span class="top-photo" aria-hidden="true"></span>
   <div class="wrap bar">
     <a class="brand" href="${url(lang, '/')}" aria-label="${esc(site.name)}">${MARK('mk-h', 46)}${WORDMARK}</a>
+    <button class="search-btn" type="button" aria-label="${esc(t.searchLabel)}" title="${esc(t.searchLabel)}" hidden>${icon('search', 22)}</button>
     <button class="menu-btn" type="button" popovertarget="menu" aria-label="${esc(t.menu)}">${icon('menu')}<span>${esc(t.menu)}</span></button>
     <nav id="menu" class="tabs" popover aria-label="${esc(t.menu)}">
       <ul>${tabs}</ul>
@@ -189,7 +191,7 @@ ${ld}
     </nav>
   </div>
 </header>
-<main id="main">
+<main id="main"${path === '/404.html' ? '' : ' data-pagefind-body'}>
 ${body}
 </main>
 <footer class="foot">
@@ -200,8 +202,13 @@ ${body}
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><ul class="foot-legal">${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><ul class="foot-legal">${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
 </footer>
+<dialog class="sitesearch" aria-label="${esc(t.searchLabel)}" data-lang="${lang}" data-none="${esc(t.searchNone)}" data-hint="${esc(t.searchHint)}">
+  <form class="search-form" method="dialog">${icon('search', 22)}<label class="vh" for="search-q">${esc(t.searchLabel)}</label><input id="search-q" type="search" autocomplete="off" placeholder="${esc(t.searchPlaceholder)}"><button class="search-close" type="button" aria-label="${esc(t.galleryClose)}">Esc</button></form>
+  <p class="search-status" aria-live="polite">${esc(t.searchHint)}</p>
+  <ul class="search-results"></ul>
+</dialog>
 ${chatWidget(lang, active)}
 </body>
 </html>
@@ -249,7 +256,7 @@ function home(lang) {
   <div>
     <h1>${t.heroTitle}</h1>
     <p class="lead">${esc(t.heroLead)}</p>
-    <div class="btns"><a class="btn pri" href="#topics">${esc(t.start)}</a><a class="btn soft" href="#guides">${esc(t.guidesTitle)}</a></div>
+    <div class="btns"><a class="btn pri" href="${url(lang, `/${plan.slug}/`)}">${esc(t.start)}</a><a class="btn soft" href="#guides">${esc(t.guidesTitle)}</a></div>
   </div>
   <div class="slider" aria-roledescription="carousel" aria-label="${lang === 'pl' ? 'Zdjęcia z Warszawy' : 'Photos of student life in Warsaw'}">${slides}<div class="dots">${dots}<button class="pause" type="button" data-pause="${lang === 'pl' ? 'Zatrzymaj pokaz' : 'Pause slideshow'}" data-play="${lang === 'pl' ? 'Wznów pokaz' : 'Play slideshow'}" aria-label="${lang === 'pl' ? 'Zatrzymaj pokaz' : 'Pause slideshow'}"><span class="i-pause"></span></button></div></div>
 </div></section>
@@ -257,6 +264,7 @@ function home(lang) {
   <h2>${esc(t.topicsTitle)}</h2>
   <ul class="tiles">${tiles}</ul>
 </div></section>
+<section class="sec compact"><div class="wrap"><a class="plan-cta" href="${url(lang, `/${plan.slug}/`)}"><span class="ic ic1">${icon('check', 28)}</span><span><strong>${esc(plan[lang].title)}</strong><span>${esc(t.planCta)}</span></span>${icon('arrow', 22)}</a>${HAS_MAP ? `<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>` : ''}</div></section>
 <section class="sec compact tint" id="guides"><div class="wrap">
   <h2>${esc(t.guidesTitle)}</h2>
   <ul class="gcards swipe">${Object.keys(guides).map((s) => guideCard(s, lang)).join('')}</ul>
@@ -337,6 +345,7 @@ function hub(tp, lang) {
   const dir = tp.directory ? directories[tp.directory] : null;
   const parts = [];
   if (tp.office) parts.push(officeCard(dir.office, lang));
+  if (tp.slug === 'explore' && HAS_MAP) parts.push(`<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>`);
   if (d.agency) parts.push(`<section class="note-box"><h2>${esc(d.agencyTitle)}</h2><p>${esc(d.agency)}</p></section>`);
   if (tp.guides.length) parts.push(`<h2>${esc(t.guidesTitle)}</h2><ul class="gcards">${tp.guides.map((s) => guideCard(s, lang)).join('')}</ul>`);
   if (dir) parts.push(directory(dir, lang, { title: d.dirTitle, intro: d.dirIntro }));
@@ -440,6 +449,27 @@ function guide(g, lang) {
   return layout({ lang, path, title: `${d.seo || d.title} | ${site.name}`, description: d.description, active: tp.slug, body, jsonld, ogImage: g.image });
 }
 
+function checklistPage(lang) {
+  const t = site[lang];
+  const d = plan[lang];
+  const path = `/${plan.slug}/`;
+  const trail = [[t.home, url(lang, '/')], [d.name, url(lang, path)]];
+  const total = d.groups.reduce((n, g) => n + g.tasks.length, 0);
+  let n = 0;
+  const body = `
+<section class="page-head"><div class="wrap head-grid">
+  <div>${crumbs(lang, trail)}<span class="kicker">${icon('check', 20)}${esc(d.name)}</span><h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p></div>
+  <div class="head-img">${picture(plan.image, lang, { eager: true })}</div>
+</div></section>
+<div class="wrap plan" data-key="wsl-30days" data-progress="${esc(d.progress)}" data-done="${esc(d.allDone)}">
+  <div class="plan-bar" hidden><div class="plan-meter"><span></span></div><p class="plan-count" aria-live="polite"></p><button class="btn soft sm plan-reset" type="button">${esc(d.reset)}</button></div>
+  ${d.groups.map((g) => `<section class="plan-group"><h2>${esc(g.h)}</h2><ol class="plan-list">${g.tasks.map((x) => { n += 1; return `<li class="plan-item"><label><input type="checkbox" data-id="${x.id}"><span class="plan-num" aria-hidden="true">${n}</span><span class="plan-text"><strong>${esc(x.t)}</strong><span>${esc(x.d)}</span></span></label><a class="plan-link" href="${x.link}">${esc(d.open)} ${icon('arrow', 18)}</a></li>`; }).join('')}</ol></section>`).join('\n  ')}
+</div>`;
+  const jsonld = [crumbsLd(trail), { '@context': 'https://schema.org', '@type': 'HowTo', name: d.title, description: d.description, totalTime: 'P30D', step: d.groups.flatMap((g) => g.tasks).map((x, i) => ({ '@type': 'HowToStep', position: i + 1, name: x.t, text: x.d, url: abs(x.link) })) }];
+  void total;
+  return layout({ lang, path, title: `${d.seo} | ${site.name}`, description: d.description, body, jsonld, ogImage: plan.image });
+}
+
 function infoPage(pg, lang) {
   const t = site[lang];
   const d = pg[lang];
@@ -465,6 +495,54 @@ function notFound(lang) {
     .replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"');
 }
 
+// ---------- map of every place with an address (needs content/geo.json, made by scripts/geocode.mjs) ----------
+const GEO = existsSync(join(ROOT, 'content/geo.json')) ? read('content/geo.json') : {};
+// Directory id -> the topic page it belongs to, in the order the filter chips show.
+const MAP_GROUPS = [['universities', 'universities'], ['housing', 'housing'], ['trc', 'residence-card'], ['help', 'free-help'], ['places', 'explore']];
+function mapPoints(lang) {
+  const pts = [];
+  for (const [id, slug] of MAP_GROUPS) {
+    const dir = directories[id];
+    if (!dir) continue;
+    for (const it of [...(dir.office ? [dir.office] : []), ...dir.items]) {
+      const pos = it.address && GEO[`${id}:${tr(it.name, 'en')}`];
+      if (!pos) continue;
+      const type = it === dir.office ? site[lang].dirOffice : dir.types[it.type][lang];
+      pts.push({ g: id, n: tr(it.name, lang), t: type, a: it.address, p: pos, m: mapsUrl(tr(it.name, it === dir.office ? 'pl' : 'en'), it.address, it.placeId), s: url(lang, `/${slug}/`) + '#list' });
+    }
+  }
+  return pts;
+}
+const HAS_MAP = mapPoints('en').length > 0;
+
+function mapPage(lang) {
+  const t = site[lang];
+  const d = t.map;
+  const path = '/map/';
+  const trail = [[t.home, url(lang, '/')], [d.name, url(lang, path)]];
+  const pts = mapPoints(lang);
+  const groups = MAP_GROUPS.filter(([id]) => pts.some((p) => p.g === id)).map(([id, slug]) => ({ id, slug, name: topicBySlug[slug][lang].name, n: pts.filter((p) => p.g === id).length }));
+  const chips = [`<button type="button" class="chip on" data-group="all" aria-pressed="true">${esc(d.all)} <b>${pts.length}</b></button>`]
+    .concat(groups.map((g) => `<button type="button" class="chip" data-group="${g.id}" aria-pressed="false"><i class="mdot m-${g.id}" aria-hidden="true"></i>${esc(g.name)} <b>${g.n}</b></button>`))
+    .join('');
+  const data = { points: pts, open: d.open, see: d.see, sections: Object.fromEntries(groups.map((g) => [g.id, g.name])) };
+  const body = `
+<section class="page-head map-head"><div class="wrap">
+  ${crumbs(lang, trail)}<span class="kicker">${icon('map', 20)}${esc(d.name)}</span><h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p>
+</div></section>
+<div class="wrap map-body">
+  <div class="chips-row map-chips" role="group" aria-label="${esc(d.name)}">${chips}</div>
+  <div class="map-frame"><div class="map-canvas" role="region" aria-label="${esc(d.title)}" data-hint="${esc(d.hint)}"><p class="map-loading">${esc(d.loading)}</p></div></div>
+  <p class="dir-note">${icon('info', 18)}<span>${esc(d.note)}</span></p>
+  <details class="map-list"><summary>${esc(d.list.replace('{n}', pts.length))}</summary>
+  ${groups.map((g) => `<section><h2><i class="mdot m-${g.id}" aria-hidden="true"></i><a href="${url(lang, `/${g.slug}/`)}">${esc(g.name)}</a></h2><ul>${pts.filter((p) => p.g === g.id).map((p) => `<li><a href="${p.m}" rel="noopener" target="_blank">${esc(p.n)}</a><span>${esc(p.a)}</span></li>`).join('')}</ul></section>`).join('\n  ')}
+  </details>
+</div>
+<script type="application/json" id="map-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+  const jsonld = [crumbsLd(trail), { '@context': 'https://schema.org', '@type': 'Map', name: d.title, description: d.description, url: abs(url(lang, path)), mapType: 'https://schema.org/VenueMap' }];
+  return layout({ lang, path, title: `${d.seo} | ${site.name}`, description: d.description, active: 'explore', body, jsonld, ogImage: 'skyline' });
+}
+
 // ---------- write everything ----------
 rmSync(OUT, { recursive: true, force: true });
 const written = [];
@@ -481,6 +559,8 @@ for (const lang of LANGS) {
   write(lang, '/', home(lang));
   for (const tp of topics) write(lang, `/${tp.slug}/`, hub(tp, lang));
   for (const g of Object.values(guides)) write(lang, `/guides/${g.slug}/`, guide(g, lang));
+  write(lang, `/${plan.slug}/`, checklistPage(lang));
+  if (HAS_MAP) write(lang, '/map/', mapPage(lang));
   for (const pg of info.pages) write(lang, `/${pg.slug}/`, infoPage(pg, lang));
   write(lang, '/404.html', notFound(lang));
 }
@@ -491,6 +571,8 @@ for (const lang of LANGS) {
   ogList.push({ key: ogKey(lang, '/'), title: site[lang].ogHome, kicker: site.name, image: 'group' });
   for (const tp of topics) ogList.push({ key: ogKey(lang, `/${tp.slug}/`), title: tp[lang].seo || tp[lang].title, kicker: tp[lang].name, image: tp.image });
   for (const g of Object.values(guides)) ogList.push({ key: ogKey(lang, `/guides/${g.slug}/`), title: g[lang].seo || g[lang].h1, kicker: site[lang].guideWord, image: g.image });
+  ogList.push({ key: ogKey(lang, `/${plan.slug}/`), title: plan[lang].title, kicker: plan[lang].name, image: plan.image });
+  if (HAS_MAP) ogList.push({ key: ogKey(lang, '/map/'), title: site[lang].map.title, kicker: site[lang].map.name, image: 'skyline' });
   for (const pg of info.pages) ogList.push({ key: ogKey(lang, `/${pg.slug}/`), title: pg[lang].title, kicker: site.name, image: pg.image });
 }
 writeFileSync(join(OUT, 'og-list.json'), JSON.stringify(ogList, null, 1));
@@ -535,6 +617,7 @@ for (const lang of LANGS) {
       add(lang, tr(it.name, lang), `/${tp.slug}/`, parts.join(' '));
     }
   }
+  add(lang, plan[lang].title, `/${plan.slug}/`, [plan[lang].intro, ...plan[lang].groups.flatMap((g) => [g.h + ':', ...g.tasks.map((x) => `- ${x.t}: ${x.d} (${x.link})`)])].join('\n'));
   for (const pg of info.pages) add(lang, pg[lang].title, `/${pg.slug}/`, [pg[lang].intro, ...pg[lang].sections.map((x) => `${x.h}: ${x.body.replaceAll('{email}', info.email)}`)].join('\n'));
   for (const g of Object.values(guides)) {
     const d = g[lang];

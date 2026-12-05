@@ -1,0 +1,68 @@
+{
+  "slug": "first-30-days",
+  "image": "bikesnow",
+  "en": {
+    "name": "First 30 days",
+    "seo": "First 30 days in Warsaw: student checklist",
+    "title": "Your first 30 days in Warsaw: the student checklist",
+    "description": "A step-by-step checklist for international students arriving in Warsaw: housing, SIM card, PESEL, bank, NFZ, residence card and more. Your progress is saved on your phone.",
+    "intro": "Everything to sort out after you arrive, in a sensible order. Tick each task as you finish it. Your progress is saved on this device only.",
+    "progress": "{done} of {total} done",
+    "reset": "Start over",
+    "allDone": "All done. Welcome to Warsaw!",
+    "open": "Open the guide",
+    "groups": [
+      { "h": "First days", "tasks": [
+        { "id": "home", "t": "Secure a place to live", "d": "Compare student residences, agencies and university dorms, and check the contract before you pay.", "link": "/housing/" },
+        { "id": "sim", "t": "Get a Polish SIM card", "d": "A Polish number makes banking, deliveries and official texts much easier.", "link": "/guides/sim-card/" },
+        { "id": "transport", "t": "Learn how tickets and the student discount work", "d": "Buses, trams, metro and SKM trains use one ticket system.", "link": "/guides/transport/" },
+        { "id": "studentcard", "t": "Collect your student card from your university", "d": "Your student ID is the proof you need for the public transport discount.", "link": "/guides/transport/" }
+      ]},
+      { "h": "First two weeks", "tasks": [
+        { "id": "pesel", "t": "Get your PESEL number", "d": "You need it for many everyday services, from banks to doctors.", "link": "/guides/pesel/" },
+        { "id": "bank", "t": "Open a Polish bank account", "d": "Pay rent, receive a scholarship or salary and use local payment apps.", "link": "/guides/bank-account/" },
+        { "id": "nfz", "t": "Sort out your health insurance (NFZ)", "d": "Check if you are covered and how to sign up as a student.", "link": "/guides/nfz/" },
+        { "id": "trusted", "t": "Set up a Trusted Profile (Profil Zaufany)", "d": "Your login for Polish online public services, including the residence card system.", "link": "/guides/residence-card/" }
+      ]},
+      { "h": "First month", "tasks": [
+        { "id": "trc", "t": "Plan your residence card (TRC) application", "d": "Apply while your current stay is still legal. Check what you need first.", "link": "/guides/residence-card/" },
+        { "id": "work", "t": "Check the rules before you take a job", "d": "What students can do, and which documents an employer will ask for.", "link": "/guides/work-while-studying/" },
+        { "id": "scholarships", "t": "Look for scholarships", "d": "Government, international and university funding for international students.", "link": "/scholarships/" },
+        { "id": "freehelp", "t": "Save the free help contacts", "d": "Free legal and integration support for foreigners in Warsaw, in case you ever need it.", "link": "/free-help/" },
+        { "id": "explore", "t": "Explore the city", "d": "Free museum days, parks and places students love.", "link": "/explore/" }
+      ]}
+    ]
+  },
+  "pl": {
+    "name": "Pierwsze 30 dni",
+    "seo": "Pierwsze 30 dni w Warszawie: lista dla studenta",
+    "title": "Pierwsze 30 dni w Warszawie: lista kontrolna dla studenta",
+    "description": "Lista krok po kroku dla studentów zagranicznych w Warszawie: mieszkanie, karta SIM, PESEL, bank, NFZ, karta pobytu i więcej. Postęp zapisuje się na Twoim telefonie.",
+    "intro": "Wszystko, co trzeba załatwić po przyjeździe, w rozsądnej kolejności. Zaznaczaj zadania po ich wykonaniu. Postęp zapisuje się tylko na tym urządzeniu.",
+    "progress": "Zrobione: {done} z {total}",
+    "reset": "Zacznij od nowa",
+    "allDone": "Wszystko gotowe. Witaj w Warszawie!",
+    "open": "Otwórz poradnik",
+    "groups": [
+      { "h": "Pierwsze dni", "tasks": [
+        { "id": "home", "t": "Znajdź miejsce do mieszkania", "d": "Porównaj akademiki prywatne, agencje i domy studenckie uczelni i sprawdź umowę, zanim zapłacisz.", "link": "/pl/housing/" },
+        { "id": "sim", "t": "Kup polską kartę SIM", "d": "Polski numer ułatwia bankowość, dostawy i wiadomości z urzędów.", "link": "/pl/guides/sim-card/" },
+        { "id": "transport", "t": "Poznaj bilety i zniżkę studencką", "d": "Autobusy, tramwaje, metro i pociągi SKM działają w jednym systemie biletowym.", "link": "/pl/guides/transport/" },
+        { "id": "studentcard", "t": "Odbierz legitymację studencką", "d": "Legitymacja jest dowodem uprawnienia do zniżki w komunikacji miejskiej.", "link": "/pl/guides/transport/" }
+      ]},
+      { "h": "Pierwsze dwa tygodnie", "tasks": [
+        { "id": "pesel", "t": "Uzyskaj numer PESEL", "d": "Jest potrzebny w wielu codziennych sprawach, od banku po lekarza.", "link": "/pl/guides/pesel/" },
+        { "id": "bank", "t": "Załóż konto w polskim banku", "d": "Płać czynsz, odbieraj stypendium lub wynagrodzenie i korzystaj z lokalnych płatności.", "link": "/pl/guides/bank-account/" },
+        { "id": "nfz", "t": "Załatw ubezpieczenie zdrowotne (NFZ)", "d": "Sprawdź, czy jesteś ubezpieczony i jak zgłosić się jako student.", "link": "/pl/guides/nfz/" },
+        { "id": "trusted", "t": "Załóż Profil Zaufany", "d": "Twój login do polskich e-usług publicznych, także do systemu kart pobytu.", "link": "/pl/guides/residence-card/" }
+      ]},
+      { "h": "Pierwszy miesiąc", "tasks": [
+        { "id": "trc", "t": "Zaplanuj wniosek o kartę pobytu", "d": "Złóż go, póki Twój obecny pobyt jest legalny. Najpierw sprawdź, czego potrzebujesz.", "link": "/pl/guides/residence-card/" },
+        { "id": "work", "t": "Sprawdź zasady, zanim podejmiesz pracę", "d": "Co mogą studenci i jakich dokumentów zażąda pracodawca.", "link": "/pl/guides/work-while-studying/" },
+        { "id": "scholarships", "t": "Poszukaj stypendium", "d": "Rządowe, międzynarodowe i uczelniane wsparcie dla studentów zagranicznych.", "link": "/pl/scholarships/" },
+        { "id": "freehelp", "t": "Zapisz kontakty do bezpłatnej pomocy", "d": "Bezpłatne wsparcie prawne i integracyjne dla cudzoziemców w Warszawie, na wszelki wypadek.", "link": "/pl/free-help/" },
+        { "id": "explore", "t": "Poznaj miasto", "d": "Bezpłatne dni w muzeach, parki i miejsca lubiane przez studentów.", "link": "/pl/explore/" }
+      ]}
+    ]
+  }
+}
