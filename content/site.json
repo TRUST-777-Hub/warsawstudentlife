@@ -144,7 +144,12 @@
           "Who helps foreigners integrate in Warsaw?"
         ]
       }
-    }
+    },
+    "galleryTitle": "Warsaw in photos",
+    "galleryIntro": "A look at the city you will study in: the Palace of Culture, the Old Town, trams, metro and the Vistula, through the seasons. Tap a photo to see it bigger.",
+    "galleryClose": "Close",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo"
   },
   "pl": {
     "lang": "pl",
@@ -278,6 +283,11 @@
           "Kto pomaga cudzoziemcom w integracji w Warszawie?"
         ]
       }
-    }
+    },
+    "galleryTitle": "Warszawa na zdjęciach",
+    "galleryIntro": "Miasto, w którym będziesz studiować: Pałac Kultury, Stare Miasto, tramwaje, metro i Wisła o każdej porze roku. Kliknij zdjęcie, aby je powiększyć.",
+    "galleryClose": "Zamknij",
+    "galleryPrev": "Poprzednie zdjęcie",
+    "galleryNext": "Następne zdjęcie"
   }
 }

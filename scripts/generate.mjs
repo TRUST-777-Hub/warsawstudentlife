@@ -33,7 +33,7 @@ const LANGS = ['en', 'pl'];
 const MARK = (id, size) =>
   `<svg class="mark" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c8a5f"/><stop offset="1" stop-color="#0d5a3f"/></linearGradient></defs><path d="M32 3C19.3 3 9 13.1 9 25.7 9 43 32 61 32 61s23-18 23-35.3C55 13.1 44.7 3 32 3z" fill="url(#${id})"/><path d="M19 20l6 15 7-11 7 11 6-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="46" r="3.5" fill="#ffc928"/></svg>`;
 const WORDMARK = '<span class="word"><b>Warsaw</b><small>Student Life</small></span>';
-const HOME_SLIDES = ['group', 'pkin', 'steps', 'ebus', 'bench'];
+const HOME_SLIDES = ['group', 'oldtownpark', 'bikesnow', 'ebus', 'pkinwalk'];
 
 // ---------- small helpers ----------
 const esc = (s) =>
@@ -333,6 +333,14 @@ function hub(tp, lang) {
     <table class="days"><thead><tr><th scope="col">${esc(d.dayCol)}</th><th scope="col">${esc(d.placesCol)}</th></tr></thead><tbody>
     ${dir.freeDays.map((r) => `<tr><th scope="row">${esc(r[lang])}</th><td>${esc(r.places[lang])}</td></tr>`).join('')}</tbody></table>
     <p class="src-line">${t.source}: ${dir.freeSource.map((s) => `<a href="${s.url}" rel="noopener" target="_blank">${esc(s.name)}</a>`).join(', ')}</p></section>`);
+  if (tp.gallery)
+    parts.push(`<section class="gallery" id="gallery" aria-labelledby="gal-h"><h2 id="gal-h">${esc(t.galleryTitle)}</h2><p>${esc(t.galleryIntro)}</p>
+    <ul class="gal-grid">${tp.gallery.map((n) => `<li><a href="/img/${n}-1600.webp" data-cap="${esc(images[n][lang])}">${picture(n, lang, { sizes: '(max-width: 640px) 50vw, 280px' })}</a></li>`).join('')}</ul>
+    <dialog class="lightbox" aria-label="${esc(t.galleryTitle)}"><figure><img alt=""><figcaption></figcaption></figure>
+      <button class="lb-btn lb-close" type="button" aria-label="${esc(t.galleryClose)}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <button class="lb-btn lb-prev" type="button" aria-label="${esc(t.galleryPrev)}"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="lb-btn lb-next" type="button" aria-label="${esc(t.galleryNext)}"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </dialog></section>`);
   if (d.tips) parts.push(`<ul class="tips">${d.tips.map((x) => `<li>${icon('check', 20)}<span>${esc(x)}</span></li>`).join('')}</ul>`);
   parts.push(`<h2 class="links-h">${esc(t.officialLinks)}</h2>${officialLinks(d.links)}`);
   const body = `

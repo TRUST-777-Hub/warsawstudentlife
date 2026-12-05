@@ -1,474 +1,489 @@
 [
- {
-  "slug": "universities",
-  "icon": "uni",
-  "image": "library",
-  "guides": [],
-  "directory": "universities",
-  "en": {
-   "name": "Universities",
-   "tagline": "{n} Warsaw universities",
-   "title": "Universities in Warsaw for international students: public and private",
-   "description": "{n} public and private universities in Warsaw, with addresses, official websites, study.gov.pl profiles and map links.",
-   "intro": "Public and private universities in Warsaw that accept international students. Compare what each one is known for, then open its official website or Google Maps.",
-   "dirTitle": "Warsaw universities",
-   "dirIntro": "Filter public or private, or search by name or field of study.",
-   "tips": [
-    "Admission for international students usually runs through each university's own online system, often in spring and summer. Check the dates on the university's website.",
-    "Public universities in Poland charge fees to most non-EU students for programmes in English. Fees are set by each university.",
-    "Your university signs part of your residence card application in MOS, so ask the international office early."
-   ],
-   "links": [
-    {
-     "title": "Study in Poland: official portal for international students",
-     "url": "https://study.gov.pl/",
-     "site": "NAWA / study.gov.pl"
+  {
+    "slug": "universities",
+    "icon": "uni",
+    "image": "uwgate",
+    "guides": [],
+    "directory": "universities",
+    "en": {
+      "name": "Universities",
+      "tagline": "{n} Warsaw universities",
+      "title": "Universities in Warsaw for international students: public and private",
+      "description": "{n} public and private universities in Warsaw, with addresses, official websites, study.gov.pl profiles and map links.",
+      "intro": "Public and private universities in Warsaw that accept international students. Compare what each one is known for, then open its official website or Google Maps.",
+      "dirTitle": "Warsaw universities",
+      "dirIntro": "Filter public or private, or search by name or field of study.",
+      "tips": [
+        "Admission for international students usually runs through each university's own online system, often in spring and summer. Check the dates on the university's website.",
+        "Public universities in Poland charge fees to most non-EU students for programmes in English. Fees are set by each university.",
+        "Your university signs part of your residence card application in MOS, so ask the international office early."
+      ],
+      "links": [
+        {
+          "title": "Study in Poland: official portal for international students",
+          "url": "https://study.gov.pl/",
+          "site": "NAWA / study.gov.pl"
+        },
+        {
+          "title": "Recognition of foreign diplomas",
+          "url": "https://nawa.gov.pl/en/recognition",
+          "site": "NAWA"
+        }
+      ],
+      "seo": "Universities in Warsaw for foreign students"
     },
-    {
-     "title": "Recognition of foreign diplomas",
-     "url": "https://nawa.gov.pl/en/recognition",
-     "site": "NAWA"
+    "pl": {
+      "name": "Uczelnie",
+      "tagline": "{n} uczelni w Warszawie",
+      "title": "Uczelnie w Warszawie dla studentów zagranicznych: publiczne i niepubliczne",
+      "description": "{n} uczelni publicznych i niepublicznych w Warszawie, z adresami, stronami uczelni, profilami na study.gov.pl i mapą.",
+      "intro": "Publiczne i niepubliczne uczelnie w Warszawie, które przyjmują studentów zagranicznych. Porównaj, z czego słynie każda z nich, i otwórz jej stronę albo Mapy Google.",
+      "dirTitle": "Uczelnie w Warszawie",
+      "dirIntro": "Filtruj uczelnie publiczne lub niepubliczne albo szukaj po nazwie lub kierunku.",
+      "tips": [
+        "Rekrutacja dla cudzoziemców zwykle odbywa się przez system internetowy danej uczelni, często wiosną i latem. Sprawdź terminy na stronie uczelni.",
+        "Uczelnie publiczne pobierają od większości studentów spoza UE opłaty za studia po angielsku. Wysokość opłat ustala każda uczelnia.",
+        "Uczelnia podpisuje część Twojego wniosku o kartę pobytu w MOS, więc skontaktuj się wcześnie z biurem dla cudzoziemców."
+      ],
+      "links": [
+        {
+          "title": "Study in Poland: oficjalny portal dla studentów zagranicznych",
+          "url": "https://study.gov.pl/",
+          "site": "NAWA / study.gov.pl"
+        },
+        {
+          "title": "Uznawanie dyplomów zagranicznych",
+          "url": "https://nawa.gov.pl/en/recognition",
+          "site": "NAWA"
+        }
+      ],
+      "seo": "Uczelnie w Warszawie dla cudzoziemców"
     }
-   ],
-   "seo": "Universities in Warsaw for foreign students"
   },
-  "pl": {
-   "name": "Uczelnie",
-   "tagline": "{n} uczelni w Warszawie",
-   "title": "Uczelnie w Warszawie dla studentów zagranicznych: publiczne i niepubliczne",
-   "description": "{n} uczelni publicznych i niepublicznych w Warszawie, z adresami, stronami uczelni, profilami na study.gov.pl i mapą.",
-   "intro": "Publiczne i niepubliczne uczelnie w Warszawie, które przyjmują studentów zagranicznych. Porównaj, z czego słynie każda z nich, i otwórz jej stronę albo Mapy Google.",
-   "dirTitle": "Uczelnie w Warszawie",
-   "dirIntro": "Filtruj uczelnie publiczne lub niepubliczne albo szukaj po nazwie lub kierunku.",
-   "tips": [
-    "Rekrutacja dla cudzoziemców zwykle odbywa się przez system internetowy danej uczelni, często wiosną i latem. Sprawdź terminy na stronie uczelni.",
-    "Uczelnie publiczne pobierają od większości studentów spoza UE opłaty za studia po angielsku. Wysokość opłat ustala każda uczelnia.",
-    "Uczelnia podpisuje część Twojego wniosku o kartę pobytu w MOS, więc skontaktuj się wcześnie z biurem dla cudzoziemców."
-   ],
-   "links": [
-    {
-     "title": "Study in Poland: oficjalny portal dla studentów zagranicznych",
-     "url": "https://study.gov.pl/",
-     "site": "NAWA / study.gov.pl"
+  {
+    "slug": "housing",
+    "icon": "home",
+    "image": "skyline",
+    "guides": [],
+    "directory": "housing",
+    "en": {
+      "name": "Housing",
+      "tagline": "{n} places to live, with ratings",
+      "title": "Student housing in Warsaw: residences, agencies and university dorms",
+      "description": "{n} student residences, room agencies and university dorms in Warsaw, with Google ratings, addresses, phone numbers and map links.",
+      "intro": "Private student residences, room agencies and university dorms in Warsaw. Filter by type, compare ratings, call them or open each place on Google Maps.",
+      "tips": [
+        "University dorms are usually only for students of that university. Ask your university's dorm office how to apply.",
+        "Read the whole contract before you sign or pay a deposit, and ask for a version in a language you understand.",
+        "Prices and free rooms change quickly, so contact the place directly before you plan around it."
+      ],
+      "links": [
+        {
+          "title": "Help Center for Foreigners (free advice, including on rental problems)",
+          "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
+          "site": "Ocalenie Foundation"
+        }
+      ],
+      "seo": "Student housing in Warsaw: dorms and rooms"
     },
-    {
-     "title": "Uznawanie dyplomów zagranicznych",
-     "url": "https://nawa.gov.pl/en/recognition",
-     "site": "NAWA"
+    "pl": {
+      "name": "Zakwaterowanie",
+      "tagline": "{n} miejsc do mieszkania, z ocenami",
+      "title": "Zakwaterowanie dla studentów w Warszawie: akademiki prywatne, agencje i akademiki uczelni",
+      "description": "{n} prywatnych akademików, agencji pokoi i akademików uczelni w Warszawie, z ocenami Google, adresami, numerami telefonów i mapą.",
+      "intro": "Prywatne akademiki, agencje pokoi i akademiki uczelni w Warszawie. Filtruj według rodzaju, porównuj oceny, dzwoń albo otwieraj każde miejsce w Mapach Google.",
+      "tips": [
+        "Akademiki uczelni są zwykle tylko dla studentów danej uczelni. Zapytaj w dziale akademików swojej uczelni, jak złożyć wniosek.",
+        "Przeczytaj całą umowę, zanim ją podpiszesz lub wpłacisz kaucję, i poproś o wersję w języku, który rozumiesz.",
+        "Ceny i wolne pokoje szybko się zmieniają, więc skontaktuj się z miejscem bezpośrednio."
+      ],
+      "links": [
+        {
+          "title": "Centrum Pomocy Cudzoziemcom (bezpłatne porady, także w sprawach najmu)",
+          "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
+          "site": "Fundacja Ocalenie"
+        }
+      ],
+      "seo": "Akademiki i pokoje dla studentów w Warszawie"
     }
-   ],
-   "seo": "Uczelnie w Warszawie dla cudzoziemców"
+  },
+  {
+    "slug": "residence-card",
+    "icon": "card",
+    "image": "flag",
+    "guides": [
+      "residence-card",
+      "work-while-studying"
+    ],
+    "directory": "trc",
+    "office": true,
+    "checklist": true,
+    "en": {
+      "name": "Residence card",
+      "tagline": "Official office and {n} agencies",
+      "title": "Residence card (TRC) help in Warsaw: the official office, agencies and lawyers",
+      "description": "Where to apply for a residence card in Warsaw, how to do it yourself in MOS, and {n} immigration agencies and lawyers with Google ratings, plus how to spot a scam.",
+      "intro": "Only the Mazowiecki Voivodeship Office decides residence card cases in Warsaw. You can apply yourself online in MOS, or pay an agency or lawyer to prepare your case for you.",
+      "agencyTitle": "Do you need an agency?",
+      "agency": "For a simple student application, applying yourself in MOS is often enough. The only official costs are the stamp duty (340 to 640 PLN, depending on the permit type) and 100 PLN for the card. An agency or lawyer is worth paying for when your case is complicated: an appeal after a refusal, a change of purpose (for example from study to work), or long delays. No agency can guarantee a decision or speed up the office.",
+      "dirTitle": "Agencies and immigration lawyers in Warsaw",
+      "dirIntro": "\"Immigration lawyer\" or \"Consultancy\" is how each firm describes itself on Google. Before relying on legal advice, check that the lawyer holds a Polish bar title (adwokat or radca prawny).",
+      "checkTitle": "How to tell a real agency from a scam",
+      "checkIntro": "A real agency gives you a written contract, a fixed price and access to your own case. Check these before you pay:",
+      "checks": [
+        "The company is registered: look up its name or NIP in the <a href=\"https://ekrs.ms.gov.pl/\" rel=\"noopener\" target=\"_blank\">court register (KRS)</a> or the <a href=\"https://aplikacja.ceidg.gov.pl/\" rel=\"noopener\" target=\"_blank\">business register (CEIDG)</a>.",
+        "The lawyer is real: an adwokat appears in the <a href=\"https://rejestradwokatow.pl/\" rel=\"noopener\" target=\"_blank\">bar register</a>, a radca prawny in the <a href=\"https://rejestrradcow.pl/\" rel=\"noopener\" target=\"_blank\">legal advisers' register</a>.",
+        "You get a signed contract listing the price, what is included (filing, appeal, going with you to fingerprints) and the refund rules.",
+        "You keep your own MOS login and can see your case yourself. The power of attorney (pełnomocnictwo) names the firm, and you can cancel it.",
+        "Official fees are paid to the voivodeship office, not into the agency's account, unless the contract lists them separately."
+      ],
+      "flagsTitle": "Red flags",
+      "flags": [
+        "A promise of a positive decision or a fixed date. Only the voivode decides.",
+        "Cash only, no invoice, or a request to keep your original passport.",
+        "An offer to add a fake job contract, address or enrolment. That puts your stay at risk.",
+        "No office address you can visit, or contact only through WhatsApp."
+      ],
+      "links": [
+        {
+          "title": "MOS portal: apply online",
+          "url": "https://mos.cudzoziemcy.gov.pl/",
+          "site": "mos.cudzoziemcy.gov.pl"
+        },
+        {
+          "title": "About the MOS system",
+          "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
+          "site": "gov.pl, Office for Foreigners"
+        },
+        {
+          "title": "MOS questions and answers",
+          "url": "https://www.gov.pl/web/udsc-en/mos-QA",
+          "site": "gov.pl, Office for Foreigners"
+        }
+      ],
+      "seo": "Residence card help in Warsaw"
+    },
+    "pl": {
+      "name": "Karta pobytu",
+      "tagline": "Oficjalny urząd i {n} agencji",
+      "title": "Pomoc z kartą pobytu w Warszawie: oficjalny urząd, agencje i prawnicy",
+      "description": "Gdzie złożyć wniosek o kartę pobytu w Warszawie, jak zrobić to samodzielnie w MOS oraz {n} agencji i prawników imigracyjnych z ocenami Google. Do tego: jak rozpoznać oszustwo.",
+      "intro": "O kartach pobytu w Warszawie decyduje wyłącznie Mazowiecki Urząd Wojewódzki. Możesz złożyć wniosek samodzielnie online w MOS albo zapłacić agencji lub prawnikowi za przygotowanie sprawy.",
+      "agencyTitle": "Czy potrzebujesz agencji?",
+      "agency": "Przy prostym wniosku studenckim zwykle wystarczy złożyć go samodzielnie w MOS. Jedyne oficjalne koszty to opłata skarbowa (od 340 do 640 zł, zależnie od rodzaju zezwolenia) i 100 zł za kartę. Agencja lub prawnik przydaje się przy trudniejszej sprawie: odwołaniu po odmowie, zmianie celu pobytu (np. ze studiów na pracę) albo długich opóźnieniach. Żadna agencja nie zagwarantuje decyzji ani nie przyspieszy urzędu.",
+      "dirTitle": "Agencje i prawnicy imigracyjni w Warszawie",
+      "dirIntro": "„Prawnik imigracyjny” lub „Firma doradcza” to opis, jakim każda firma przedstawia się w Google. Zanim zaufasz poradzie prawnej, sprawdź, czy prawnik ma polski tytuł zawodowy (adwokat lub radca prawny).",
+      "checkTitle": "Jak odróżnić prawdziwą agencję od oszustwa",
+      "checkIntro": "Prawdziwa agencja daje pisemną umowę, stałą cenę i dostęp do Twojej sprawy. Sprawdź to, zanim zapłacisz:",
+      "checks": [
+        "Firma jest zarejestrowana: wyszukaj jej nazwę lub NIP w <a href=\"https://ekrs.ms.gov.pl/\" rel=\"noopener\" target=\"_blank\">Krajowym Rejestrze Sądowym (KRS)</a> albo w <a href=\"https://aplikacja.ceidg.gov.pl/\" rel=\"noopener\" target=\"_blank\">CEIDG</a>.",
+        "Prawnik jest prawdziwy: adwokat figuruje w <a href=\"https://rejestradwokatow.pl/\" rel=\"noopener\" target=\"_blank\">rejestrze adwokatów</a>, a radca prawny w <a href=\"https://rejestrradcow.pl/\" rel=\"noopener\" target=\"_blank\">rejestrze radców prawnych</a>.",
+        "Dostajesz podpisaną umowę z ceną, zakresem usługi (złożenie wniosku, odwołanie, pomoc przy odciskach palców) i zasadami zwrotu.",
+        "Zachowujesz własny login do MOS i sam widzisz swoją sprawę. Pełnomocnictwo wskazuje firmę i możesz je odwołać.",
+        "Opłaty urzędowe wpłacasz do urzędu wojewódzkiego, a nie na konto agencji, chyba że umowa wymienia je osobno."
+      ],
+      "flagsTitle": "Sygnały ostrzegawcze",
+      "flags": [
+        "Obietnica pozytywnej decyzji lub konkretnego terminu. Decyduje tylko wojewoda.",
+        "Tylko gotówka, brak faktury albo prośba o zatrzymanie oryginału paszportu.",
+        "Propozycja dopisania fikcyjnej umowy o pracę, adresu lub zaświadczenia ze studiów. To zagraża Twojemu pobytowi.",
+        "Brak biura, które można odwiedzić, albo kontakt tylko przez WhatsApp."
+      ],
+      "links": [
+        {
+          "title": "Portal MOS: wniosek online",
+          "url": "https://mos.cudzoziemcy.gov.pl/",
+          "site": "mos.cudzoziemcy.gov.pl"
+        },
+        {
+          "title": "Informacje o systemie MOS",
+          "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
+          "site": "gov.pl, Urząd do Spraw Cudzoziemców"
+        },
+        {
+          "title": "MOS: pytania i odpowiedzi",
+          "url": "https://www.gov.pl/web/udsc-en/mos-QA",
+          "site": "gov.pl, Urząd do Spraw Cudzoziemców"
+        }
+      ],
+      "seo": "Pomoc z kartą pobytu w Warszawie"
+    }
+  },
+  {
+    "slug": "documents",
+    "icon": "doc",
+    "image": "metro",
+    "guides": [
+      "pesel",
+      "bank-account",
+      "sim-card"
+    ],
+    "en": {
+      "name": "Documents",
+      "title": "Documents for international students in Warsaw: PESEL, bank account and SIM card",
+      "description": "Step-by-step guides for international students in Warsaw: getting a PESEL and Trusted Profile, opening a bank account and registering a Polish SIM card.",
+      "intro": "The everyday paperwork after you arrive: your PESEL number and Trusted Profile, a Polish bank account and a registered SIM card.",
+      "links": [
+        {
+          "title": "Get a PESEL: service for foreigners",
+          "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
+          "site": "gov.pl"
+        },
+        {
+          "title": "Profil Zaufany (Trusted Profile)",
+          "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany",
+          "site": "gov.pl"
+        }
+      ],
+      "tagline": "PESEL, bank account and SIM card",
+      "seo": "PESEL, bank account and SIM for students"
+    },
+    "pl": {
+      "name": "Dokumenty",
+      "title": "Dokumenty dla studentów z zagranicy w Warszawie: PESEL, konto bankowe i karta SIM",
+      "description": "Poradniki krok po kroku dla studentów z zagranicy w Warszawie: PESEL i Profil Zaufany, konto bankowe i rejestracja polskiej karty SIM.",
+      "intro": "Codzienne formalności po przyjeździe: numer PESEL i Profil Zaufany, polskie konto bankowe i zarejestrowana karta SIM.",
+      "links": [
+        {
+          "title": "Numer PESEL dla cudzoziemców",
+          "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
+          "site": "gov.pl"
+        },
+        {
+          "title": "Profil Zaufany",
+          "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany",
+          "site": "gov.pl"
+        }
+      ],
+      "tagline": "PESEL, konto bankowe i karta SIM",
+      "seo": "PESEL, konto bankowe i SIM dla studentów"
+    }
+  },
+  {
+    "slug": "health",
+    "icon": "heart",
+    "image": "bench",
+    "guides": [
+      "nfz"
+    ],
+    "en": {
+      "name": "Health",
+      "title": "Health insurance and NFZ for international students",
+      "description": "How public health insurance (NFZ) works for international students in Warsaw, what it costs and how to sign up.",
+      "intro": "Students from outside the EU can join Poland's public health system through NFZ. Students from the EU usually use their European Health Insurance Card.",
+      "links": [
+        {
+          "title": "Health insurance for students",
+          "url": "https://study.gov.pl/health-insurance",
+          "site": "study.gov.pl"
+        },
+        {
+          "title": "Voluntary health insurance, step by step",
+          "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie",
+          "site": "nfz.gov.pl"
+        }
+      ],
+      "tagline": "NFZ public health insurance",
+      "seo": "NFZ health insurance for foreign students"
+    },
+    "pl": {
+      "name": "Zdrowie",
+      "title": "Ubezpieczenie zdrowotne i NFZ dla studentów zagranicznych",
+      "description": "Jak działa publiczne ubezpieczenie zdrowotne (NFZ) dla studentów zagranicznych w Warszawie, ile kosztuje i jak je uzyskać.",
+      "intro": "Studenci spoza UE mogą korzystać z publicznej opieki zdrowotnej dzięki umowie z NFZ. Studenci z UE zwykle korzystają z Europejskiej Karty Ubezpieczenia Zdrowotnego.",
+      "links": [
+        {
+          "title": "Ubezpieczenie zdrowotne dla studentów",
+          "url": "https://study.gov.pl/health-insurance",
+          "site": "study.gov.pl"
+        },
+        {
+          "title": "Dobrowolne ubezpieczenie zdrowotne krok po kroku",
+          "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie",
+          "site": "nfz.gov.pl"
+        }
+      ],
+      "tagline": "Publiczne ubezpieczenie NFZ",
+      "seo": "Ubezpieczenie NFZ dla studentów z zagranicy"
+    }
+  },
+  {
+    "slug": "explore",
+    "icon": "map",
+    "image": "pkinfront",
+    "guides": [
+      "transport"
+    ],
+    "directory": "places",
+    "freeDays": true,
+    "en": {
+      "name": "Explore",
+      "tagline": "{n} must-visit places",
+      "title": "Must-visit places in Warsaw for international students",
+      "description": "{n} museums, historic places, parks and viewpoints in Warsaw with Google ratings, how long to allow, and the free museum days.",
+      "intro": "Start with the Warsaw Uprising Museum and POLIN: together they explain why the city looks the way it does. Then walk the Royal Route from the Royal Castle down Krakowskie Przedmieście and Nowy Świat.",
+      "freeTitle": "Free museum days",
+      "freeIntro": "Polish state museums offer one free day a week for their permanent exhibition, so you can see almost everything here for 0 PLN. Free days change and free tickets often run out, so check the museum's own site the week you go and arrive early. On other days, show your Polish student ID (legitymacja studencka) for a reduced ticket.",
+      "dayCol": "Day",
+      "placesCol": "Free permanent exhibitions",
+      "tips": [
+        "Book timed tickets online for the Warsaw Uprising Museum and the Copernicus Science Centre: queues are long at weekends.",
+        "The Old Town was almost entirely destroyed in 1944 and rebuilt from paintings and plans. It is now a UNESCO World Heritage Site."
+      ],
+      "links": [
+        {
+          "title": "Free museums in Warsaw",
+          "url": "https://muzea.waw.pl/en/guides/free-museums-warsaw/",
+          "site": "muzea.waw.pl"
+        }
+      ],
+      "seo": "Must-visit places in Warsaw for students"
+    },
+    "pl": {
+      "name": "Odkrywaj",
+      "tagline": "{n} miejsc, które warto zobaczyć",
+      "title": "Miejsca w Warszawie, które warto zobaczyć: przewodnik dla studentów zagranicznych",
+      "description": "{n} muzeów, miejsc historycznych, parków i punktów widokowych w Warszawie z ocenami Google, czasem zwiedzania i bezpłatnymi dniami w muzeach.",
+      "intro": "Zacznij od Muzeum Powstania Warszawskiego i POLIN: razem wyjaśniają, dlaczego miasto wygląda tak, jak wygląda. Potem przejdź Traktem Królewskim od Zamku Królewskiego przez Krakowskie Przedmieście i Nowy Świat.",
+      "freeTitle": "Bezpłatne dni w muzeach",
+      "freeIntro": "Państwowe muzea w Polsce raz w tygodniu udostępniają wystawy stałe bezpłatnie, więc prawie wszystko z tej listy zobaczysz za 0 zł. Dni się zmieniają, a darmowe bilety szybko się kończą, więc sprawdź stronę muzeum w tygodniu wizyty i przyjdź wcześnie. W pozostałe dni pokaż legitymację studencką, aby kupić bilet ulgowy.",
+      "dayCol": "Dzień",
+      "placesCol": "Bezpłatne wystawy stałe",
+      "tips": [
+        "Kup bilety na godzinę online do Muzeum Powstania Warszawskiego i Centrum Nauki Kopernik: w weekendy kolejki są długie.",
+        "Stare Miasto zostało niemal całkowicie zniszczone w 1944 roku i odbudowane na podstawie obrazów i planów. Dziś jest na liście światowego dziedzictwa UNESCO."
+      ],
+      "links": [
+        {
+          "title": "Bezpłatne muzea w Warszawie",
+          "url": "https://muzea.waw.pl/en/guides/free-museums-warsaw/",
+          "site": "muzea.waw.pl"
+        }
+      ],
+      "seo": "Miejsca w Warszawie warte zobaczenia"
+    },
+    "gallery": [
+      "pkinfront",
+      "oldtownpark",
+      "skyline",
+      "pkinwalk",
+      "bikesnow",
+      "uwgate",
+      "tramwola",
+      "tramstop",
+      "metronight",
+      "winter",
+      "ebus",
+      "pkin",
+      "metro"
+    ]
+  },
+  {
+    "slug": "scholarships",
+    "icon": "cap",
+    "image": "graduation",
+    "guides": [],
+    "en": {
+      "name": "Scholarships",
+      "title": "Scholarships in Poland for international students: NAWA, Erasmus+ and more",
+      "description": "{n} scholarship programmes for international students in Poland: who can apply, what they cover and the official website for each.",
+      "intro": "Government, international and university funding for studying in Poland. Filter by type, check who can apply, then read the current call on the official website.",
+      "links": [
+        {
+          "title": "Scholarship search engine",
+          "url": "https://www.mojestypendium.pl/",
+          "site": "mojestypendium.pl"
+        },
+        {
+          "title": "Study in Poland: official information",
+          "url": "https://study.gov.pl/",
+          "site": "study.gov.pl"
+        }
+      ],
+      "tagline": "{n} scholarships and programmes",
+      "dirTitle": "Scholarship programmes",
+      "dirIntro": "Filter by who runs the programme, or search by country or level of study.",
+      "tips": [
+        "Most programmes open one call a year. Bookmark the official page and check it every few months.",
+        "Scholarships never ask you to pay a fee to apply. If someone asks for money, it is a scam."
+      ],
+      "seo": "Scholarships in Poland: NAWA, Erasmus+"
+    },
+    "pl": {
+      "name": "Stypendia",
+      "title": "Stypendia w Polsce dla studentów zagranicznych: NAWA, Erasmus+ i inne",
+      "description": "{n} programów stypendialnych dla studentów zagranicznych w Polsce: kto może aplikować, co obejmują i oficjalna strona każdego z nich.",
+      "intro": "Rządowe, międzynarodowe i uczelniane wsparcie na studia w Polsce. Filtruj według rodzaju, sprawdź, kto może aplikować, i przeczytaj aktualny nabór na oficjalnej stronie.",
+      "links": [
+        {
+          "title": "Wyszukiwarka stypendiów",
+          "url": "https://www.mojestypendium.pl/",
+          "site": "mojestypendium.pl"
+        },
+        {
+          "title": "Study in Poland: oficjalne informacje",
+          "url": "https://study.gov.pl/",
+          "site": "study.gov.pl"
+        }
+      ],
+      "tagline": "{n} stypendiów i programów",
+      "dirTitle": "Programy stypendialne",
+      "dirIntro": "Filtruj według organizatora albo szukaj po kraju lub poziomie studiów.",
+      "tips": [
+        "Większość programów ma jeden nabór w roku. Zapisz oficjalną stronę i sprawdzaj ją co kilka miesięcy.",
+        "Programy stypendialne nigdy nie pobierają opłat za złożenie wniosku. Jeśli ktoś żąda pieniędzy, to oszustwo."
+      ],
+      "seo": "Stypendia w Polsce: NAWA, Erasmus+ i inne"
+    },
+    "directory": "scholarships"
+  },
+  {
+    "slug": "free-help",
+    "icon": "help",
+    "image": "benchclose",
+    "guides": [],
+    "en": {
+      "name": "Free help",
+      "title": "Free help and advice for foreigners in Warsaw",
+      "description": "{n} organisations in Warsaw that give foreigners free legal advice, integration support and social help, with addresses, phones and hours.",
+      "intro": "Stuck with a document, a landlord, an employer or an office? These organisations in Warsaw help foreigners for free. Call or e-mail before you visit.",
+      "links": [
+        {
+          "title": "Organisations helping foreigners (official list)",
+          "url": "https://www.gov.pl/web/udsc/organizacje-zajmujace-sie-udzielaniem-pomocy-cudzoziemcom",
+          "site": "Office for Foreigners"
+        }
+      ],
+      "tagline": "{n} places that give free help",
+      "dirTitle": "Free help in Warsaw",
+      "dirIntro": "Filter by the kind of help you need, or search by language or district.",
+      "tips": [
+        "Bring your passport, residence card or decision letter and any letters from the office to your first meeting.",
+        "Free help points are busy. Book early, and do not wait until a deadline from the office is close."
+      ],
+      "seo": "Free help for foreigners in Warsaw"
+    },
+    "pl": {
+      "name": "Bezpłatna pomoc",
+      "title": "Bezpłatna pomoc i porady dla cudzoziemców w Warszawie",
+      "description": "{n} organizacji w Warszawie, które oferują cudzoziemcom bezpłatne porady prawne, wsparcie integracyjne i pomoc socjalną, z adresami, telefonami i godzinami.",
+      "intro": "Problem z dokumentem, wynajmującym, pracodawcą albo urzędem? Te organizacje w Warszawie pomagają cudzoziemcom bezpłatnie. Zadzwoń lub napisz przed wizytą.",
+      "links": [
+        {
+          "title": "Organizacje pomagające cudzoziemcom (oficjalna lista)",
+          "url": "https://www.gov.pl/web/udsc/organizacje-zajmujace-sie-udzielaniem-pomocy-cudzoziemcom",
+          "site": "Urząd do Spraw Cudzoziemców"
+        }
+      ],
+      "tagline": "{n} miejsc z bezpłatną pomocą",
+      "dirTitle": "Bezpłatna pomoc w Warszawie",
+      "dirIntro": "Filtruj według rodzaju pomocy albo szukaj po języku lub dzielnicy.",
+      "tips": [
+        "Na pierwsze spotkanie zabierz paszport, kartę pobytu lub decyzję i wszystkie pisma z urzędu.",
+        "Punkty bezpłatnej pomocy są oblegane. Umawiaj się wcześnie i nie czekaj, aż zbliży się termin z urzędu."
+      ],
+      "seo": "Bezpłatna pomoc dla cudzoziemców w Warszawie"
+    },
+    "directory": "help"
   }
- },
- {
-  "slug": "housing",
-  "icon": "home",
-  "image": "steps",
-  "guides": [],
-  "directory": "housing",
-  "en": {
-   "name": "Housing",
-   "tagline": "{n} places to live, with ratings",
-   "title": "Student housing in Warsaw: residences, agencies and university dorms",
-   "description": "{n} student residences, room agencies and university dorms in Warsaw, with Google ratings, addresses, phone numbers and map links.",
-   "intro": "Private student residences, room agencies and university dorms in Warsaw. Filter by type, compare ratings, call them or open each place on Google Maps.",
-   "tips": [
-    "University dorms are usually only for students of that university. Ask your university's dorm office how to apply.",
-    "Read the whole contract before you sign or pay a deposit, and ask for a version in a language you understand.",
-    "Prices and free rooms change quickly, so contact the place directly before you plan around it."
-   ],
-   "links": [
-    {
-     "title": "Help Center for Foreigners (free advice, including on rental problems)",
-     "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
-     "site": "Ocalenie Foundation"
-    }
-   ],
-   "seo": "Student housing in Warsaw: dorms and rooms"
-  },
-  "pl": {
-   "name": "Zakwaterowanie",
-   "tagline": "{n} miejsc do mieszkania, z ocenami",
-   "title": "Zakwaterowanie dla studentów w Warszawie: akademiki prywatne, agencje i akademiki uczelni",
-   "description": "{n} prywatnych akademików, agencji pokoi i akademików uczelni w Warszawie, z ocenami Google, adresami, numerami telefonów i mapą.",
-   "intro": "Prywatne akademiki, agencje pokoi i akademiki uczelni w Warszawie. Filtruj według rodzaju, porównuj oceny, dzwoń albo otwieraj każde miejsce w Mapach Google.",
-   "tips": [
-    "Akademiki uczelni są zwykle tylko dla studentów danej uczelni. Zapytaj w dziale akademików swojej uczelni, jak złożyć wniosek.",
-    "Przeczytaj całą umowę, zanim ją podpiszesz lub wpłacisz kaucję, i poproś o wersję w języku, który rozumiesz.",
-    "Ceny i wolne pokoje szybko się zmieniają, więc skontaktuj się z miejscem bezpośrednio."
-   ],
-   "links": [
-    {
-     "title": "Centrum Pomocy Cudzoziemcom (bezpłatne porady, także w sprawach najmu)",
-     "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
-     "site": "Fundacja Ocalenie"
-    }
-   ],
-   "seo": "Akademiki i pokoje dla studentów w Warszawie"
-  }
- },
- {
-  "slug": "residence-card",
-  "icon": "card",
-  "image": "flags",
-  "guides": [
-   "residence-card",
-   "work-while-studying"
-  ],
-  "directory": "trc",
-  "office": true,
-  "checklist": true,
-  "en": {
-   "name": "Residence card",
-   "tagline": "Official office and {n} agencies",
-   "title": "Residence card (TRC) help in Warsaw: the official office, agencies and lawyers",
-   "description": "Where to apply for a residence card in Warsaw, how to do it yourself in MOS, and {n} immigration agencies and lawyers with Google ratings, plus how to spot a scam.",
-   "intro": "Only the Mazowiecki Voivodeship Office decides residence card cases in Warsaw. You can apply yourself online in MOS, or pay an agency or lawyer to prepare your case for you.",
-   "agencyTitle": "Do you need an agency?",
-   "agency": "For a simple student application, applying yourself in MOS is often enough. The only official costs are the stamp duty (340 to 640 PLN, depending on the permit type) and 100 PLN for the card. An agency or lawyer is worth paying for when your case is complicated: an appeal after a refusal, a change of purpose (for example from study to work), or long delays. No agency can guarantee a decision or speed up the office.",
-   "dirTitle": "Agencies and immigration lawyers in Warsaw",
-   "dirIntro": "\"Immigration lawyer\" or \"Consultancy\" is how each firm describes itself on Google. Before relying on legal advice, check that the lawyer holds a Polish bar title (adwokat or radca prawny).",
-   "checkTitle": "How to tell a real agency from a scam",
-   "checkIntro": "A real agency gives you a written contract, a fixed price and access to your own case. Check these before you pay:",
-   "checks": [
-    "The company is registered: look up its name or NIP in the <a href=\"https://ekrs.ms.gov.pl/\" rel=\"noopener\" target=\"_blank\">court register (KRS)</a> or the <a href=\"https://aplikacja.ceidg.gov.pl/\" rel=\"noopener\" target=\"_blank\">business register (CEIDG)</a>.",
-    "The lawyer is real: an adwokat appears in the <a href=\"https://rejestradwokatow.pl/\" rel=\"noopener\" target=\"_blank\">bar register</a>, a radca prawny in the <a href=\"https://rejestrradcow.pl/\" rel=\"noopener\" target=\"_blank\">legal advisers' register</a>.",
-    "You get a signed contract listing the price, what is included (filing, appeal, going with you to fingerprints) and the refund rules.",
-    "You keep your own MOS login and can see your case yourself. The power of attorney (pełnomocnictwo) names the firm, and you can cancel it.",
-    "Official fees are paid to the voivodeship office, not into the agency's account, unless the contract lists them separately."
-   ],
-   "flagsTitle": "Red flags",
-   "flags": [
-    "A promise of a positive decision or a fixed date. Only the voivode decides.",
-    "Cash only, no invoice, or a request to keep your original passport.",
-    "An offer to add a fake job contract, address or enrolment. That puts your stay at risk.",
-    "No office address you can visit, or contact only through WhatsApp."
-   ],
-   "links": [
-    {
-     "title": "MOS portal: apply online",
-     "url": "https://mos.cudzoziemcy.gov.pl/",
-     "site": "mos.cudzoziemcy.gov.pl"
-    },
-    {
-     "title": "About the MOS system",
-     "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
-     "site": "gov.pl, Office for Foreigners"
-    },
-    {
-     "title": "MOS questions and answers",
-     "url": "https://www.gov.pl/web/udsc-en/mos-QA",
-     "site": "gov.pl, Office for Foreigners"
-    }
-   ],
-   "seo": "Residence card help in Warsaw"
-  },
-  "pl": {
-   "name": "Karta pobytu",
-   "tagline": "Oficjalny urząd i {n} agencji",
-   "title": "Pomoc z kartą pobytu w Warszawie: oficjalny urząd, agencje i prawnicy",
-   "description": "Gdzie złożyć wniosek o kartę pobytu w Warszawie, jak zrobić to samodzielnie w MOS oraz {n} agencji i prawników imigracyjnych z ocenami Google. Do tego: jak rozpoznać oszustwo.",
-   "intro": "O kartach pobytu w Warszawie decyduje wyłącznie Mazowiecki Urząd Wojewódzki. Możesz złożyć wniosek samodzielnie online w MOS albo zapłacić agencji lub prawnikowi za przygotowanie sprawy.",
-   "agencyTitle": "Czy potrzebujesz agencji?",
-   "agency": "Przy prostym wniosku studenckim zwykle wystarczy złożyć go samodzielnie w MOS. Jedyne oficjalne koszty to opłata skarbowa (od 340 do 640 zł, zależnie od rodzaju zezwolenia) i 100 zł za kartę. Agencja lub prawnik przydaje się przy trudniejszej sprawie: odwołaniu po odmowie, zmianie celu pobytu (np. ze studiów na pracę) albo długich opóźnieniach. Żadna agencja nie zagwarantuje decyzji ani nie przyspieszy urzędu.",
-   "dirTitle": "Agencje i prawnicy imigracyjni w Warszawie",
-   "dirIntro": "„Prawnik imigracyjny” lub „Firma doradcza” to opis, jakim każda firma przedstawia się w Google. Zanim zaufasz poradzie prawnej, sprawdź, czy prawnik ma polski tytuł zawodowy (adwokat lub radca prawny).",
-   "checkTitle": "Jak odróżnić prawdziwą agencję od oszustwa",
-   "checkIntro": "Prawdziwa agencja daje pisemną umowę, stałą cenę i dostęp do Twojej sprawy. Sprawdź to, zanim zapłacisz:",
-   "checks": [
-    "Firma jest zarejestrowana: wyszukaj jej nazwę lub NIP w <a href=\"https://ekrs.ms.gov.pl/\" rel=\"noopener\" target=\"_blank\">Krajowym Rejestrze Sądowym (KRS)</a> albo w <a href=\"https://aplikacja.ceidg.gov.pl/\" rel=\"noopener\" target=\"_blank\">CEIDG</a>.",
-    "Prawnik jest prawdziwy: adwokat figuruje w <a href=\"https://rejestradwokatow.pl/\" rel=\"noopener\" target=\"_blank\">rejestrze adwokatów</a>, a radca prawny w <a href=\"https://rejestrradcow.pl/\" rel=\"noopener\" target=\"_blank\">rejestrze radców prawnych</a>.",
-    "Dostajesz podpisaną umowę z ceną, zakresem usługi (złożenie wniosku, odwołanie, pomoc przy odciskach palców) i zasadami zwrotu.",
-    "Zachowujesz własny login do MOS i sam widzisz swoją sprawę. Pełnomocnictwo wskazuje firmę i możesz je odwołać.",
-    "Opłaty urzędowe wpłacasz do urzędu wojewódzkiego, a nie na konto agencji, chyba że umowa wymienia je osobno."
-   ],
-   "flagsTitle": "Sygnały ostrzegawcze",
-   "flags": [
-    "Obietnica pozytywnej decyzji lub konkretnego terminu. Decyduje tylko wojewoda.",
-    "Tylko gotówka, brak faktury albo prośba o zatrzymanie oryginału paszportu.",
-    "Propozycja dopisania fikcyjnej umowy o pracę, adresu lub zaświadczenia ze studiów. To zagraża Twojemu pobytowi.",
-    "Brak biura, które można odwiedzić, albo kontakt tylko przez WhatsApp."
-   ],
-   "links": [
-    {
-     "title": "Portal MOS: wniosek online",
-     "url": "https://mos.cudzoziemcy.gov.pl/",
-     "site": "mos.cudzoziemcy.gov.pl"
-    },
-    {
-     "title": "Informacje o systemie MOS",
-     "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system",
-     "site": "gov.pl, Urząd do Spraw Cudzoziemców"
-    },
-    {
-     "title": "MOS: pytania i odpowiedzi",
-     "url": "https://www.gov.pl/web/udsc-en/mos-QA",
-     "site": "gov.pl, Urząd do Spraw Cudzoziemców"
-    }
-   ],
-   "seo": "Pomoc z kartą pobytu w Warszawie"
-  }
- },
- {
-  "slug": "documents",
-  "icon": "doc",
-  "image": "metro",
-  "guides": [
-   "pesel",
-   "bank-account",
-   "sim-card"
-  ],
-  "en": {
-   "name": "Documents",
-   "title": "Documents for international students in Warsaw: PESEL, bank account and SIM card",
-   "description": "Step-by-step guides for international students in Warsaw: getting a PESEL and Trusted Profile, opening a bank account and registering a Polish SIM card.",
-   "intro": "The everyday paperwork after you arrive: your PESEL number and Trusted Profile, a Polish bank account and a registered SIM card.",
-   "links": [
-    {
-     "title": "Get a PESEL: service for foreigners",
-     "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
-     "site": "gov.pl"
-    },
-    {
-     "title": "Profil Zaufany (Trusted Profile)",
-     "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany",
-     "site": "gov.pl"
-    }
-   ],
-   "tagline": "PESEL, bank account and SIM card",
-   "seo": "PESEL, bank account and SIM for students"
-  },
-  "pl": {
-   "name": "Dokumenty",
-   "title": "Dokumenty dla studentów z zagranicy w Warszawie: PESEL, konto bankowe i karta SIM",
-   "description": "Poradniki krok po kroku dla studentów z zagranicy w Warszawie: PESEL i Profil Zaufany, konto bankowe i rejestracja polskiej karty SIM.",
-   "intro": "Codzienne formalności po przyjeździe: numer PESEL i Profil Zaufany, polskie konto bankowe i zarejestrowana karta SIM.",
-   "links": [
-    {
-     "title": "Numer PESEL dla cudzoziemców",
-     "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en",
-     "site": "gov.pl"
-    },
-    {
-     "title": "Profil Zaufany",
-     "url": "https://www.gov.pl/web/cyfryzacja/profil-zaufany",
-     "site": "gov.pl"
-    }
-   ],
-   "tagline": "PESEL, konto bankowe i karta SIM",
-   "seo": "PESEL, konto bankowe i SIM dla studentów"
-  }
- },
- {
-  "slug": "health",
-  "icon": "heart",
-  "image": "bench",
-  "guides": [
-   "nfz"
-  ],
-  "en": {
-   "name": "Health",
-   "title": "Health insurance and NFZ for international students",
-   "description": "How public health insurance (NFZ) works for international students in Warsaw, what it costs and how to sign up.",
-   "intro": "Students from outside the EU can join Poland's public health system through NFZ. Students from the EU usually use their European Health Insurance Card.",
-   "links": [
-    {
-     "title": "Health insurance for students",
-     "url": "https://study.gov.pl/health-insurance",
-     "site": "study.gov.pl"
-    },
-    {
-     "title": "Voluntary health insurance, step by step",
-     "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie",
-     "site": "nfz.gov.pl"
-    }
-   ],
-   "tagline": "NFZ public health insurance",
-   "seo": "NFZ health insurance for foreign students"
-  },
-  "pl": {
-   "name": "Zdrowie",
-   "title": "Ubezpieczenie zdrowotne i NFZ dla studentów zagranicznych",
-   "description": "Jak działa publiczne ubezpieczenie zdrowotne (NFZ) dla studentów zagranicznych w Warszawie, ile kosztuje i jak je uzyskać.",
-   "intro": "Studenci spoza UE mogą korzystać z publicznej opieki zdrowotnej dzięki umowie z NFZ. Studenci z UE zwykle korzystają z Europejskiej Karty Ubezpieczenia Zdrowotnego.",
-   "links": [
-    {
-     "title": "Ubezpieczenie zdrowotne dla studentów",
-     "url": "https://study.gov.pl/health-insurance",
-     "site": "study.gov.pl"
-    },
-    {
-     "title": "Dobrowolne ubezpieczenie zdrowotne krok po kroku",
-     "url": "https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie",
-     "site": "nfz.gov.pl"
-    }
-   ],
-   "tagline": "Publiczne ubezpieczenie NFZ",
-   "seo": "Ubezpieczenie NFZ dla studentów z zagranicy"
-  }
- },
- {
-  "slug": "explore",
-  "icon": "map",
-  "image": "pkin",
-  "guides": [
-   "transport"
-  ],
-  "directory": "places",
-  "freeDays": true,
-  "en": {
-   "name": "Explore",
-   "tagline": "{n} must-visit places",
-   "title": "Must-visit places in Warsaw for international students",
-   "description": "{n} museums, historic places, parks and viewpoints in Warsaw with Google ratings, how long to allow, and the free museum days.",
-   "intro": "Start with the Warsaw Uprising Museum and POLIN: together they explain why the city looks the way it does. Then walk the Royal Route from the Royal Castle down Krakowskie Przedmieście and Nowy Świat.",
-   "freeTitle": "Free museum days",
-   "freeIntro": "Polish state museums offer one free day a week for their permanent exhibition, so you can see almost everything here for 0 PLN. Free days change and free tickets often run out, so check the museum's own site the week you go and arrive early. On other days, show your Polish student ID (legitymacja studencka) for a reduced ticket.",
-   "dayCol": "Day",
-   "placesCol": "Free permanent exhibitions",
-   "tips": [
-    "Book timed tickets online for the Warsaw Uprising Museum and the Copernicus Science Centre: queues are long at weekends.",
-    "The Old Town was almost entirely destroyed in 1944 and rebuilt from paintings and plans. It is now a UNESCO World Heritage Site."
-   ],
-   "links": [
-    {
-     "title": "Free museums in Warsaw",
-     "url": "https://muzea.waw.pl/en/guides/free-museums-warsaw/",
-     "site": "muzea.waw.pl"
-    }
-   ],
-   "seo": "Must-visit places in Warsaw for students"
-  },
-  "pl": {
-   "name": "Odkrywaj",
-   "tagline": "{n} miejsc, które warto zobaczyć",
-   "title": "Miejsca w Warszawie, które warto zobaczyć: przewodnik dla studentów zagranicznych",
-   "description": "{n} muzeów, miejsc historycznych, parków i punktów widokowych w Warszawie z ocenami Google, czasem zwiedzania i bezpłatnymi dniami w muzeach.",
-   "intro": "Zacznij od Muzeum Powstania Warszawskiego i POLIN: razem wyjaśniają, dlaczego miasto wygląda tak, jak wygląda. Potem przejdź Traktem Królewskim od Zamku Królewskiego przez Krakowskie Przedmieście i Nowy Świat.",
-   "freeTitle": "Bezpłatne dni w muzeach",
-   "freeIntro": "Państwowe muzea w Polsce raz w tygodniu udostępniają wystawy stałe bezpłatnie, więc prawie wszystko z tej listy zobaczysz za 0 zł. Dni się zmieniają, a darmowe bilety szybko się kończą, więc sprawdź stronę muzeum w tygodniu wizyty i przyjdź wcześnie. W pozostałe dni pokaż legitymację studencką, aby kupić bilet ulgowy.",
-   "dayCol": "Dzień",
-   "placesCol": "Bezpłatne wystawy stałe",
-   "tips": [
-    "Kup bilety na godzinę online do Muzeum Powstania Warszawskiego i Centrum Nauki Kopernik: w weekendy kolejki są długie.",
-    "Stare Miasto zostało niemal całkowicie zniszczone w 1944 roku i odbudowane na podstawie obrazów i planów. Dziś jest na liście światowego dziedzictwa UNESCO."
-   ],
-   "links": [
-    {
-     "title": "Bezpłatne muzea w Warszawie",
-     "url": "https://muzea.waw.pl/en/guides/free-museums-warsaw/",
-     "site": "muzea.waw.pl"
-    }
-   ],
-   "seo": "Miejsca w Warszawie warte zobaczenia"
-  }
- },
- {
-  "slug": "scholarships",
-  "icon": "cap",
-  "image": "library",
-  "guides": [],
-  "en": {
-   "name": "Scholarships",
-   "title": "Scholarships in Poland for international students: NAWA, Erasmus+ and more",
-   "description": "{n} scholarship programmes for international students in Poland: who can apply, what they cover and the official website for each.",
-   "intro": "Government, international and university funding for studying in Poland. Filter by type, check who can apply, then read the current call on the official website.",
-   "links": [
-    {
-     "title": "Scholarship search engine",
-     "url": "https://www.mojestypendium.pl/",
-     "site": "mojestypendium.pl"
-    },
-    {
-     "title": "Study in Poland: official information",
-     "url": "https://study.gov.pl/",
-     "site": "study.gov.pl"
-    }
-   ],
-   "tagline": "{n} scholarships and programmes",
-   "dirTitle": "Scholarship programmes",
-   "dirIntro": "Filter by who runs the programme, or search by country or level of study.",
-   "tips": [
-    "Most programmes open one call a year. Bookmark the official page and check it every few months.",
-    "Scholarships never ask you to pay a fee to apply. If someone asks for money, it is a scam."
-   ],
-   "seo": "Scholarships in Poland: NAWA, Erasmus+"
-  },
-  "pl": {
-   "name": "Stypendia",
-   "title": "Stypendia w Polsce dla studentów zagranicznych: NAWA, Erasmus+ i inne",
-   "description": "{n} programów stypendialnych dla studentów zagranicznych w Polsce: kto może aplikować, co obejmują i oficjalna strona każdego z nich.",
-   "intro": "Rządowe, międzynarodowe i uczelniane wsparcie na studia w Polsce. Filtruj według rodzaju, sprawdź, kto może aplikować, i przeczytaj aktualny nabór na oficjalnej stronie.",
-   "links": [
-    {
-     "title": "Wyszukiwarka stypendiów",
-     "url": "https://www.mojestypendium.pl/",
-     "site": "mojestypendium.pl"
-    },
-    {
-     "title": "Study in Poland: oficjalne informacje",
-     "url": "https://study.gov.pl/",
-     "site": "study.gov.pl"
-    }
-   ],
-   "tagline": "{n} stypendiów i programów",
-   "dirTitle": "Programy stypendialne",
-   "dirIntro": "Filtruj według organizatora albo szukaj po kraju lub poziomie studiów.",
-   "tips": [
-    "Większość programów ma jeden nabór w roku. Zapisz oficjalną stronę i sprawdzaj ją co kilka miesięcy.",
-    "Programy stypendialne nigdy nie pobierają opłat za złożenie wniosku. Jeśli ktoś żąda pieniędzy, to oszustwo."
-   ],
-   "seo": "Stypendia w Polsce: NAWA, Erasmus+ i inne"
-  },
-  "directory": "scholarships"
- },
- {
-  "slug": "free-help",
-  "icon": "help",
-  "image": "benchclose",
-  "guides": [],
-  "en": {
-   "name": "Free help",
-   "title": "Free help and advice for foreigners in Warsaw",
-   "description": "{n} organisations in Warsaw that give foreigners free legal advice, integration support and social help, with addresses, phones and hours.",
-   "intro": "Stuck with a document, a landlord, an employer or an office? These organisations in Warsaw help foreigners for free. Call or e-mail before you visit.",
-   "links": [
-    {
-     "title": "Organisations helping foreigners (official list)",
-     "url": "https://www.gov.pl/web/udsc/organizacje-zajmujace-sie-udzielaniem-pomocy-cudzoziemcom",
-     "site": "Office for Foreigners"
-    }
-   ],
-   "tagline": "{n} places that give free help",
-   "dirTitle": "Free help in Warsaw",
-   "dirIntro": "Filter by the kind of help you need, or search by language or district.",
-   "tips": [
-    "Bring your passport, residence card or decision letter and any letters from the office to your first meeting.",
-    "Free help points are busy. Book early, and do not wait until a deadline from the office is close."
-   ],
-   "seo": "Free help for foreigners in Warsaw"
-  },
-  "pl": {
-   "name": "Bezpłatna pomoc",
-   "title": "Bezpłatna pomoc i porady dla cudzoziemców w Warszawie",
-   "description": "{n} organizacji w Warszawie, które oferują cudzoziemcom bezpłatne porady prawne, wsparcie integracyjne i pomoc socjalną, z adresami, telefonami i godzinami.",
-   "intro": "Problem z dokumentem, wynajmującym, pracodawcą albo urzędem? Te organizacje w Warszawie pomagają cudzoziemcom bezpłatnie. Zadzwoń lub napisz przed wizytą.",
-   "links": [
-    {
-     "title": "Organizacje pomagające cudzoziemcom (oficjalna lista)",
-     "url": "https://www.gov.pl/web/udsc/organizacje-zajmujace-sie-udzielaniem-pomocy-cudzoziemcom",
-     "site": "Urząd do Spraw Cudzoziemców"
-    }
-   ],
-   "tagline": "{n} miejsc z bezpłatną pomocą",
-   "dirTitle": "Bezpłatna pomoc w Warszawie",
-   "dirIntro": "Filtruj według rodzaju pomocy albo szukaj po języku lub dzielnicy.",
-   "tips": [
-    "Na pierwsze spotkanie zabierz paszport, kartę pobytu lub decyzję i wszystkie pisma z urzędu.",
-    "Punkty bezpłatnej pomocy są oblegane. Umawiaj się wcześnie i nie czekaj, aż zbliży się termin z urzędu."
-   ],
-   "seo": "Bezpłatna pomoc dla cudzoziemców w Warszawie"
-  },
-  "directory": "help"
- }
 ]

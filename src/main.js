@@ -119,3 +119,37 @@ for (const dir of document.querySelectorAll('.dir')) {
 
 // ---------- AI chat assistant ----------
 import './chat-ui.js';
+
+// ---------- Photo gallery on Explore: tap a photo to see it big ----------
+// Without JavaScript each photo is a plain link to the large file.
+const gallery = document.querySelector('.gallery');
+if (gallery) {
+  const links = [...gallery.querySelectorAll('.gal-grid a')];
+  const box = gallery.querySelector('.lightbox');
+  const img = box.querySelector('img');
+  const cap = box.querySelector('figcaption');
+  let at = 0;
+  const show = (n) => {
+    at = (n + links.length) % links.length;
+    img.src = links[at].getAttribute('href');
+    img.alt = links[at].dataset.cap;
+    cap.textContent = links[at].dataset.cap;
+  };
+  links.forEach((a, n) => a.addEventListener('click', (e) => { e.preventDefault(); show(n); box.showModal(); }));
+  box.querySelector('.lb-close').addEventListener('click', () => box.close());
+  box.querySelector('.lb-prev').addEventListener('click', () => show(at - 1));
+  box.querySelector('.lb-next').addEventListener('click', () => show(at + 1));
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  box.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') show(at - 1);
+    if (e.key === 'ArrowRight') show(at + 1);
+  });
+  let x0 = null;
+  box.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+}

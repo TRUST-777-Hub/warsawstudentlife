@@ -439,3 +439,23 @@ html { scroll-padding-top: 100px; }
   .chat-form textarea { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .chat, .dots i, .bubble.typing *::after { animation: none !important; } }
+
+/* ---------- Photo gallery (Explore) ---------- */
+.gallery { margin-top: 40px; }
+.gallery > p { color: var(--muted); margin: 0 0 18px; max-width: 62ch; }
+.gal-grid { list-style: none; margin: 0; padding: 0; columns: 3 260px; column-gap: 14px; }
+.gal-grid li { break-inside: avoid; margin-bottom: 14px; }
+.gal-grid a { display: block; border-radius: 16px; overflow: hidden; background: var(--soft); }
+.gal-grid img { width: 100%; transition: transform 0.35s ease; }
+.gal-grid a:hover img { transform: scale(1.04); }
+.lightbox { width: min(1100px, 94vw); max-height: 94vh; padding: 0; border: 0; border-radius: 18px; background: #0f1520; color: #fff; overflow: hidden; }
+.lightbox::backdrop { background: rgb(10 14 22 / 0.86); }
+.lightbox figure { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.lightbox img { max-width: 100%; max-height: calc(94vh - 64px); object-fit: contain; }
+.lightbox figcaption { padding: 14px 64px; font-size: 0.98rem; text-align: center; color: #e8ecf2; }
+.lb-btn { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgb(255 255 255 / 0.16); color: #fff; cursor: pointer; }
+.lb-btn:hover { background: rgb(255 255 255 / 0.3); }
+.lb-close { top: 12px; right: 12px; }
+.lb-prev { left: 12px; top: calc(50% - 40px); }
+.lb-next { right: 12px; top: calc(50% - 40px); }
+@media (max-width: 640px) { .gal-grid { columns: 2; column-gap: 10px; } .gal-grid li { margin-bottom: 10px; } .gal-grid a { border-radius: 12px; } .lb-prev, .lb-next { top: auto; bottom: 8px; } .lightbox figcaption { padding: 12px 60px 14px; font-size: 0.9rem; } }
