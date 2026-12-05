@@ -1,0 +1,215 @@
+{
+  "id": "scholarships",
+  "collected": "2026-12-05",
+  "note": {
+    "en": "Programme details come from study.gov.pl (the Polish government's study portal), checked on {date}. Calls open once a year and the rules change, so always read the current call on the programme's website before you apply.",
+    "pl": "Szczegóły programów pochodzą z study.gov.pl (rządowy portal o studiach w Polsce), sprawdzone {date}. Nabory odbywają się raz w roku, a zasady się zmieniają, więc przed złożeniem wniosku przeczytaj aktualne ogłoszenie na stronie programu."
+  },
+  "types": {
+    "nawa": {
+      "en": "NAWA",
+      "pl": "NAWA",
+      "enPlural": "NAWA programmes",
+      "plPlural": "Programy NAWA"
+    },
+    "intl": {
+      "en": "International",
+      "pl": "Międzynarodowy",
+      "enPlural": "International",
+      "plPlural": "Międzynarodowe"
+    },
+    "uni": {
+      "en": "At your university",
+      "pl": "Na uczelni",
+      "enPlural": "At your university",
+      "plPlural": "Na uczelni"
+    }
+  },
+  "items": [
+    {
+      "name": {
+        "en": "Banach NAWA Scholarship Programme",
+        "pl": "Program stypendialny im. Stefana Banacha (NAWA)"
+      },
+      "type": "nawa",
+      "website": "https://nawa.gov.pl/",
+      "profile": "https://study.gov.pl/banach-nawa-programme",
+      "who": {
+        "en": "Citizens of 36 Polish Aid countries (including India, Nigeria, Kenya, Vietnam, Ukraine, Indonesia and Brazil) applying for a Master's degree",
+        "pl": "Obywatele 36 krajów objętych Polską pomocą (m.in. Indie, Nigeria, Kenia, Wietnam, Ukraina, Indonezja, Brazylia) na studia magisterskie"
+      },
+      "why": {
+        "en": "Covers a monthly stipend, no tuition fees at public universities and a travel allowance to Poland. A preparatory year can come first.",
+        "pl": "Obejmuje miesięczne stypendium, zwolnienie z czesnego na uczelniach publicznych i dodatek na podróż do Polski. Można zacząć od kursu przygotowawczego."
+      }
+    },
+    {
+      "name": {
+        "en": "General Anders NAWA Programme",
+        "pl": "Program im. gen. Władysława Andersa (NAWA)"
+      },
+      "type": "nawa",
+      "website": "https://nawa.gov.pl/",
+      "profile": "https://study.gov.pl/nawa-anders-programme",
+      "who": {
+        "en": "Young people of Polish origin: Pole's Card holders, people with a decision confirming Polish origin, and dual citizens",
+        "pl": "Młodzi ludzie polskiego pochodzenia: posiadacze Karty Polaka, osoby z decyzją o polskim pochodzeniu i osoby z podwójnym obywatelstwem"
+      },
+      "why": {
+        "en": "A scholarship for the whole Bachelor's or Master's degree taught in Polish, with an optional one-year Polish preparatory course.",
+        "pl": "Stypendium na cały okres studiów I lub II stopnia po polsku, z możliwym rocznym kursem przygotowawczym z języka polskiego."
+      }
+    },
+    {
+      "name": {
+        "en": "NAWA Summer Courses (Polish language)",
+        "pl": "Letnie kursy NAWA (język polski)"
+      },
+      "type": "nawa",
+      "website": "https://nawa.gov.pl/",
+      "profile": "https://study.gov.pl/polish-your-polish",
+      "who": {
+        "en": "International participants who want to learn Polish and Polish culture",
+        "pl": "Uczestnicy z zagranicy, którzy chcą uczyć się polskiego i poznać polską kulturę"
+      },
+      "why": {
+        "en": "Courses funded by NAWA are free. On-site courses include accommodation and meals; you pay travel and insurance. Information on 2027 courses is due in early December 2026.",
+        "pl": "Kursy finansowane przez NAWA są bezpłatne. Kursy stacjonarne obejmują nocleg i wyżywienie, a Ty płacisz za podróż i ubezpieczenie. Informacje o kursach na 2027 r. mają się ukazać na początku grudnia 2026 r."
+      }
+    },
+    {
+      "name": {
+        "en": "Lane Kirkland Scholarship Program",
+        "pl": "Program Stypendialny im. Lane'a Kirklanda"
+      },
+      "type": "intl",
+      "website": "https://www.kirkland.edu.pl/",
+      "profile": "https://study.gov.pl/lane-kirkland-scholarship-program",
+      "who": {
+        "en": "Graduates from Ukraine, Belarus, Russia, Moldova, Georgia, Armenia, Azerbaijan, Kazakhstan and Kyrgyzstan with at least 2 years of work experience",
+        "pl": "Absolwenci z Ukrainy, Białorusi, Rosji, Mołdawii, Gruzji, Armenii, Azerbejdżanu, Kazachstanu i Kirgistanu z co najmniej 2-letnim doświadczeniem zawodowym"
+      },
+      "why": {
+        "en": "Two semesters of study in Warsaw or another Polish academic city, plus a professional internship and training workshops.",
+        "pl": "Dwa semestry studiów w Warszawie lub innym polskim mieście akademickim, staż zawodowy i warsztaty szkoleniowe."
+      }
+    },
+    {
+      "name": {
+        "en": "Visegrad Scholarship Programme",
+        "pl": "Program stypendialny Funduszu Wyszehradzkiego"
+      },
+      "type": "intl",
+      "website": "https://www.visegradfund.org/scholarships/",
+      "profile": "https://study.gov.pl/visegrad-scholarship-programme",
+      "who": {
+        "en": "Master's and post-Master's students from Albania, Armenia, Azerbaijan, Belarus, Bosnia and Herzegovina, Georgia, Kosovo, Moldova, Montenegro, North Macedonia, Serbia and Ukraine",
+        "pl": "Studenci magisterscy i po magisterium z Albanii, Armenii, Azerbejdżanu, Białorusi, Bośni i Hercegowiny, Gruzji, Kosowa, Mołdawii, Czarnogóry, Macedonii Płn., Serbii i Ukrainy"
+      },
+      "why": {
+        "en": "Study or research for up to two semesters at a university in Poland, Czechia, Hungary or Slovakia.",
+        "pl": "Studia lub badania do dwóch semestrów na uczelni w Polsce, Czechach, na Węgrzech lub na Słowacji."
+      }
+    },
+    {
+      "name": {
+        "en": "CEEPUS exchange programme",
+        "pl": "Program wymiany CEEPUS"
+      },
+      "type": "intl",
+      "website": "https://www.ceepus.info/",
+      "profile": "https://study.gov.pl/ceepus-exchange-programme-central-and-eastern-europe",
+      "who": {
+        "en": "Students and doctoral candidates at universities in CEEPUS member countries in Central and Eastern Europe",
+        "pl": "Studenci i doktoranci uczelni z krajów CEEPUS w Europie Środkowej i Wschodniej"
+      },
+      "why": {
+        "en": "Exchanges of 3 to 10 months, plus summer schools. The host country pays a scholarship and you usually pay no tuition.",
+        "pl": "Wymiany od 3 do 10 miesięcy oraz szkoły letnie. Kraj przyjmujący wypłaca stypendium, a czesne zwykle nie obowiązuje."
+      }
+    },
+    {
+      "name": {
+        "en": "Erasmus+",
+        "pl": "Erasmus+"
+      },
+      "type": "intl",
+      "website": "https://erasmus-plus.ec.europa.eu/",
+      "profile": "https://study.gov.pl/erasmus",
+      "who": {
+        "en": "Students at universities taking part in Erasmus+, mainly in Europe. You apply through your home university's international office",
+        "pl": "Studenci uczelni uczestniczących w Erasmus+, głównie w Europie. Wniosek składasz przez biuro międzynarodowe swojej uczelni"
+      },
+      "why": {
+        "en": "An EU grant towards the extra costs of studying or training abroad, with no tuition fees at the host university.",
+        "pl": "Grant UE na dodatkowe koszty studiów lub praktyk za granicą, bez czesnego na uczelni przyjmującej."
+      }
+    },
+    {
+      "name": {
+        "en": "Fulbright Program (Poland and the USA)",
+        "pl": "Program Fulbrighta (Polska i USA)"
+      },
+      "type": "intl",
+      "website": "https://fulbright.edu.pl/",
+      "profile": "https://study.gov.pl/fulbright-program",
+      "who": {
+        "en": "U.S. citizens who want to study, teach or do research in Poland, and Poles going to the USA",
+        "pl": "Obywatele USA, którzy chcą studiować, uczyć lub prowadzić badania w Polsce, oraz Polacy wyjeżdżający do USA"
+      },
+      "why": {
+        "en": "Competitive, merit-based grants run in Poland by the Polish-U.S. Fulbright Commission since 1959.",
+        "pl": "Konkursowe granty za osiągnięcia, prowadzone w Polsce przez Polsko-Amerykańską Komisję Fulbrighta od 1959 r."
+      }
+    },
+    {
+      "name": {
+        "en": "Polish Committee for UNESCO scholarships",
+        "pl": "Stypendia Polskiego Komitetu ds. UNESCO"
+      },
+      "type": "intl",
+      "website": "https://www.unesco.pl/",
+      "profile": "https://study.gov.pl/polish-committee-unesco-scholarship-programme",
+      "who": {
+        "en": "University graduates, mainly from Eastern Europe and developing countries, planning research at a Polish public university",
+        "pl": "Absolwenci uczelni, głównie z Europy Wschodniej i krajów rozwijających się, planujący badania na polskiej uczelni publicznej"
+      },
+      "why": {
+        "en": "Research stays on topics linked to UNESCO priorities. Contact the host university first, because the university submits your application.",
+        "pl": "Pobyty badawcze na tematy związane z priorytetami UNESCO. Najpierw skontaktuj się z uczelnią, bo to ona składa wniosek."
+      }
+    },
+    {
+      "name": {
+        "en": "University scholarships and grants",
+        "pl": "Stypendia i zapomogi na uczelni"
+      },
+      "type": "uni",
+      "profile": "https://study.gov.pl/polish-origin",
+      "who": {
+        "en": "International students already enrolled at a Polish university",
+        "pl": "Studenci z zagranicy już studiujący na polskiej uczelni"
+      },
+      "why": {
+        "en": "Rector's scholarship for top results, scholarship for students with disabilities, emergency grant (zapomoga) and minister's scholarship. Ask your university's student affairs office about rules and deadlines.",
+        "pl": "Stypendium rektora za najlepsze wyniki, stypendium dla osób z niepełnosprawnościami, zapomoga i stypendium ministra. O zasady i terminy zapytaj w dziale spraw studenckich."
+      }
+    },
+    {
+      "name": {
+        "en": "Tuition-free studies with the Pole's Card",
+        "pl": "Bezpłatne studia z Kartą Polaka"
+      },
+      "type": "uni",
+      "profile": "https://study.gov.pl/polish-origin",
+      "who": {
+        "en": "Holders of the Pole's Card (Karta Polaka) or a decision confirming Polish origin",
+        "pl": "Posiadacze Karty Polaka lub decyzji o polskim pochodzeniu"
+      },
+      "why": {
+        "en": "No tuition fees for full-time studies in Polish at public universities, and you may apply for maintenance grants and student loans.",
+        "pl": "Brak czesnego na studiach stacjonarnych po polsku na uczelniach publicznych oraz możliwość ubiegania się o stypendium socjalne i kredyt studencki."
+      }
+    }
+  ]
+}

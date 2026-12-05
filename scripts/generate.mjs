@@ -220,20 +220,22 @@ function entryCard(it, dir, lang) {
   const t = site[lang];
   const name = tr(it.name, lang);
   const type = dir.types[it.type][lang];
-  const search = [tr(it.name, 'en'), tr(it.name, 'pl'), it.address, dir.types[it.type].en, dir.types[it.type].pl, it.who && it.who.en, it.who && it.who.pl, it.university && dir.universities[it.university].pl, it.focus && it.focus.en, it.focus && it.focus.pl].filter(Boolean).join(' ').toLowerCase();
+  const search = [tr(it.name, 'en'), tr(it.name, 'pl'), it.address, dir.types[it.type].en, dir.types[it.type].pl, it.who && it.who.en, it.who && it.who.pl, it.university && dir.universities[it.university].pl, it.focus && it.focus.en, it.focus && it.focus.pl, it.langs && it.langs.en, it.langs && it.langs.pl].filter(Boolean).join(' ').toLowerCase();
   const rows = [
-    `<p class="e-row">${icon('pin', 18)}<span>${esc(it.address)}</span></p>`,
+    it.address ? `<p class="e-row">${icon('pin', 18)}<span>${esc(it.address)}</span></p>` : '',
     it.focus ? `<p class="e-row">${icon('cap', 18)}<span>${esc(it.focus[lang])}</span></p>` : '',
     it.who ? `<p class="e-row">${icon('user', 18)}<span>${esc(it.who[lang])}</span></p>` : '',
     it.why ? `<p class="e-why">${esc(it.why[lang])}</p>` : '',
     it.note ? `<p class="e-row e-note">${icon('info', 18)}<span>${esc(it.note[lang])}</span></p>` : '',
+    it.hours ? `<p class="e-row">${icon('clock', 18)}<span>${esc(it.hours[lang])}</span></p>` : '',
+    it.langs ? `<p class="e-row">${icon('user', 18)}<span>${esc(t.dirLangs)}: ${esc(it.langs[lang])}</span></p>` : '',
     it.time ? `<p class="e-row">${icon('clock', 18)}<span>${esc(t.dirAllow)}: ${esc(it.time[lang])}</span></p>` : '',
     dormCount(it.key) ? `<p class="e-row">${icon('home', 18)}<a href="${url(lang, '/housing/')}#list">${esc(t.dirDorms.replace('{n}', dormCount(it.key)))}</a></p>` : '',
   ].join('');
   const call = it.phone
     ? `<a class="btn soft sm" href="${telHref(it.phone)}">${icon('phone', 18)}<span>${esc(it.phone)}</span></a>`
     : `<span class="e-nophone">${esc(t.dirNoPhone)}</span>`;
-  const actions = `<div class="e-actions"><a class="btn pri sm" href="${mapsUrl(tr(it.name, 'en'), it.address, it.placeId)}" rel="noopener" target="_blank">${icon('pin', 18)}<span>${esc(t.dirMap)}</span></a>${'phone' in it ? call : ''}${it.website ? `<a class="btn soft sm" href="${it.website}" rel="noopener" target="_blank">${icon('ext', 18)}<span>${esc(t.dirWebsite)}</span></a>` : ''}${it.profile ? `<a class="btn soft sm" href="${it.profile}" rel="noopener" target="_blank">${icon('ext', 18)}<span>${esc(t.dirProfile)}</span></a>` : ''}</div>`;
+  const actions = `<div class="e-actions">${it.address ? `<a class="btn pri sm" href="${mapsUrl(tr(it.name, 'en'), it.address, it.placeId)}" rel="noopener" target="_blank">${icon('pin', 18)}<span>${esc(t.dirMap)}</span></a>` : ''}${'phone' in it ? call : ''}${it.website ? `<a class="btn soft sm" href="${it.website}" rel="noopener" target="_blank">${icon('ext', 18)}<span>${esc(t.dirWebsite)}</span></a>` : ''}${it.profile ? `<a class="btn soft sm" href="${it.profile}" rel="noopener" target="_blank">${icon('ext', 18)}<span>${esc(t.dirProfile)}</span></a>` : ''}</div>`;
   return `<li class="entry" data-type="${it.type}" data-search="${esc(search)}">
     <div class="e-head"><span class="badge b-${it.type}">${esc(type)}</span><h3>${esc(name)}</h3>
     ${it.rating ? `<p class="rating">${icon('star', 18)}<strong>${fmtRating(it.rating, lang)}</strong><span>${fmtNum(it.reviews, lang)} ${esc(t.dirReviews)}</span></p>` : ''}</div>
@@ -311,7 +313,7 @@ function hub(tp, lang) {
       '@type': 'ItemList',
       name: d.dirTitle || d.title,
       numberOfItems: dir.items.length,
-      itemListElement: dir.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: tr(it.name, lang), url: it.website || mapsUrl(tr(it.name, 'en'), it.address, it.placeId) })),
+      itemListElement: dir.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: tr(it.name, lang), url: it.website || it.profile || mapsUrl(tr(it.name, 'en'), it.address, it.placeId) })),
     });
   return layout({ lang, path, title: `${d.title} | ${site.name}`, description: fill(d.description, tp), active: tp.slug, body, jsonld, ogImage: tp.image });
 }

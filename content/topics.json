@@ -358,9 +358,9 @@
   "guides": [],
   "en": {
    "name": "Scholarships",
-   "title": "Scholarships in Poland for international students",
-   "description": "Where to search for scholarships and grants in Poland, and the official information for international students.",
-   "intro": "Start with a scholarship search engine, then check the government programmes for international students.",
+   "title": "Scholarships in Poland for international students: NAWA, Erasmus+ and more",
+   "description": "{n} scholarship programmes for international students in Poland: who can apply, what they cover and the official website for each.",
+   "intro": "Government, international and university funding for studying in Poland. Filter by type, check who can apply, then read the current call on the official website.",
    "links": [
     {
      "title": "Scholarship search engine",
@@ -373,13 +373,19 @@
      "site": "study.gov.pl"
     }
    ],
-   "tagline": "Where to search for funding"
+   "tagline": "{n} scholarships and programmes",
+   "dirTitle": "Scholarship programmes",
+   "dirIntro": "Filter by who runs the programme, or search by country or level of study.",
+   "tips": [
+    "Most programmes open one call a year. Bookmark the official page and check it every few months.",
+    "Scholarships never ask you to pay a fee to apply. If someone asks for money, it is a scam."
+   ]
   },
   "pl": {
    "name": "Stypendia",
-   "title": "Stypendia w Polsce dla studentów zagranicznych",
-   "description": "Gdzie szukać stypendiów i grantów w Polsce oraz oficjalne informacje dla studentów zagranicznych.",
-   "intro": "Zacznij od wyszukiwarki stypendiów, a potem sprawdź programy rządowe dla studentów zagranicznych.",
+   "title": "Stypendia w Polsce dla studentów zagranicznych: NAWA, Erasmus+ i inne",
+   "description": "{n} programów stypendialnych dla studentów zagranicznych w Polsce: kto może aplikować, co obejmują i oficjalna strona każdego z nich.",
+   "intro": "Rządowe, międzynarodowe i uczelniane wsparcie na studia w Polsce. Filtruj według rodzaju, sprawdź, kto może aplikować, i przeczytaj aktualny nabór na oficjalnej stronie.",
    "links": [
     {
      "title": "Wyszukiwarka stypendiów",
@@ -392,8 +398,15 @@
      "site": "study.gov.pl"
     }
    ],
-   "tagline": "Gdzie szukać stypendiów"
-  }
+   "tagline": "{n} stypendiów i programów",
+   "dirTitle": "Programy stypendialne",
+   "dirIntro": "Filtruj według organizatora albo szukaj po kraju lub poziomie studiów.",
+   "tips": [
+    "Większość programów ma jeden nabór w roku. Zapisz oficjalną stronę i sprawdzaj ją co kilka miesięcy.",
+    "Programy stypendialne nigdy nie pobierają opłat za złożenie wniosku. Jeśli ktoś żąda pieniędzy, to oszustwo."
+   ]
+  },
+  "directory": "scholarships"
  },
  {
   "slug": "free-help",
@@ -403,40 +416,43 @@
   "en": {
    "name": "Free help",
    "title": "Free help and advice for foreigners in Warsaw",
-   "description": "Organisations in Warsaw that give foreigners free consultations and support on legal and everyday matters.",
-   "intro": "Stuck with a document, a landlord or an office? These organisations in Warsaw offer free advice to foreigners.",
+   "description": "{n} organisations in Warsaw that give foreigners free legal advice, integration support and social help, with addresses, phones and hours.",
+   "intro": "Stuck with a document, a landlord, an employer or an office? These organisations in Warsaw help foreigners for free. Call or e-mail before you visit.",
    "links": [
     {
-     "title": "Help Center for Foreigners",
-     "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
-     "site": "Ocalenie Foundation"
-    },
-    {
-     "title": "Warsaw Multicultural Centre",
-     "url": "https://warszawa19115.pl/en/-/warszawskie-centrum-wielokulturowe",
-     "site": "warszawa19115.pl"
+     "title": "Organisations helping foreigners (official list)",
+     "url": "https://www.gov.pl/web/udsc/organizacje-zajmujace-sie-udzielaniem-pomocy-cudzoziemcom",
+     "site": "Office for Foreigners"
     }
    ],
-   "tagline": "Free advice for foreigners"
+   "tagline": "{n} places that give free help",
+   "dirTitle": "Free help in Warsaw",
+   "dirIntro": "Filter by the kind of help you need, or search by language or district.",
+   "tips": [
+    "Bring your passport, residence card or decision letter and any letters from the office to your first meeting.",
+    "Free help points are busy. Book early, and do not wait until a deadline from the office is close."
+   ]
   },
   "pl": {
    "name": "Bezpłatna pomoc",
    "title": "Bezpłatna pomoc i porady dla cudzoziemców w Warszawie",
-   "description": "Organizacje w Warszawie, które oferują cudzoziemcom bezpłatne konsultacje i wsparcie w sprawach prawnych i codziennych.",
-   "intro": "Problem z dokumentem, wynajmującym albo urzędem? Te organizacje w Warszawie udzielają cudzoziemcom bezpłatnych porad.",
+   "description": "{n} organizacji w Warszawie, które oferują cudzoziemcom bezpłatne porady prawne, wsparcie integracyjne i pomoc socjalną, z adresami, telefonami i godzinami.",
+   "intro": "Problem z dokumentem, wynajmującym, pracodawcą albo urzędem? Te organizacje w Warszawie pomagają cudzoziemcom bezpłatnie. Zadzwoń lub napisz przed wizytą.",
    "links": [
     {
-     "title": "Centrum Pomocy Cudzoziemcom",
-     "url": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
-     "site": "Fundacja Ocalenie"
-    },
-    {
-     "title": "Warszawskie Centrum Wielokulturowe",
-     "url": "https://warszawa19115.pl/en/-/warszawskie-centrum-wielokulturowe",
-     "site": "warszawa19115.pl"
+     "title": "Organizacje pomagające cudzoziemcom (oficjalna lista)",
+     "url": "https://www.gov.pl/web/udsc/organizacje-zajmujace-sie-udzielaniem-pomocy-cudzoziemcom",
+     "site": "Urząd do Spraw Cudzoziemców"
     }
    ],
-   "tagline": "Bezpłatne porady dla cudzoziemców"
-  }
+   "tagline": "{n} miejsc z bezpłatną pomocą",
+   "dirTitle": "Bezpłatna pomoc w Warszawie",
+   "dirIntro": "Filtruj według rodzaju pomocy albo szukaj po języku lub dzielnicy.",
+   "tips": [
+    "Na pierwsze spotkanie zabierz paszport, kartę pobytu lub decyzję i wszystkie pisma z urzędu.",
+    "Punkty bezpłatnej pomocy są oblegane. Umawiaj się wcześnie i nie czekaj, aż zbliży się termin z urzędu."
+   ]
+  },
+  "directory": "help"
  }
 ]

@@ -1,0 +1,194 @@
+{
+  "id": "help",
+  "collected": "2026-12-05",
+  "note": {
+    "en": "Contacts collected on {date} from the Office for Foreigners list of support organisations, the Mazovian Voivodeship Office and each organisation's own website. Hours change, so call or e-mail before you visit.",
+    "pl": "Kontakty zebrane {date} z listy organizacji Urzędu do Spraw Cudzoziemców, ze strony Mazowieckiego Urzędu Wojewódzkiego i ze stron organizacji. Godziny się zmieniają, więc zadzwoń lub napisz przed wizytą."
+  },
+  "types": {
+    "legal": {
+      "en": "Legal advice",
+      "pl": "Porady prawne",
+      "enPlural": "Legal advice",
+      "plPlural": "Porady prawne"
+    },
+    "integration": {
+      "en": "Integration",
+      "pl": "Integracja",
+      "enPlural": "Integration",
+      "plPlural": "Integracja"
+    },
+    "social": {
+      "en": "Social help",
+      "pl": "Pomoc socjalna",
+      "enPlural": "Social help",
+      "plPlural": "Pomoc socjalna"
+    }
+  },
+  "items": [
+    {
+      "name": {
+        "en": "Ocalenie Foundation: Help Center for Foreigners",
+        "pl": "Fundacja Ocalenie: Centrum Pomocy Cudzoziemcom"
+      },
+      "type": "legal",
+      "address": "Krucza 6/14a, 00-537 Warszawa",
+      "phone": "+48 22 828 04 50",
+      "website": "https://centrum.ocalenie.org.pl/en/warsaw/help-center-for-foreigners",
+      "hours": {
+        "en": "Mon to Thu 10:00 to 16:30, Fri 10:00 to 14:30",
+        "pl": "pon.–czw. 10:00–16:30, pt. 10:00–14:30"
+      },
+      "langs": {
+        "en": "Polish, English, Ukrainian, Russian, Arabic, Georgian, Tajik, French, Persian",
+        "pl": "polski, angielski, ukraiński, rosyjski, arabski, gruziński, tadżycki, francuski, perski"
+      },
+      "why": {
+        "en": "Legal help with residence and work permits, labour and family law, plus psychologists, career advice and someone to go with you to offices. Your first visit must be in person.",
+        "pl": "Pomoc prawna w sprawach pobytu i pracy, prawa pracy i rodzinnego, a także psycholog, doradztwo zawodowe i towarzyszenie w urzędach. Pierwsza wizyta musi być osobista."
+      }
+    },
+    {
+      "name": {
+        "en": "Warsaw Multicultural Centre",
+        "pl": "Centrum Wielokulturowe w Warszawie"
+      },
+      "type": "integration",
+      "address": "Jagiellońska 54, 03-463 Warszawa",
+      "phone": "+48 22 648 11 11",
+      "website": "https://centrumwielokulturowe.waw.pl/",
+      "why": {
+        "en": "Run with the City of Warsaw: legal advice on residence, work and rental contracts, help filling in forms and booking office appointments, psychological support and Polish classes.",
+        "pl": "Działa we współpracy z miastem: porady prawne w sprawach pobytu, pracy i umów najmu, pomoc w wypełnianiu wniosków i umawianiu wizyt w urzędach, wsparcie psychologiczne i lekcje polskiego."
+      }
+    },
+    {
+      "name": {
+        "en": "Helsinki Foundation for Human Rights",
+        "pl": "Helsińska Fundacja Praw Człowieka"
+      },
+      "type": "legal",
+      "address": "Wiejska 16, 00-490 Warszawa",
+      "phone": "+48 22 556 44 40",
+      "website": "https://hfhr.pl/en/legal-aid",
+      "hours": {
+        "en": "Phone Mon to Fri 10:00 to 14:00",
+        "pl": "telefon pon.–pt. 10:00–14:00"
+      },
+      "why": {
+        "en": "One of Poland's best-known human rights organisations. For legal advice on migration law, write to refugees@hfhr.pl.",
+        "pl": "Jedna z najbardziej znanych organizacji praw człowieka w Polsce. W sprawie porad z prawa migracyjnego napisz na refugees@hfhr.pl."
+      }
+    },
+    {
+      "name": {
+        "en": "Association for Legal Intervention (SIP)",
+        "pl": "Stowarzyszenie Interwencji Prawnej (SIP)"
+      },
+      "type": "legal",
+      "address": "Siedmiogrodzka 5/51, 01-204 Warszawa",
+      "phone": "+48 739 614 952",
+      "website": "https://interwencjaprawna.pl/",
+      "hours": {
+        "en": "Foreigners' info line 15:00 to 16:00",
+        "pl": "infolinia dla cudzoziemców 15:00–16:00"
+      },
+      "why": {
+        "en": "Lawyers who specialise in migration and anti-discrimination cases, including residence permits and appeals.",
+        "pl": "Prawnicy specjalizujący się w sprawach migracyjnych i antydyskryminacyjnych, w tym w zezwoleniach na pobyt i odwołaniach."
+      }
+    },
+    {
+      "name": {
+        "en": "Law Clinic, University of Warsaw",
+        "pl": "Klinika Prawa Uniwersytetu Warszawskiego"
+      },
+      "type": "legal",
+      "address": "Krakowskie Przedmieście 26/28, 00-927 Warszawa",
+      "phone": "+48 22 552 08 11",
+      "website": "https://www.wpia.uw.edu.pl/",
+      "why": {
+        "en": "Law students supervised by lecturers give free legal advice, including in cases involving foreigners.",
+        "pl": "Studenci prawa pod opieką wykładowców udzielają bezpłatnych porad prawnych, także w sprawach cudzoziemców."
+      }
+    },
+    {
+      "name": {
+        "en": "Polish Migration Forum",
+        "pl": "Polskie Forum Migracyjne"
+      },
+      "type": "integration",
+      "address": "Szpitalna 5/14, 00-031 Warszawa",
+      "phone": "+48 22 110 00 85",
+      "website": "https://forummigracyjne.org/",
+      "why": {
+        "en": "Integration support for migrants in Warsaw, including information, workshops and psychological help.",
+        "pl": "Wsparcie integracji migrantów w Warszawie: informacje, warsztaty i pomoc psychologiczna."
+      }
+    },
+    {
+      "name": {
+        "en": "Multiocalenie Foundation",
+        "pl": "Fundacja Multiocalenie"
+      },
+      "type": "integration",
+      "address": "Słomińskiego 1 lok. 15, 00-204 Warszawa",
+      "phone": "+48 22 635 08 98",
+      "website": "https://multiocalenie.org.pl/",
+      "why": {
+        "en": "Integration and cultural activities for foreigners living in Warsaw.",
+        "pl": "Działania integracyjne i kulturalne dla cudzoziemców mieszkających w Warszawie."
+      }
+    },
+    {
+      "name": {
+        "en": "Caritas migrant help point (city centre)",
+        "pl": "Caritas: punkt pomocy migrantom (centrum)"
+      },
+      "type": "social",
+      "address": "Krakowskie Przedmieście 62, Warszawa",
+      "phone": "+48 660 424 014",
+      "website": "https://www.gov.pl/web/uw-mazowiecki/wsparcie-dla-cudzoziemcow-i-pomoc-socjalo-bytowa",
+      "hours": {
+        "en": "Mon to Fri 8:00 to 16:00",
+        "pl": "pon.–pt. 8:00–16:00"
+      },
+      "why": {
+        "en": "Everyday help: basic medicine and hygiene goods, help reviewing a rental contract, information on health, insurance, tax and jobs, and an interpreter for doctor visits.",
+        "pl": "Pomoc codzienna: podstawowe leki i środki higieniczne, pomoc w sprawdzeniu umowy najmu, informacje o zdrowiu, ubezpieczeniu, podatkach i pracy oraz tłumacz na wizytach lekarskich."
+      }
+    },
+    {
+      "name": {
+        "en": "Caritas migrant help point (Praga Południe)",
+        "pl": "Caritas: punkt pomocy migrantom (Praga-Południe)"
+      },
+      "type": "social",
+      "address": "Al. Stanów Zjednoczonych 51 lok. 315, Warszawa",
+      "phone": "+48 660 424 014",
+      "website": "https://www.gov.pl/web/uw-mazowiecki/wsparcie-dla-cudzoziemcow-i-pomoc-socjalo-bytowa",
+      "hours": {
+        "en": "Appointments by phone only",
+        "pl": "wizyty tylko po umówieniu telefonicznym"
+      },
+      "why": {
+        "en": "The same Caritas support as the city centre point, by appointment.",
+        "pl": "To samo wsparcie Caritas co w punkcie w centrum, po wcześniejszym umówieniu."
+      }
+    },
+    {
+      "name": {
+        "en": "Fu Shenfu Migrant Centre",
+        "pl": "Ośrodek Migranta Fu Shenfu"
+      },
+      "type": "social",
+      "address": "Ostrobramska 98, 04-118 Warszawa",
+      "phone": "+48 22 610 02 52",
+      "website": "https://migrant.pl/",
+      "why": {
+        "en": "Social and integration support for migrants, run by the Society of the Divine Word.",
+        "pl": "Wsparcie socjalne i integracyjne dla migrantów, prowadzone przez Zgromadzenie Słowa Bożego."
+      }
+    }
+  ]
+}

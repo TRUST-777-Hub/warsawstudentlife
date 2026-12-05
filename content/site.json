@@ -51,7 +51,7 @@
     "stepAll": "Show all steps",
     "stepOne": "One step at a time",
     "stepDone": "You reached the last step. Check the tips and sources below.",
-    "dirSearch": "Search by name or address",
+    "dirSearch": "Search by name, place or keyword",
     "dirAll": "All",
     "dirShowing": "Showing {n} of {total}",
     "dirNone": "Nothing matches. Try another word or filter.",
@@ -70,7 +70,8 @@
     "rights": "All rights reserved.",
     "dirWebsite": "Official website",
     "dirProfile": "study.gov.pl profile",
-    "dirDorms": "{n} university dorms in our housing list"
+    "dirDorms": "{n} university dorms in our housing list",
+    "dirLangs": "Languages"
   },
   "pl": {
     "lang": "pl",
@@ -111,7 +112,7 @@
     "stepAll": "Pokaż wszystkie kroki",
     "stepOne": "Jeden krok naraz",
     "stepDone": "To ostatni krok. Sprawdź wskazówki i źródła poniżej.",
-    "dirSearch": "Szukaj po nazwie lub adresie",
+    "dirSearch": "Szukaj po nazwie, miejscu lub słowie",
     "dirAll": "Wszystkie",
     "dirShowing": "Wyświetlono {n} z {total}",
     "dirNone": "Brak wyników. Spróbuj innego słowa lub filtra.",
@@ -128,8 +129,9 @@
     "dirNotEndorsed": "Wpisy mają charakter informacyjny i nie są płatnymi reklamami.",
     "footerText": "Praktyczne, sprawdzone informacje dla studentów zagranicznych w Warszawie. Przepisy mogą się zmieniać, dlatego potwierdzaj szczegóły w podlinkowanych oficjalnych źródłach.",
     "rights": "Wszelkie prawa zastrzeżone.",
-    "dirWebsite": "Strona uczelni",
+    "dirWebsite": "Oficjalna strona",
     "dirProfile": "Profil na study.gov.pl",
-    "dirDorms": "Akademiki tej uczelni w naszej liście: {n}"
+    "dirDorms": "Akademiki tej uczelni w naszej liście: {n}",
+    "dirLangs": "Języki"
   }
 }
