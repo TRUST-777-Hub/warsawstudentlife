@@ -1,0 +1,146 @@
+{
+  "slug": "sim-card",
+  "topic": "documents",
+  "image": "bench",
+  "lastChecked": "2026-12-05",
+  "related": [
+    "pesel",
+    "bank-account"
+  ],
+  "sources": {
+    "uke": {
+      "name": "UKE (Office of Electronic Communications): telecom FAQ for foreigners",
+      "url": "https://cik.uke.gov.pl/gfx/cik/userfiles/_public/ukraina_poradniki/telko_faq_en.pdf"
+    }
+  },
+  "en": {
+    "title": "How to get a Polish SIM card as an international student (2026)",
+    "h1": "How to get a Polish SIM card",
+    "description": "Prepaid SIM cards in Poland must be registered. What data you give as a foreigner without a PESEL, where to buy a SIM and what to check.",
+    "summary": "A Polish phone number makes life easier: banks, universities, delivery couriers and many apps expect one. You can buy a prepaid SIM card almost anywhere, but you must register it before you can use it.",
+    "glance": [
+      [
+        "Registration",
+        "Required for every prepaid SIM card",
+        "uke"
+      ],
+      [
+        "Data",
+        "Your name, plus PESEL or your passport or residence card number",
+        "uke"
+      ],
+      [
+        "Where to buy",
+        "Operator stores, shops and kiosks",
+        "uke"
+      ],
+      [
+        "Without PESEL",
+        "Use your passport or residence card number",
+        "uke"
+      ]
+    ],
+    "who": "For anyone who needs a Polish phone number, including students who do not have a PESEL yet.",
+    "steps": [
+      {
+        "title": "Choose prepaid or a contract",
+        "body": "Prepaid (na kartę) means you top up when you want and nothing is billed later. A contract (abonament) gives a monthly bill. Most students start with prepaid, because operators set their own conditions for contracts.",
+        "src": []
+      },
+      {
+        "title": "Buy a starter pack",
+        "body": "Prepaid starter packs are sold at mobile operator stores and many shops and kiosks.",
+        "src": [
+          "uke"
+        ]
+      },
+      {
+        "title": "Register the SIM card",
+        "body": "To use prepaid services you must register the card by filling in and signing a form. You give your first and last name and your PESEL. Without a PESEL, give your passport or residence card number instead. An operator store can register it for you on the spot.",
+        "src": [
+          "uke"
+        ]
+      },
+      {
+        "title": "Top up and pick a package",
+        "body": "Top up at shops, kiosks, online or in the operator's app, then activate a data and calls package that fits your use.",
+        "src": []
+      },
+      {
+        "title": "Add your number everywhere",
+        "body": "Give your new number to your university, your bank and your landlord. Many Polish apps and online services send login codes by SMS.",
+        "src": []
+      }
+    ],
+    "tips": [
+      "Never hand your passport to a stranger to register a SIM card for you. Register only in person at a store or through the operator's official app or website.",
+      "If you lose your phone, ask your operator to block the SIM card right away."
+    ],
+    "short": "SIM card"
+  },
+  "pl": {
+    "title": "Jak kupić polską kartę SIM jako student z zagranicy (2026)",
+    "h1": "Jak kupić polską kartę SIM",
+    "description": "Karty prepaid w Polsce trzeba zarejestrować. Jakie dane podaje cudzoziemiec bez PESEL, gdzie kupić kartę SIM i na co uważać.",
+    "summary": "Polski numer telefonu ułatwia życie: banki, uczelnie, kurierzy i wiele aplikacji go wymagają. Kartę prepaid kupisz prawie wszędzie, ale przed użyciem musisz ją zarejestrować.",
+    "glance": [
+      [
+        "Rejestracja",
+        "Obowiązkowa dla każdej karty prepaid",
+        "uke"
+      ],
+      [
+        "Dane",
+        "Imię i nazwisko oraz PESEL albo numer paszportu lub karty pobytu",
+        "uke"
+      ],
+      [
+        "Gdzie kupić",
+        "Salony operatorów, sklepy i kioski",
+        "uke"
+      ],
+      [
+        "Bez PESEL",
+        "Podaj numer paszportu lub karty pobytu",
+        "uke"
+      ]
+    ],
+    "who": "Dla każdego, kto potrzebuje polskiego numeru, także dla studentów, którzy nie mają jeszcze numeru PESEL.",
+    "steps": [
+      {
+        "title": "Wybierz prepaid lub abonament",
+        "body": "Prepaid (na kartę) oznacza, że doładowujesz konto, kiedy chcesz, i nie dostajesz rachunków. Abonament to miesięczny rachunek. Większość studentów zaczyna od karty prepaid, bo warunki abonamentu ustala każdy operator.",
+        "src": []
+      },
+      {
+        "title": "Kup starter",
+        "body": "Startery prepaid są dostępne w salonach operatorów oraz w wielu sklepach i kioskach.",
+        "src": [
+          "uke"
+        ]
+      },
+      {
+        "title": "Zarejestruj kartę SIM",
+        "body": "Aby korzystać z usług prepaid, musisz zarejestrować kartę, wypełniając i podpisując formularz. Podajesz imię, nazwisko i PESEL. Jeśli nie masz numeru PESEL, podaj numer paszportu lub karty pobytu. W salonie operatora zarejestrują ją od razu.",
+        "src": [
+          "uke"
+        ]
+      },
+      {
+        "title": "Doładuj konto i wybierz pakiet",
+        "body": "Doładuj konto w sklepie, kiosku, online lub w aplikacji operatora, a potem włącz pakiet internetu i rozmów dopasowany do siebie.",
+        "src": []
+      },
+      {
+        "title": "Podaj numer wszędzie, gdzie trzeba",
+        "body": "Przekaż nowy numer uczelni, bankowi i wynajmującemu. Wiele polskich aplikacji i serwisów wysyła kody logowania SMS-em.",
+        "src": []
+      }
+    ],
+    "tips": [
+      "Nigdy nie dawaj paszportu obcej osobie, żeby zarejestrowała dla Ciebie kartę SIM. Rejestruj ją tylko osobiście w salonie albo w oficjalnej aplikacji lub na stronie operatora.",
+      "Jeśli zgubisz telefon, od razu poproś operatora o zablokowanie karty SIM."
+    ],
+    "short": "Karta SIM"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "bank-account",
+  "topic": "documents",
+  "image": "benchclose",
+  "lastChecked": "2026-12-05",
+  "related": [
+    "pesel",
+    "residence-card"
+  ],
+  "sources": {
+    "uw": {
+      "name": "University of Warsaw Welcome Point: Your bank account",
+      "url": "https://welcome.uw.edu.pl/wp/during-your-stay/your-bank-account/"
+    },
+    "bfg": {
+      "name": "Bank Guarantee Fund (BFG): deposit guarantee",
+      "url": "https://www.bfg.pl/en/"
+    },
+    "mos": {
+      "name": "gov.pl, Office for Foreigners: Basic information about the MOS system",
+      "url": "https://www.gov.pl/web/udsc-en/basic-information-about-the-mos-system"
+    }
+  },
+  "en": {
+    "title": "How to open a bank account in Poland as an international student (2026)",
+    "h1": "How to open a bank account as an international student",
+    "description": "What to bring to a Polish bank as a foreign student, why some banks ask for proof of studies, and how your money is protected.",
+    "summary": "A Polish bank account makes rent, phone bills and residence card fees much easier to pay. Most banks open an account for foreign students at a branch, with your passport and proof that you study here.",
+    "glance": [
+      [
+        "Bring",
+        "Your passport, plus any extra documents the bank asks for",
+        "uw"
+      ],
+      [
+        "Often asked",
+        "A confirmation letter from your university",
+        "uw"
+      ],
+      [
+        "Watch out",
+        "Some banks refuse stays shorter than 6 months",
+        "uw"
+      ],
+      [
+        "Protection",
+        "Deposits in Polish banks are covered by the Bank Guarantee Fund",
+        "bfg"
+      ]
+    ],
+    "who": "For students from outside Poland who will live in Warsaw for a semester or longer.",
+    "steps": [
+      {
+        "title": "Ask your university for a confirmation letter",
+        "body": "Some banks ask students to show a letter confirming their studies. Ask your university's international office or dean's office for one in English or Polish before you go.",
+        "src": [
+          "uw"
+        ]
+      },
+      {
+        "title": "Compare student accounts",
+        "body": "Most big banks have accounts aimed at students. Compare the monthly fee, card fee, ATM withdrawals abroad, and whether the mobile app works in English.",
+        "src": []
+      },
+      {
+        "title": "Visit a branch with your passport",
+        "body": "Go to a branch with your passport. Each bank sets its own extra requirements, such as your Polish address, PESEL or residence card, so ask the staff what they need. Some banks will not open an account if your stay is shorter than 6 months.",
+        "src": [
+          "uw"
+        ]
+      },
+      {
+        "title": "Set up the app and BLIK",
+        "body": "After opening the account, install the bank's mobile app. Most Polish banks support BLIK, a code-based payment system used for online shopping, phone payments and transfers between friends.",
+        "src": []
+      },
+      {
+        "title": "Use it to pay official fees",
+        "body": "For your residence card application you pay the stamp duty and the card fee by transfer to the accounts given by the office, and you upload the proof of payment in MOS. A Polish account makes this quick.",
+        "src": [
+          "mos"
+        ]
+      }
+    ],
+    "tips": [
+      "Never share your banking PIN, password or BLIK codes, even with someone who says they are from your bank.",
+      "Money in Polish banks is protected by the Bank Guarantee Fund (BFG) up to the legal limit."
+    ],
+    "short": "Bank account"
+  },
+  "pl": {
+    "title": "Jak założyć konto bankowe w Polsce jako student z zagranicy (2026)",
+    "h1": "Jak założyć konto bankowe jako student z zagranicy",
+    "description": "Co zabrać do banku jako student z zagranicy, dlaczego niektóre banki proszą o zaświadczenie z uczelni i jak chronione są Twoje pieniądze.",
+    "summary": "Polskie konto bankowe ułatwia płacenie czynszu, rachunków za telefon i opłat za kartę pobytu. Większość banków zakłada konto studentom z zagranicy w oddziale, na podstawie paszportu i potwierdzenia studiów.",
+    "glance": [
+      [
+        "Zabierz",
+        "Paszport i dokumenty, o które poprosi bank",
+        "uw"
+      ],
+      [
+        "Często wymagane",
+        "Zaświadczenie z uczelni",
+        "uw"
+      ],
+      [
+        "Uwaga",
+        "Niektóre banki odmawiają przy pobycie krótszym niż 6 miesięcy",
+        "uw"
+      ],
+      [
+        "Ochrona",
+        "Depozyty w polskich bankach są chronione przez Bankowy Fundusz Gwarancyjny",
+        "bfg"
+      ]
+    ],
+    "who": "Dla studentów z zagranicy, którzy będą mieszkać w Warszawie co najmniej semestr.",
+    "steps": [
+      {
+        "title": "Poproś uczelnię o zaświadczenie",
+        "body": "Niektóre banki proszą studentów o zaświadczenie o studiach. Poproś o nie w biurze międzynarodowym lub dziekanacie, po angielsku lub po polsku, zanim pójdziesz do banku.",
+        "src": [
+          "uw"
+        ]
+      },
+      {
+        "title": "Porównaj konta dla studentów",
+        "body": "Większość dużych banków ma konta dla studentów. Porównaj opłatę miesięczną, opłatę za kartę, wypłaty z bankomatów za granicą oraz to, czy aplikacja działa po angielsku.",
+        "src": []
+      },
+      {
+        "title": "Idź do oddziału z paszportem",
+        "body": "Zabierz paszport. Każdy bank ma własne dodatkowe wymagania, np. polski adres, PESEL lub kartę pobytu, więc zapytaj pracownika, czego potrzebuje. Niektóre banki nie założą konta, jeśli Twój pobyt jest krótszy niż 6 miesięcy.",
+        "src": [
+          "uw"
+        ]
+      },
+      {
+        "title": "Skonfiguruj aplikację i BLIK",
+        "body": "Po założeniu konta zainstaluj aplikację banku. Większość polskich banków obsługuje BLIK, system płatności kodem do zakupów online, płatności telefonem i przelewów między znajomymi.",
+        "src": []
+      },
+      {
+        "title": "Płać nim opłaty urzędowe",
+        "body": "Przy wniosku o kartę pobytu opłatę skarbową i opłatę za kartę płacisz przelewem na konta wskazane przez urząd, a potwierdzenie dodajesz w MOS. Z polskim kontem zrobisz to szybko.",
+        "src": [
+          "mos"
+        ]
+      }
+    ],
+    "tips": [
+      "Nigdy nie podawaj PIN-u, hasła do banku ani kodów BLIK, nawet osobie, która mówi, że dzwoni z banku.",
+      "Pieniądze w polskich bankach są chronione przez Bankowy Fundusz Gwarancyjny (BFG) do limitu ustawowego."
+    ],
+    "short": "Konto bankowe"
+  }
+}

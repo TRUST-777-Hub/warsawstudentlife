@@ -1,7 +1,7 @@
 [
  {
   "slug": "universities",
-  "icon": "cap",
+  "icon": "uni",
   "image": "library",
   "guides": [],
   "directory": "universities",
@@ -108,7 +108,8 @@
   "icon": "card",
   "image": "flags",
   "guides": [
-   "residence-card"
+   "residence-card",
+   "work-while-studying"
   ],
   "directory": "trc",
   "office": true,
@@ -207,13 +208,15 @@
   "icon": "doc",
   "image": "metro",
   "guides": [
-   "pesel"
+   "pesel",
+   "bank-account",
+   "sim-card"
   ],
   "en": {
    "name": "Documents",
-   "title": "PESEL and Trusted Profile for international students in Warsaw",
-   "description": "PESEL number and Trusted Profile (Profil Zaufany): what each one is and how to get it in Warsaw.",
-   "intro": "The two documents that open the door to Polish public services: your PESEL number and your Trusted Profile.",
+   "title": "Documents for international students in Warsaw: PESEL, bank account and SIM card",
+   "description": "Step-by-step guides for international students in Warsaw: getting a PESEL and Trusted Profile, opening a bank account and registering a Polish SIM card.",
+   "intro": "The everyday paperwork after you arrive: your PESEL number and Trusted Profile, a Polish bank account and a registered SIM card.",
    "links": [
     {
      "title": "Get a PESEL: service for foreigners",
@@ -226,13 +229,13 @@
      "site": "gov.pl"
     }
    ],
-   "tagline": "PESEL number and Trusted Profile"
+   "tagline": "PESEL, bank account and SIM card"
   },
   "pl": {
    "name": "Dokumenty",
-   "title": "PESEL i Profil Zaufany dla studentów zagranicznych w Warszawie",
-   "description": "Numer PESEL i Profil Zaufany: czym są i jak je uzyskać w Warszawie.",
-   "intro": "Dwa dokumenty, które otwierają drogę do polskich usług publicznych: numer PESEL i Profil Zaufany.",
+   "title": "Dokumenty dla studentów z zagranicy w Warszawie: PESEL, konto bankowe i karta SIM",
+   "description": "Poradniki krok po kroku dla studentów z zagranicy w Warszawie: PESEL i Profil Zaufany, konto bankowe i rejestracja polskiej karty SIM.",
+   "intro": "Codzienne formalności po przyjeździe: numer PESEL i Profil Zaufany, polskie konto bankowe i zarejestrowana karta SIM.",
    "links": [
     {
      "title": "Numer PESEL dla cudzoziemców",
@@ -245,7 +248,7 @@
      "site": "gov.pl"
     }
    ],
-   "tagline": "Numer PESEL i Profil Zaufany"
+   "tagline": "PESEL, konto bankowe i karta SIM"
   }
  },
  {
@@ -298,7 +301,9 @@
   "slug": "explore",
   "icon": "map",
   "image": "pkin",
-  "guides": [],
+  "guides": [
+   "transport"
+  ],
   "directory": "places",
   "freeDays": true,
   "en": {

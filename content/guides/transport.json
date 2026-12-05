@@ -1,0 +1,188 @@
+{
+  "slug": "transport",
+  "topic": "explore",
+  "image": "ebus",
+  "lastChecked": "2026-12-05",
+  "related": [
+    "pesel",
+    "residence-card"
+  ],
+  "sources": {
+    "uw": {
+      "name": "University of Warsaw Welcome Point: Transportation",
+      "url": "https://welcome.uw.edu.pl/wp/during-your-stay/transportation/"
+    },
+    "tr": {
+      "name": "study.gov.pl: Transportation",
+      "url": "https://study.gov.pl/transportation"
+    },
+    "card": {
+      "name": "study.gov.pl: Student card",
+      "url": "https://study.gov.pl/student-card"
+    },
+    "wtp": {
+      "name": "Warsaw Public Transport (WTP): tickets and discounts",
+      "url": "https://www.wtp.waw.pl/"
+    }
+  },
+  "en": {
+    "title": "Student discount on Warsaw public transport: tickets, student ID and apps (2026)",
+    "h1": "How to use the student discount on Warsaw public transport",
+    "description": "Students in Warsaw ride buses, trams, metro and SKM trains at a 50% discount. Which student card counts, how to load a 30-day ticket and how to avoid fines.",
+    "summary": "Students in Warsaw pay half price on public transport. Buses, trams, the metro and SKM trains inside Warsaw use one ticket system, and your student card is the proof of your discount.",
+    "glance": [
+      [
+        "Discount",
+        "50% on Warsaw public transport fares",
+        "uw"
+      ],
+      [
+        "Proof",
+        "A valid Polish student card (mLegitymacja or physical ELS)",
+        "card"
+      ],
+      [
+        "Rail",
+        "51% off eligible domestic rail tickets if you are under 26",
+        "tr"
+      ],
+      [
+        "Checks",
+        "No check when boarding, but inspectors check tickets during the ride",
+        "tr"
+      ]
+    ],
+    "who": "For students of Polish universities, and for exchange students. Your discount only works with a valid student document, so carry it on every ride.",
+    "steps": [
+      {
+        "title": "Get your student card",
+        "body": "If you have a PESEL, your main student card is the digital mLegitymacja in the mObywatel app. Without a PESEL, your university gives you a physical Electronic Student Card (ELS). Both prove your student status.",
+        "src": [
+          "card"
+        ]
+      },
+      {
+        "title": "Buy short tickets in an app or machine",
+        "body": "Until your card arrives, buy discounted single or time tickets in a ticket app, at ticket machines or by contactless payment where it is offered. Choose the discounted (ulgowy) option only if you already hold a valid student document.",
+        "src": [
+          "tr",
+          "uw"
+        ]
+      },
+      {
+        "title": "Load a 30-day or 90-day ticket",
+        "body": "Once you have your student ID, you can use it as your long-term pass. Load the ticket at a Passenger Service Point (Punkt Obsługi Pasażerów), found at most metro stations. A monthly ticket covers all Warsaw transport in zone 1, including SKM trains.",
+        "src": [
+          "uw"
+        ]
+      },
+      {
+        "title": "Exchange students with ISIC",
+        "body": "If you are under 26, a valid ISIC card can give you the student discount in Warsaw, but only together with the student ID from your home university. ISIC alone does not give statutory discounts in Poland.",
+        "src": [
+          "uw",
+          "card"
+        ]
+      },
+      {
+        "title": "Ride and keep proof with you",
+        "body": "Make sure your ticket is valid for your zone, activated if needed, and not expired. Inspectors check tickets during the ride, and with a discounted ticket you must also carry a valid document that proves your right to the discount.",
+        "src": [
+          "tr"
+        ]
+      },
+      {
+        "title": "Plan routes and night trips",
+        "body": "The free Jakdojade app plans routes across buses, trams, metro and trains. Between 11 pm and 5 am night buses run, marked with the letter N.",
+        "src": [
+          "uw"
+        ]
+      }
+    ],
+    "tips": [
+      "Check current ticket prices and zone rules on the official Warsaw Public Transport (WTP) website before you buy a long-term ticket.",
+      "Your physical ELS card must be valid, which the university confirms with a holographic sticker, or the discount does not count."
+    ],
+    "short": "Transport discount"
+  },
+  "pl": {
+    "title": "Ulga studencka w komunikacji miejskiej w Warszawie: bilety, legitymacja i aplikacje (2026)",
+    "h1": "Jak korzystać z ulgi studenckiej w komunikacji w Warszawie",
+    "description": "Studenci w Warszawie jeżdżą autobusami, tramwajami, metrem i SKM z ulgą 50%. Jaka legitymacja się liczy, jak wgrać bilet 30-dniowy i jak uniknąć mandatu.",
+    "summary": "Studenci w Warszawie płacą połowę ceny za komunikację miejską. Autobusy, tramwaje, metro i pociągi SKM w Warszawie mają wspólne bilety, a legitymacja studencka potwierdza Twoją ulgę.",
+    "glance": [
+      [
+        "Ulga",
+        "50% na bilety komunikacji miejskiej w Warszawie",
+        "uw"
+      ],
+      [
+        "Dokument",
+        "Ważna polska legitymacja (mLegitymacja lub ELS)",
+        "card"
+      ],
+      [
+        "Kolej",
+        "51% na wybrane bilety kolejowe w Polsce, jeśli masz mniej niż 26 lat",
+        "tr"
+      ],
+      [
+        "Kontrole",
+        "Kierowca nie sprawdza biletów, ale kontrolerzy sprawdzają je w trakcie jazdy",
+        "tr"
+      ]
+    ],
+    "who": "Dla studentów polskich uczelni i studentów z wymian. Ulga działa tylko z ważnym dokumentem studenckim, więc miej go przy sobie w każdej podróży.",
+    "steps": [
+      {
+        "title": "Odbierz legitymację studencką",
+        "body": "Jeśli masz PESEL, Twoją główną legitymacją jest mLegitymacja w aplikacji mObywatel. Bez numeru PESEL uczelnia wyda Ci fizyczną Elektroniczną Legitymację Studencką (ELS). Obie potwierdzają status studenta.",
+        "src": [
+          "card"
+        ]
+      },
+      {
+        "title": "Kupuj krótkie bilety w aplikacji lub automacie",
+        "body": "Zanim dostaniesz legitymację, kupuj bilety jednorazowe lub czasowe w aplikacji biletowej, w automacie albo płacąc zbliżeniowo tam, gdzie jest to możliwe. Wybieraj bilet ulgowy tylko wtedy, gdy masz już ważny dokument studencki.",
+        "src": [
+          "tr",
+          "uw"
+        ]
+      },
+      {
+        "title": "Wgraj bilet 30- lub 90-dniowy",
+        "body": "Gdy dostaniesz legitymację, możesz używać jej jako nośnika biletu długookresowego. Bilet wgrasz w Punkcie Obsługi Pasażerów, które są na większości stacji metra. Bilet miesięczny obejmuje całą komunikację w strefie 1, także pociągi SKM.",
+        "src": [
+          "uw"
+        ]
+      },
+      {
+        "title": "Studenci z wymian i ISIC",
+        "body": "Jeśli masz mniej niż 26 lat, ważna karta ISIC może dać Ci ulgę studencką w Warszawie, ale tylko razem z legitymacją Twojej uczelni macierzystej. Sama karta ISIC nie daje ulg ustawowych w Polsce.",
+        "src": [
+          "uw",
+          "card"
+        ]
+      },
+      {
+        "title": "Jeźdź z dokumentem przy sobie",
+        "body": "Sprawdź, czy bilet obejmuje Twoją strefę, czy jest skasowany lub aktywowany i czy nie wygasł. Kontrolerzy sprawdzają bilety w trakcie jazdy, a przy bilecie ulgowym musisz mieć też ważny dokument uprawniający do ulgi.",
+        "src": [
+          "tr"
+        ]
+      },
+      {
+        "title": "Planuj trasy i nocne przejazdy",
+        "body": "Darmowa aplikacja Jakdojade planuje trasy autobusami, tramwajami, metrem i pociągami. Od 23:00 do 5:00 kursują autobusy nocne oznaczone literą N.",
+        "src": [
+          "uw"
+        ]
+      }
+    ],
+    "tips": [
+      "Przed zakupem biletu długookresowego sprawdź aktualne ceny i strefy na stronie Warszawskiego Transportu Publicznego (WTP).",
+      "Fizyczna legitymacja ELS musi być ważna, co uczelnia potwierdza hologramem, inaczej ulga się nie liczy."
+    ],
+    "short": "Ulga w komunikacji"
+  }
+}

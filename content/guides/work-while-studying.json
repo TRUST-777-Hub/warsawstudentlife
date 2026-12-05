@@ -1,0 +1,181 @@
+{
+  "slug": "work-while-studying",
+  "topic": "residence-card",
+  "image": "group",
+  "lastChecked": "2026-12-05",
+  "related": [
+    "residence-card",
+    "pesel",
+    "bank-account"
+  ],
+  "sources": {
+    "udsc": {
+      "name": "gov.pl, Office for Foreigners: Work (students)",
+      "url": "https://www.gov.pl/web/udsc-en/work-student"
+    },
+    "psz": {
+      "name": "praca.gov.pl: Foreigners who can work without a permit",
+      "url": "https://lang-psz.praca.gov.pl/en/-/10217876-praca-bez-zezwolenia"
+    },
+    "sg": {
+      "name": "study.gov.pl: Work and internships",
+      "url": "https://study.gov.pl/work-and-internships"
+    }
+  },
+  "en": {
+    "title": "Working while studying in Poland: do foreign students need a work permit? (2026)",
+    "h1": "Can you work while studying in Poland?",
+    "description": "Full-time students in Poland can work without a work permit if their stay is based on a study visa or a residence permit for studies. The rules, the limits and what happens after graduation.",
+    "summary": "If you study full-time in Poland and your stay is based on a Polish study visa or a temporary residence permit for studies, you can work without a separate work permit. Your studies must stay the main purpose of your stay.",
+    "glance": [
+      [
+        "Work permit",
+        "Not needed for full-time students in Poland",
+        "psz"
+      ],
+      [
+        "Your stay",
+        "Must be based on a study visa or residence permit for studies",
+        "udsc"
+      ],
+      [
+        "Part-time study",
+        "Different rules may apply",
+        "sg"
+      ],
+      [
+        "After graduation",
+        "Full-time graduates of Polish universities can work without a permit",
+        "sg"
+      ]
+    ],
+    "who": "For non-EU students in full-time studies at a Polish university. EU and EEA citizens can work in Poland without a work permit.",
+    "steps": [
+      {
+        "title": "Check your study mode",
+        "body": "The exemption covers students of full-time studies (studia stacjonarne) and full-time PhD studies in Poland. If you study part-time (niestacjonarne) or are in Poland on another type of visa or permit, different rules may apply.",
+        "src": [
+          "psz",
+          "sg"
+        ]
+      },
+      {
+        "title": "Check the basis of your stay",
+        "body": "Your stay must be based on a Polish national visa issued for studies or a temporary residence permit for studies. This also covers the time you wait for a decision on your residence permit for studies, if you applied during your visa stay and your application was complete or corrected on time.",
+        "src": [
+          "udsc",
+          "sg"
+        ]
+      },
+      {
+        "title": "Keep studies first",
+        "body": "With a visa or residence permit for studies, studying must remain the main purpose of your stay. Plan your work hours so you attend classes and pass your exams.",
+        "src": [
+          "sg"
+        ]
+      },
+      {
+        "title": "Sign a written contract",
+        "body": "Ask your employer for a written contract before you start, and keep a copy. Read what type of contract it is and how you will be paid.",
+        "src": []
+      },
+      {
+        "title": "Find jobs and internships",
+        "body": "Your university career office shares job and internship offers, and can help with your CV. International companies often hire people who do not speak Polish, but Polish opens many more jobs.",
+        "src": [
+          "sg"
+        ]
+      },
+      {
+        "title": "Plan for after graduation",
+        "body": "After full-time studies at a Polish university you can work without a work permit, but you still need a legal basis to stay. A temporary residence permit for graduates can be granted once, for 9 months, directly after graduation.",
+        "src": [
+          "sg"
+        ]
+      }
+    ],
+    "tips": [
+      "Working without a permit does not give you the right to stay. Always keep your visa or residence permit valid.",
+      "For your personal case, contact the Office for Foreigners or a free legal help centre listed on our Free help page."
+    ],
+    "short": "Work while studying"
+  },
+  "pl": {
+    "title": "Praca w trakcie studiów w Polsce: czy student z zagranicy potrzebuje zezwolenia na pracę? (2026)",
+    "h1": "Czy możesz pracować w trakcie studiów w Polsce?",
+    "description": "Studenci studiów stacjonarnych w Polsce mogą pracować bez zezwolenia, jeśli ich pobyt opiera się na wizie lub zezwoleniu na pobyt w celu studiów. Zasady, ograniczenia i co dalej po studiach.",
+    "summary": "Jeśli studiujesz stacjonarnie w Polsce, a Twój pobyt opiera się na polskiej wizie w celu studiów lub zezwoleniu na pobyt czasowy w celu studiów, możesz pracować bez osobnego zezwolenia. Studia muszą pozostać głównym celem pobytu.",
+    "glance": [
+      [
+        "Zezwolenie na pracę",
+        "Niepotrzebne dla studentów studiów stacjonarnych w Polsce",
+        "psz"
+      ],
+      [
+        "Twój pobyt",
+        "Na podstawie wizy lub zezwolenia na pobyt w celu studiów",
+        "udsc"
+      ],
+      [
+        "Studia niestacjonarne",
+        "Mogą obowiązywać inne zasady",
+        "sg"
+      ],
+      [
+        "Po studiach",
+        "Absolwenci studiów stacjonarnych w Polsce pracują bez zezwolenia",
+        "sg"
+      ]
+    ],
+    "who": "Dla studentów spoza UE na studiach stacjonarnych w Polsce. Obywatele UE i EOG mogą pracować w Polsce bez zezwolenia.",
+    "steps": [
+      {
+        "title": "Sprawdź tryb studiów",
+        "body": "Zwolnienie obejmuje studentów studiów stacjonarnych i stacjonarnych studiów doktoranckich w Polsce. Jeśli studiujesz niestacjonarnie lub masz inny rodzaj wizy lub zezwolenia, mogą obowiązywać inne zasady.",
+        "src": [
+          "psz",
+          "sg"
+        ]
+      },
+      {
+        "title": "Sprawdź podstawę pobytu",
+        "body": "Twój pobyt musi opierać się na polskiej wizie krajowej w celu studiów albo zezwoleniu na pobyt czasowy w celu studiów. Dotyczy to także czasu oczekiwania na decyzję, jeśli złożyłeś wniosek w trakcie pobytu na wizie, a wniosek był kompletny lub uzupełniony w terminie.",
+        "src": [
+          "udsc",
+          "sg"
+        ]
+      },
+      {
+        "title": "Studia na pierwszym miejscu",
+        "body": "Przy wizie lub zezwoleniu w celu studiów nauka musi pozostać głównym celem pobytu. Zaplanuj godziny pracy tak, aby chodzić na zajęcia i zdawać egzaminy.",
+        "src": [
+          "sg"
+        ]
+      },
+      {
+        "title": "Podpisz pisemną umowę",
+        "body": "Przed rozpoczęciem pracy poproś pracodawcę o pisemną umowę i zachowaj jej kopię. Sprawdź, jaki to rodzaj umowy i jak będziesz otrzymywać wynagrodzenie.",
+        "src": []
+      },
+      {
+        "title": "Szukaj pracy i praktyk",
+        "body": "Biuro karier Twojej uczelni udostępnia oferty pracy i praktyk oraz pomaga przygotować CV. Firmy międzynarodowe często zatrudniają osoby bez znajomości polskiego, ale polski otwiera znacznie więcej ofert.",
+        "src": [
+          "sg"
+        ]
+      },
+      {
+        "title": "Zaplanuj czas po studiach",
+        "body": "Po studiach stacjonarnych na polskiej uczelni możesz pracować bez zezwolenia, ale nadal potrzebujesz podstawy pobytu. Zezwolenie na pobyt czasowy dla absolwentów można dostać raz, na 9 miesięcy, bezpośrednio po studiach.",
+        "src": [
+          "sg"
+        ]
+      }
+    ],
+    "tips": [
+      "Praca bez zezwolenia nie daje prawa pobytu. Zawsze pilnuj ważności wizy lub zezwolenia na pobyt.",
+      "W swojej sprawie skontaktuj się z Urzędem do Spraw Cudzoziemców lub z bezpłatną pomocą prawną z naszej strony Bezpłatna pomoc."
+    ],
+    "short": "Praca w trakcie studiów"
+  }
+}
