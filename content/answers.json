@@ -1,0 +1,304 @@
+{
+  "slug": "answers",
+  "image": "steps",
+  "en": {
+    "name": "Quick answers",
+    "seo": "Quick answers for students in Warsaw",
+    "title": "Quick answers for international students in Warsaw",
+    "description": "Short, sourced answers to the questions international students search most: NFZ cost, PESEL, residence card fees, working while studying, transport discounts and more.",
+    "intro": "Short answers to the questions students ask most, each with its official source and a link to the full step-by-step guide.",
+    "short": "Short answer",
+    "details": "Good to know",
+    "fullGuide": "Read the full guide",
+    "more": "More quick answers",
+    "cta": "Answers to the questions students search most"
+  },
+  "pl": {
+    "name": "Szybkie odpowiedzi",
+    "seo": "Szybkie odpowiedzi dla studentów",
+    "title": "Szybkie odpowiedzi dla studentów zagranicznych w Warszawie",
+    "description": "Krótkie odpowiedzi ze źródłami na najczęstsze pytania studentów zagranicznych: koszt NFZ, PESEL, opłaty za kartę pobytu, praca w trakcie studiów, ulgi na komunikację.",
+    "intro": "Krótkie odpowiedzi na najczęstsze pytania studentów, każda z oficjalnym źródłem i linkiem do pełnego poradnika krok po kroku.",
+    "short": "Krótka odpowiedź",
+    "details": "Warto wiedzieć",
+    "fullGuide": "Przeczytaj pełny poradnik",
+    "more": "Więcej szybkich odpowiedzi",
+    "cta": "Odpowiedzi na pytania, które studenci wyszukują najczęściej"
+  },
+  "items": [
+    {
+      "slug": "nfz-cost-for-students",
+      "guide": "nfz",
+      "src": [
+        "nfz"
+      ],
+      "en": {
+        "q": "How much does NFZ health insurance cost for international students?",
+        "seo": "NFZ cost for international students",
+        "a": "Non-EU students studying in Poland pay 55.80 PLN a month for voluntary NFZ health insurance. Foreign students do not pay the one-off additional fee.",
+        "more": "You pay the monthly amount to your individual ZUS account and file a ZUS DRA statement for each month. NFZ says to pay by the 20th of the following month; some older official guides say the 15th, so paying by the 15th is the safe choice. If you stop paying for one full month, the agreement ends."
+      },
+      "pl": {
+        "q": "Ile kosztuje ubezpieczenie NFZ dla studenta zagranicznego?",
+        "seo": "Koszt NFZ dla studenta zagranicznego",
+        "a": "Studenci spoza UE studiujący w Polsce płacą 55,80 zł miesięcznie za dobrowolne ubezpieczenie zdrowotne w NFZ. Studenci zagraniczni nie płacą jednorazowej opłaty dodatkowej.",
+        "more": "Składkę wpłacasz na indywidualne konto w ZUS i składasz deklarację ZUS DRA za każdy miesiąc. NFZ podaje termin do 20. dnia następnego miesiąca; niektóre starsze oficjalne poradniki podają 15., więc bezpieczniej płacić do 15. Jeśli nie zapłacisz za cały miesiąc, umowa wygasa."
+      }
+    },
+    {
+      "slug": "nfz-when-coverage-starts",
+      "guide": "nfz",
+      "src": [
+        "nfz",
+        "moh"
+      ],
+      "en": {
+        "q": "When does voluntary NFZ insurance start? Can it be backdated?",
+        "seo": "When does NFZ insurance start?",
+        "a": "Coverage starts on the date written in your NFZ agreement, but never before the day you submitted your application. Agreements cannot be backdated, so apply as soon as you arrive.",
+        "more": "After signing, register with ZUS using the ZUS ZZA form. The Ministry of Health says to do this within 7 days of signing. Foreign students cannot add family members to this insurance."
+      },
+      "pl": {
+        "q": "Od kiedy działa dobrowolne ubezpieczenie NFZ? Czy można je cofnąć w czasie?",
+        "seo": "Od kiedy działa ubezpieczenie NFZ?",
+        "a": "Ubezpieczenie działa od daty wpisanej w umowie z NFZ, ale nigdy wcześniej niż od dnia złożenia wniosku. Umowy nie można zawrzeć z datą wsteczną, więc złóż wniosek zaraz po przyjeździe.",
+        "more": "Po podpisaniu umowy zgłoś się do ZUS na formularzu ZUS ZZA. Ministerstwo Zdrowia zaleca zrobić to w ciągu 7 dni od podpisania. Studenci zagraniczni nie mogą zgłosić do tego ubezpieczenia członków rodziny."
+      }
+    },
+    {
+      "slug": "pesel-cost-and-where",
+      "guide": "pesel",
+      "src": [
+        "gov",
+        "waw"
+      ],
+      "en": {
+        "q": "How much does a PESEL cost and where do I apply in Warsaw?",
+        "seo": "PESEL cost and where to apply",
+        "a": "Getting a PESEL is free. Non-EU citizens apply in person at any municipal office, with the application form and their passport. In Warsaw, the city's 19115 page explains where to go.",
+        "more": "The official accepts your application straight away. If there are grounds to assign a PESEL, you collect the notice of assignment at the same office. In the form you must state the legal basis that requires you to have a PESEL."
+      },
+      "pl": {
+        "q": "Ile kosztuje PESEL i gdzie złożyć wniosek w Warszawie?",
+        "seo": "PESEL: koszt i gdzie złożyć wniosek",
+        "a": "Nadanie numeru PESEL jest bezpłatne. Obywatele krajów spoza UE składają wniosek osobiście w dowolnym urzędzie gminy, z formularzem i paszportem. W Warszawie strona miejska 19115 wyjaśnia, gdzie się udać.",
+        "more": "Urzędnik przyjmuje wniosek od razu. Jeśli są podstawy do nadania numeru PESEL, odbierasz zawiadomienie o nadaniu w tym samym urzędzie. We wniosku musisz wskazać podstawę prawną, która wymaga od Ciebie numeru PESEL."
+      }
+    },
+    {
+      "slug": "pesel-automatic",
+      "guide": "pesel",
+      "src": [
+        "gov",
+        "card"
+      ],
+      "en": {
+        "q": "Do international students get a PESEL automatically?",
+        "seo": "Do students get a PESEL automatically?",
+        "a": "Yes, if you register your residence in Poland for a stay of over 30 days, you receive a PESEL automatically. If that is not possible for you, you can apply for one at a municipal office.",
+        "more": "A PESEL is worth having as a student: you need it for the digital student card (mLegitymacja) in the mObywatel app and for a Trusted Profile (Profil Zaufany), which you use to apply for a residence card online."
+      },
+      "pl": {
+        "q": "Czy student zagraniczny dostaje PESEL automatycznie?",
+        "seo": "Czy student dostaje PESEL automatycznie?",
+        "a": "Tak, jeśli zameldujesz się w Polsce na pobyt dłuższy niż 30 dni, numer PESEL nadawany jest automatycznie. Jeśli to niemożliwe, możesz złożyć wniosek w urzędzie gminy.",
+        "more": "PESEL warto mieć jako student: jest potrzebny do cyfrowej legitymacji (mLegitymacja) w aplikacji mObywatel i do Profilu Zaufanego, którym logujesz się przy wniosku o kartę pobytu online."
+      }
+    },
+    {
+      "slug": "residence-card-cost",
+      "guide": "residence-card",
+      "src": [
+        "mos"
+      ],
+      "en": {
+        "q": "How much does a residence card (TRC) cost in Poland?",
+        "seo": "How much does a residence card cost?",
+        "a": "You pay a stamp duty of 340 to 640 PLN depending on the permit type, plus 100 PLN for the card itself. You pay both by transfer and upload the proof of payment in MOS.",
+        "more": "A Polish bank account makes the transfers quick. Apply before your current legal stay ends, not on the last day."
+      },
+      "pl": {
+        "q": "Ile kosztuje karta pobytu w Polsce?",
+        "seo": "Ile kosztuje karta pobytu?",
+        "a": "Płacisz opłatę skarbową od 340 do 640 zł, zależnie od rodzaju zezwolenia, oraz 100 zł za samą kartę. Obie kwoty wpłacasz przelewem i dołączasz potwierdzenie w systemie MOS.",
+        "more": "Polskie konto bankowe ułatwia przelewy. Złóż wniosek przed końcem obecnego legalnego pobytu, a nie w ostatnim dniu."
+      }
+    },
+    {
+      "slug": "residence-card-online-only",
+      "guide": "residence-card",
+      "src": [
+        "mos",
+        "qa"
+      ],
+      "en": {
+        "q": "Can I still apply for a residence card on paper?",
+        "seo": "Residence card: paper or online?",
+        "a": "No. Since 27 April 2026, applications for a residence card are submitted online only, in the MOS portal. You log in through login.gov.pl with a Trusted Profile (Profil Zaufany).",
+        "more": "Old MOS accounts were deleted, so everyone creates a new one. Your university signs its own part of the application in MOS, and you cannot send yours until it does. After review, the voivodeship office invites you in person for fingerprints."
+      },
+      "pl": {
+        "q": "Czy wniosek o kartę pobytu można jeszcze złożyć na papierze?",
+        "seo": "Karta pobytu: papier czy online?",
+        "a": "Nie. Od 27 kwietnia 2026 roku wnioski o kartę pobytu składa się wyłącznie online, w systemie MOS. Logujesz się przez login.gov.pl Profilem Zaufanym.",
+        "more": "Stare konta w MOS zostały usunięte, więc każdy zakłada nowe. Uczelnia podpisuje swoją część wniosku w MOS i nie wyślesz swojego, dopóki tego nie zrobi. Po sprawdzeniu sprawy urząd wojewódzki wzywa Cię osobiście na pobranie odcisków palców."
+      }
+    },
+    {
+      "slug": "residence-card-photo",
+      "guide": "residence-card",
+      "src": [
+        "mos",
+        "qa"
+      ],
+      "en": {
+        "q": "What photo and files do I need for the MOS residence card application?",
+        "seo": "MOS residence card photo and files",
+        "a": "A photo taken in the last 6 months, 35x45 mm, as a JPG of at least 684x883 px and up to 2.5 MB. You also upload a scan of every page of your passport and proof of both payments.",
+        "more": "Other files can be up to 10 MB each and 50 MB in total. A saved draft can be continued within 45 days of your last change. After sending you cannot edit the application, so download the PDF and the Official Confirmation of Receipt (UPO)."
+      },
+      "pl": {
+        "q": "Jakie zdjęcie i pliki są potrzebne do wniosku o kartę pobytu w MOS?",
+        "seo": "Zdjęcie i pliki do wniosku w MOS",
+        "a": "Zdjęcie wykonane w ciągu ostatnich 6 miesięcy, 35x45 mm, jako plik JPG o rozdzielczości co najmniej 684x883 px i do 2,5 MB. Dołączasz też skan wszystkich stron paszportu i potwierdzenia obu opłat.",
+        "more": "Pozostałe pliki mogą mieć do 10 MB każdy i 50 MB łącznie. Zapisany szkic można kontynuować w ciągu 45 dni od ostatniej zmiany. Po wysłaniu wniosku nie da się go edytować, więc pobierz PDF i Urzędowe Poświadczenie Odbioru (UPO)."
+      }
+    },
+    {
+      "slug": "work-without-permit",
+      "guide": "work-while-studying",
+      "src": [
+        "psz",
+        "udsc"
+      ],
+      "en": {
+        "q": "Can international students work in Poland without a work permit?",
+        "seo": "Can students work without a permit?",
+        "a": "Yes, if you study full-time (studia stacjonarne) or are a full-time PhD student in Poland, and your stay is based on a study visa or a temporary residence permit for studies.",
+        "more": "This also covers the time you wait for a decision on your residence permit for studies, if you applied during your visa stay and your application was complete or corrected on time. Part-time students may face different rules. Studying must stay the main purpose of your stay."
+      },
+      "pl": {
+        "q": "Czy student zagraniczny może pracować w Polsce bez zezwolenia na pracę?",
+        "seo": "Czy student może pracować bez zezwolenia?",
+        "a": "Tak, jeśli studiujesz stacjonarnie albo jesteś na stacjonarnych studiach doktoranckich w Polsce, a Twój pobyt opiera się na wizie studenckiej lub zezwoleniu na pobyt czasowy w celu studiów.",
+        "more": "Dotyczy to też czasu oczekiwania na decyzję w sprawie zezwolenia na pobyt w celu studiów, jeśli wniosek złożono w trakcie pobytu na wizie i był kompletny lub uzupełniony w terminie. Przy studiach niestacjonarnych mogą obowiązywać inne zasady. Studia muszą pozostać głównym celem pobytu."
+      }
+    },
+    {
+      "slug": "work-after-graduation",
+      "guide": "work-while-studying",
+      "src": [
+        "sg"
+      ],
+      "en": {
+        "q": "Can I stay and work in Poland after I graduate?",
+        "seo": "Working in Poland after graduation",
+        "a": "Graduates of full-time studies at a Polish university can work without a work permit. You still need a legal basis to stay: a temporary residence permit for graduates can be granted once, for 9 months, directly after graduation.",
+        "more": "Your university career office shares job and internship offers and can help with your CV while you study."
+      },
+      "pl": {
+        "q": "Czy po studiach mogę zostać i pracować w Polsce?",
+        "seo": "Praca w Polsce po studiach",
+        "a": "Absolwenci studiów stacjonarnych na polskiej uczelni mogą pracować bez zezwolenia na pracę. Nadal potrzebujesz podstawy pobytu: zezwolenie na pobyt czasowy dla absolwenta można dostać raz, na 9 miesięcy, zaraz po ukończeniu studiów.",
+        "more": "Biuro karier Twojej uczelni udostępnia oferty pracy i staży oraz pomaga przygotować CV jeszcze w trakcie studiów."
+      }
+    },
+    {
+      "slug": "warsaw-transport-student-discount",
+      "guide": "transport",
+      "src": [
+        "uw",
+        "card"
+      ],
+      "en": {
+        "q": "How big is the student discount on Warsaw public transport?",
+        "seo": "Warsaw public transport student discount",
+        "a": "Students with a valid Polish student card get 50% off Warsaw public transport fares. The card can be the digital mLegitymacja in the mObywatel app or the physical Electronic Student Card (ELS).",
+        "more": "Load a 30-day or 90-day ticket on your student ID at a Passenger Service Point, found at most metro stations. A monthly ticket covers all Warsaw transport in zone 1, including SKM trains. Always carry the document that proves your right to the discount."
+      },
+      "pl": {
+        "q": "Jaka jest zniżka studencka na komunikację miejską w Warszawie?",
+        "seo": "Ulga studencka na komunikację w Warszawie",
+        "a": "Studenci z ważną polską legitymacją studencką mają 50% zniżki na bilety komunikacji miejskiej w Warszawie. Legitymacją może być cyfrowa mLegitymacja w aplikacji mObywatel lub plastikowa Elektroniczna Legitymacja Studencka (ELS).",
+        "more": "Bilet 30- lub 90-dniowy zapiszesz na legitymacji w Punkcie Obsługi Pasażerów, które są na większości stacji metra. Bilet miesięczny obejmuje całą komunikację w strefie 1, także pociągi SKM. Zawsze miej przy sobie dokument uprawniający do ulgi."
+      }
+    },
+    {
+      "slug": "isic-discount-warsaw",
+      "guide": "transport",
+      "src": [
+        "uw",
+        "card"
+      ],
+      "en": {
+        "q": "Does an ISIC card give a student discount in Warsaw?",
+        "seo": "Does ISIC work in Warsaw?",
+        "a": "Only partly. If you are under 26, a valid ISIC can give you the student discount on Warsaw public transport, but only together with the student ID from your home university. ISIC alone does not give statutory discounts in Poland.",
+        "more": "Once you study at a Polish university, use your Polish student card instead: mLegitymacja if you have a PESEL, or the physical ELS card if you do not."
+      },
+      "pl": {
+        "q": "Czy karta ISIC daje zniżkę studencką w Warszawie?",
+        "seo": "Czy ISIC działa w Warszawie?",
+        "a": "Tylko częściowo. Jeśli masz mniej niż 26 lat, ważna karta ISIC może dać zniżkę studencką na komunikację w Warszawie, ale tylko razem z legitymacją Twojej uczelni macierzystej. Sama karta ISIC nie daje ustawowych ulg w Polsce.",
+        "more": "Gdy studiujesz na polskiej uczelni, korzystaj z polskiej legitymacji: mLegitymacji, jeśli masz PESEL, albo plastikowej ELS, jeśli go nie masz."
+      }
+    },
+    {
+      "slug": "rail-discount-under-26",
+      "guide": "transport",
+      "src": [
+        "tr"
+      ],
+      "en": {
+        "q": "Do students get a discount on trains in Poland?",
+        "seo": "Student train discount in Poland",
+        "a": "Yes. If you are a student under 26, you get 51% off eligible domestic rail tickets. Carry your student card, because inspectors check that you have the right to the discount.",
+        "more": "Inside Warsaw, a city monthly ticket for zone 1 also covers SKM trains. Ticket inspectors check tickets during the ride, not when you board."
+      },
+      "pl": {
+        "q": "Czy studenci mają zniżkę na pociągi w Polsce?",
+        "seo": "Zniżka studencka na pociągi w Polsce",
+        "a": "Tak. Jeśli jesteś studentem i masz mniej niż 26 lat, przysługuje Ci 51% zniżki na uprawnione krajowe bilety kolejowe. Miej przy sobie legitymację, bo kontrolerzy sprawdzają prawo do ulgi.",
+        "more": "W Warszawie miejski bilet miesięczny na strefę 1 obejmuje też pociągi SKM. Kontrolerzy sprawdzają bilety w trakcie jazdy, a nie przy wsiadaniu."
+      }
+    },
+    {
+      "slug": "sim-card-without-pesel",
+      "guide": "sim-card",
+      "src": [
+        "uke"
+      ],
+      "en": {
+        "q": "Can I buy a Polish SIM card without a PESEL?",
+        "seo": "Polish SIM card without a PESEL",
+        "a": "Yes. Every prepaid SIM must be registered, but without a PESEL you give your passport or residence card number instead. An operator store can register the card for you on the spot.",
+        "more": "Prepaid starter packs are sold at operator stores and many shops and kiosks. After registering, top up and activate a data and calls package."
+      },
+      "pl": {
+        "q": "Czy mogę kupić polską kartę SIM bez numeru PESEL?",
+        "seo": "Karta SIM bez numeru PESEL",
+        "a": "Tak. Każdą kartę prepaid trzeba zarejestrować, ale bez numeru PESEL podajesz numer paszportu lub karty pobytu. Salon operatora może zarejestrować kartę od razu na miejscu.",
+        "more": "Startery na kartę kupisz w salonach operatorów oraz w wielu sklepach i kioskach. Po rejestracji doładuj konto i włącz pakiet danych i rozmów."
+      }
+    },
+    {
+      "slug": "bank-account-with-passport",
+      "guide": "bank-account",
+      "src": [
+        "uw"
+      ],
+      "en": {
+        "q": "Can I open a Polish bank account with just my passport?",
+        "seo": "Open a bank account with a passport",
+        "a": "Your passport is the main document, but each bank sets its own extra requirements, such as a Polish address, PESEL, residence card or a letter confirming your studies. Some banks refuse stays shorter than 6 months.",
+        "more": "Ask your university's international office for a confirmation letter before you visit the branch. Most Polish banks support BLIK for online payments and transfers between friends."
+      },
+      "pl": {
+        "q": "Czy mogę założyć konto w polskim banku tylko z paszportem?",
+        "seo": "Konto w banku tylko z paszportem",
+        "a": "Paszport to podstawowy dokument, ale każdy bank ma własne dodatkowe wymagania, np. polski adres, PESEL, kartę pobytu albo zaświadczenie o studiach. Niektóre banki odmawiają przy pobycie krótszym niż 6 miesięcy.",
+        "more": "Przed wizytą w oddziale poproś biuro współpracy międzynarodowej swojej uczelni o zaświadczenie. Większość polskich banków obsługuje BLIK do płatności online i przelewów między znajomymi."
+      }
+    }
+  ]
+}

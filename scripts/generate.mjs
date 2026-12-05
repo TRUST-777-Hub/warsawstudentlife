@@ -14,6 +14,7 @@ const topics = read('content/topics.json');
 const images = read('content/images.json');
 const info = read('content/pages.json'); // About, Contact, Privacy
 const plan = read('content/checklist.json'); // First 30 days
+const answers = read('content/answers.json'); // Quick answers
 const OG = existsSync(join(ROOT, 'public/og')) ? new Set(readdirSync(join(ROOT, 'public/og'))) : new Set();
 const guides = Object.fromEntries(
   readdirSync(join(ROOT, 'content/guides'))
@@ -205,7 +206,7 @@ ${body}
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal">${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal"><li><a href="${url(lang, `/${answers.slug}/`)}">${esc(answers[lang].name)}</a></li>${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
 </footer>
 <dialog class="sitesearch" aria-label="${esc(t.searchLabel)}" data-lang="${lang}" data-none="${esc(t.searchNone)}" data-hint="${esc(t.searchHint)}">
   <form class="search-form" method="dialog">${icon('search', 22)}<label class="vh" for="search-q">${esc(t.searchLabel)}</label><input id="search-q" type="search" autocomplete="off" placeholder="${esc(t.searchPlaceholder)}"><button class="search-close" type="button" aria-label="${esc(t.galleryClose)}">Esc</button></form>
@@ -267,7 +268,7 @@ function home(lang) {
   <h2>${esc(t.topicsTitle)}</h2>
   <ul class="tiles">${tiles}</ul>
 </div></section>
-<section class="sec compact"><div class="wrap"><a class="plan-cta" href="${url(lang, `/${plan.slug}/`)}"><span class="ic ic1">${icon('check', 28)}</span><span><strong>${esc(plan[lang].title)}</strong><span>${esc(t.planCta)}</span></span>${icon('arrow', 22)}</a>${HAS_MAP ? `<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>` : ''}</div></section>
+<section class="sec compact"><div class="wrap"><a class="plan-cta" href="${url(lang, `/${plan.slug}/`)}"><span class="ic ic1">${icon('check', 28)}</span><span><strong>${esc(plan[lang].title)}</strong><span>${esc(t.planCta)}</span></span>${icon('arrow', 22)}</a><a class="plan-cta ans-cta" href="${url(lang, `/${answers.slug}/`)}"><span class="ic ic0">${icon('info', 28)}</span><span><strong>${esc(answers[lang].name)}</strong><span>${esc(answers[lang].cta)}</span></span>${icon('arrow', 22)}</a>${HAS_MAP ? `<a class="plan-cta map-cta" href="${url(lang, '/map/')}"><span class="ic ic0">${icon('map', 28)}</span><span><strong>${esc(t.map.title)}</strong><span>${esc(t.map.cta)}</span></span>${icon('arrow', 22)}</a>` : ''}</div></section>
 <section class="sec compact tint" id="guides"><div class="wrap">
   <h2>${esc(t.guidesTitle)}</h2>
   <ul class="gcards swipe">${Object.keys(guides).map((s) => guideCard(s, lang)).join('')}</ul>
@@ -430,6 +431,7 @@ function guide(g, lang) {
   <aside class="guide-side">
     <h2>${esc(t.related)}</h2>
     <ul class="related">${g.related.filter((s) => guides[s]).map((s) => `<li><a href="${url(lang, `/guides/${s}/`)}">${esc(guides[s][lang].short)} ${icon('arrow', 18)}</a></li>`).join('')}</ul>
+    ${answersFor(g.slug).length ? `<h2>${esc(answers[lang].name)}</h2><ul class="related">${answersFor(g.slug).map((x) => `<li><a href="${url(lang, `/${answers.slug}/${x.slug}/`)}">${esc(x[lang].q)} ${icon('arrow', 18)}</a></li>`).join('')}</ul>` : ''}
   </aside>
 </div>
 </article>`;
@@ -555,6 +557,67 @@ function mapPage(lang) {
   return layout({ lang, path, title: `${d.seo} | ${site.name}`, description: d.description, active: 'explore', body, jsonld, ogImage: 'skyline' });
 }
 
+// ---------- quick answers: one short, sourced answer per page (content/answers.json) ----------
+const answersFor = (slug) => answers.items.filter((x) => x.guide === slug);
+const faqLd = (items, lang) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: lang,
+  mainEntity: items.map((x) => ({ '@type': 'Question', name: x[lang].q, acceptedAnswer: { '@type': 'Answer', text: `${x[lang].a} ${x[lang].more}`, url: abs(url(lang, `/${answers.slug}/${x.slug}/`)) } })),
+});
+
+function answerPage(x, lang) {
+  const t = site[lang];
+  const A = answers[lang];
+  const d = x[lang];
+  const g = guides[x.guide];
+  const path = `/${answers.slug}/${x.slug}/`;
+  const trail = [[t.home, url(lang, '/')], [A.name, url(lang, `/${answers.slug}/`)], [d.seo, url(lang, path)]];
+  const others = [...answers.items.filter((y) => y !== x && y.guide === x.guide), ...answers.items.filter((y) => g.related.includes(y.guide))].slice(0, 5);
+  const body = `
+<article>
+<section class="page-head ans-head"><div class="wrap">
+  ${crumbs(lang, trail)}<span class="kicker">${icon('info', 20)}${esc(A.name)}</span><h1>${esc(d.q)}</h1>
+</div></section>
+<div class="wrap ans-grid">
+  <div class="ans-main">
+    <section class="ans-box" aria-labelledby="ans-h"><h2 id="ans-h">${esc(A.short)}</h2><p>${esc(d.a)}</p></section>
+    <h2>${esc(A.details)}</h2><p>${esc(d.more)}</p>
+    <p><a class="btn pri" href="${url(lang, `/guides/${g.slug}/`)}">${esc(A.fullGuide)}: ${esc(g[lang].short)} ${icon('arrow', 18)}</a></p>
+    <section class="sources" aria-labelledby="src-h"><h2 id="src-h">${esc(t.sourcesTitle)}</h2>
+      <ol>${x.src.map((id) => `<li><a href="${g.sources[id].url}" rel="noopener" target="_blank">${esc(g.sources[id].name)}</a> <span>${esc(hostOf(g.sources[id].url))}</span></li>`).join('')}</ol>
+      ${checked(lang, g.lastChecked)}
+    </section>
+  </div>
+  <aside class="guide-side">
+    <h2>${esc(A.more)}</h2>
+    <ul class="related">${others.map((y) => `<li><a href="${url(lang, `/${answers.slug}/${y.slug}/`)}">${esc(y[lang].q)} ${icon('arrow', 18)}</a></li>`).join('')}<li><a href="${url(lang, `/${answers.slug}/`)}">${esc(A.title)} ${icon('arrow', 18)}</a></li></ul>
+  </aside>
+</div>
+</article>`;
+  const jsonld = [faqLd([x], lang), crumbsLd(trail)];
+  return layout({ lang, path, title: `${d.seo} | ${site.name}`, description: d.a, active: topicBySlug[g.topic].slug, body, jsonld, ogImage: g.image });
+}
+
+function answersHub(lang) {
+  const t = site[lang];
+  const A = answers[lang];
+  const path = `/${answers.slug}/`;
+  const trail = [[t.home, url(lang, '/')], [A.name, url(lang, path)]];
+  const groups = [...new Set(answers.items.map((x) => x.guide))].map((slug) => guides[slug]); // order of content/answers.json
+  const body = `
+<section class="page-head"><div class="wrap head-grid">
+  <div>${crumbs(lang, trail)}<span class="kicker">${icon('info', 20)}${esc(A.name)}</span><h1>${esc(A.title)}</h1><p class="lead">${esc(A.intro)}</p></div>
+  <div class="head-img">${picture(answers.image, lang, { eager: true })}</div>
+</div></section>
+<div class="wrap ans-hub">
+${groups.map((g) => `  <section><h2><a href="${url(lang, `/guides/${g.slug}/`)}">${esc(g[lang].short)}</a></h2>
+  <ul class="ans-list">${answersFor(g.slug).map((x) => `<li><h3><a href="${url(lang, `/${answers.slug}/${x.slug}/`)}">${esc(x[lang].q)}</a></h3><p>${esc(x[lang].a)}</p></li>`).join('')}</ul></section>`).join('\n')}
+</div>`;
+  const jsonld = [crumbsLd(trail), faqLd(answers.items, lang)];
+  return layout({ lang, path, title: `${A.seo} | ${site.name}`, description: A.description, body, jsonld, ogImage: answers.image });
+}
+
 // ---------- write everything ----------
 rmSync(OUT, { recursive: true, force: true });
 const written = [];
@@ -572,6 +635,8 @@ for (const lang of LANGS) {
   for (const tp of topics) write(lang, `/${tp.slug}/`, hub(tp, lang));
   for (const g of Object.values(guides)) write(lang, `/guides/${g.slug}/`, guide(g, lang));
   write(lang, `/${plan.slug}/`, checklistPage(lang));
+  write(lang, `/${answers.slug}/`, answersHub(lang));
+  for (const x of answers.items) write(lang, `/${answers.slug}/${x.slug}/`, answerPage(x, lang));
   if (HAS_MAP) write(lang, '/map/', mapPage(lang));
   for (const pg of info.pages) write(lang, `/${pg.slug}/`, infoPage(pg, lang));
   write(lang, '/404.html', notFound(lang));
@@ -585,6 +650,8 @@ for (const lang of LANGS) {
   for (const tp of topics) ogList.push({ key: ogKey(lang, `/${tp.slug}/`), title: tp[lang].seo || tp[lang].title, kicker: tp[lang].name, image: tp.image });
   for (const g of Object.values(guides)) ogList.push({ key: ogKey(lang, `/guides/${g.slug}/`), title: g[lang].seo || g[lang].h1, kicker: site[lang].guideWord, image: g.image });
   ogList.push({ key: ogKey(lang, `/${plan.slug}/`), title: plan[lang].title, kicker: plan[lang].name, image: plan.image });
+  ogList.push({ key: ogKey(lang, `/${answers.slug}/`), title: answers[lang].title, kicker: answers[lang].name, image: answers.image });
+  for (const x of answers.items) ogList.push({ key: ogKey(lang, `/${answers.slug}/${x.slug}/`), title: x[lang].q, kicker: answers[lang].name, image: guides[x.guide].image });
   if (HAS_MAP) ogList.push({ key: ogKey(lang, '/map/'), title: site[lang].map.title, kicker: site[lang].map.name, image: 'skyline' });
   for (const pg of info.pages) ogList.push({ key: ogKey(lang, `/${pg.slug}/`), title: pg[lang].title, kicker: site.name, image: pg.image });
 }
@@ -633,6 +700,7 @@ for (const lang of LANGS) {
     }
   }
   add(lang, plan[lang].title, `/${plan.slug}/`, [plan[lang].intro, ...plan[lang].groups.flatMap((g) => [g.h + ':', ...g.tasks.map((x) => `- ${x.t}: ${x.d} (${x.link})`)])].join('\n'));
+  for (const x of answers.items) add(lang, x[lang].q, `/${answers.slug}/${x.slug}/`, `${x[lang].a} ${x[lang].more}`);
   for (const pg of info.pages) add(lang, pg[lang].title, `/${pg.slug}/`, [pg[lang].intro, ...pg[lang].sections.map((x) => `${x.h}: ${x.body.replaceAll('{email}', info.email)}`)].join('\n'));
   for (const g of Object.values(guides)) {
     const d = g[lang];

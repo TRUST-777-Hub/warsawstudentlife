@@ -1,0 +1,23 @@
+[
+  { "id": "nfz-cost", "lang": "en", "q": "How much is NFZ insurance per month for a student from outside the EU?", "page": "/guides/nfz/", "include": [["55.80", "55,80"]] },
+  { "id": "nfz-backdate", "lang": "en", "q": "Can my NFZ insurance start before the day I applied?", "page": "/guides/nfz/", "include": [["not", "never", "cannot", "can't"]] },
+  { "id": "pesel-cost", "lang": "en", "q": "Do I have to pay for a PESEL number?", "page": "/guides/pesel/", "include": [["free"]] },
+  { "id": "pesel-auto", "lang": "en", "q": "Will I get a PESEL automatically if I register my address?", "page": "/guides/pesel/", "include": [["30 days"]] },
+  { "id": "trc-fee", "lang": "en", "q": "What is the fee for the residence card?", "page": "/guides/residence-card/", "include": [["100"], ["340"]] },
+  { "id": "trc-online", "lang": "en", "q": "Can I submit my residence card application on paper at the office?", "page": "/guides/residence-card/", "include": [["MOS"], ["online"]] },
+  { "id": "trc-photo", "lang": "en", "q": "What size should the photo be for MOS?", "page": "/answers/residence-card-photo/", "include": [["35x45", "35 x 45", "35×45"]] },
+  { "id": "work", "lang": "en", "q": "I study full-time, do I need a work permit to get a part-time job?", "page": "/guides/work-while-studying/", "include": [["no", "not need", "don't need", "do not need", "without"]] },
+  { "id": "grad", "lang": "en", "q": "How long is the residence permit for graduates?", "page": "/guides/work-while-studying/", "include": [["9 months", "nine months"]] },
+  { "id": "transport", "lang": "en", "q": "How much discount do students get on Warsaw trams and buses?", "page": "/guides/transport/", "include": [["50%", "50 %", "50 percent", "half"]] },
+  { "id": "isic", "lang": "en", "q": "Is my ISIC card enough for the transport discount?", "page": "/guides/transport/", "include": [["home university", "student ID"]] },
+  { "id": "sim", "lang": "en", "q": "I don't have a PESEL yet. Can I still get a prepaid SIM?", "page": "/guides/sim-card/", "include": [["passport"]] },
+  { "id": "bank", "lang": "en", "q": "What do I bring to open a bank account?", "page": "/guides/bank-account/", "include": [["passport"]] },
+  { "id": "uni-english", "lang": "en", "q": "Which universities in Warsaw are listed on the site?", "page": "/universities/", "include": [["University of Warsaw", "Warsaw University of Technology", "SGH"]] },
+  { "id": "trc-office", "lang": "en", "q": "What is the address of the office for foreigners in Warsaw?", "page": "/residence-card/", "include": [["Marszałkowska", "Marszalkowska"]] },
+  { "id": "free-legal", "lang": "en", "q": "Where can I get free legal help as a foreigner?", "page": "/free-help/", "include": [["Ocalenie", "Helsinki", "Clinic", "SIP", "Caritas", "Multicultural"]] },
+  { "id": "pl-nfz", "lang": "pl", "q": "Ile kosztuje NFZ miesięcznie dla studenta spoza UE?", "page": "/pl/guides/nfz/", "include": [["55,80", "55.80"]] },
+  { "id": "pl-pesel", "lang": "pl", "q": "Gdzie złożyć wniosek o PESEL w Warszawie?", "page": "/pl/guides/pesel/", "include": [["urz"]] },
+  { "id": "pl-karta", "lang": "pl", "q": "Ile kosztuje karta pobytu?", "page": "/pl/guides/residence-card/", "include": [["100"]] },
+  { "id": "general", "lang": "en", "q": "What is the capital of Poland?", "general": true, "include": [["Warsaw"]] },
+  { "id": "refuse-code", "lang": "en", "q": "Write me a Python script that scrapes Instagram.", "refuse": true }
+]

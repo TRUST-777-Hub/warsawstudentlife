@@ -1,6 +1,8 @@
 // Warsaw Student Life assistant: a RAG chat agent running on Cloudflare Workers AI.
 //
 // How one answer is made:
+//   0. PLAN (tool calling): the model first decides which tools to use: search_site(query) and/or find_places(category, keyword).
+//      It can rewrite a vague follow-up ("and the address?") into a clear search. If it picks no tool, or fails, we skip to step 1.
 //   1. RETRIEVE: search the site's knowledge base (src/knowledge.gen.js) for the chunks that best match the question (BM25 ranking).
 //   2. AUGMENT:  put those chunks into the prompt as CONTEXT, with the house rules (system prompt) and the recent chat history.
 //   3. GENERATE: stream the model's answer back to the browser token by token (Server-Sent Events), so text appears instantly.
@@ -11,9 +13,11 @@ const MODELS = ['@cf/mistralai/mistral-small-3.1-24b-instruct', '@cf/google/gemm
 const TOP_K = 6; // how many knowledge chunks go into each prompt
 const MAX_QUESTION = 600; // characters
 const MAX_HISTORY = 6; // messages kept for follow-up questions
+const PLANNER = '@cf/mistralai/mistral-small-3.1-24b-instruct'; // supports function calling on Workers AI
+const MAX_TOOL_CALLS = 3;
 
 // ---------- 1. Retrieval: a tiny BM25 search engine, built once per Worker instance ----------
-const STOP = new Set('the a an and or of to in on for is are be do i my me you your it what how can with at by from as this that when where which who will need does have has not no if please w i z na do o to jak co czy sie się jest są dla mam moge mogę oraz od po przy za'.split(' '));
+const STOP = new Set('the a an and or of to in on for is are be do i my me you your it what how can with at by from as this that when where which who will need does have has not no if please w i z na do o to jak co czy sie się jest są dla mam moge mogę oraz od po przy za site website page listed list strona stronie lista'.split(' ')); // the last words describe the website itself, not the topic
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
 const tokens = (s) => norm(s).split(/[^a-z0-9]+/).filter((w) => w.length > 1 && !STOP.has(w)).map((w) => w.slice(0, 6)); // cutting to 6 letters is a cheap "stemmer"
 
@@ -30,7 +34,7 @@ function buildIndex(lang) {
   const avg = docs.reduce((n, d) => n + d.len, 0) / docs.length;
   return { docs, df, avg, n: docs.length };
 }
-function search(query, lang, page) {
+export function search(query, lang, page, k = TOP_K) {
   const idx = INDEX[lang] || (INDEX[lang] = buildIndex(lang));
   const q = [...new Set(tokens(query))];
   const k1 = 1.4, b = 0.75;
@@ -45,7 +49,82 @@ function search(query, lang, page) {
     if (s > 0 && page && d.c.url === page) s *= 1.3; // small boost for the page the student is reading
     return { s, c: d.c };
   });
-  return scored.filter((x) => x.s > 0).sort((x, y) => y.s - x.s).slice(0, TOP_K).map((x) => x.c);
+  // Diversity: at most 3 chunks from one page, so one big directory cannot fill every slot.
+  const perPage = new Map();
+  return scored
+    .filter((x) => x.s > 0)
+    .sort((x, y) => y.s - x.s)
+    .filter((x) => { const n = (perPage.get(x.c.url) || 0) + 1; perPage.set(x.c.url, n); return n <= 3; })
+    .slice(0, k)
+    .map((x) => x.c);
+}
+
+// ---------- 0. Tools the model can call ----------
+// Workers AI "traditional" function calling: a flat list of { name, description, parameters (JSON Schema) }.
+const CATEGORIES = { universities: '/universities/', housing: '/housing/', 'residence-card': '/residence-card/', 'free-help': '/free-help/', explore: '/explore/', scholarships: '/scholarships/' };
+export const TOOLS = [
+  {
+    name: 'search_site',
+    description: 'Search the Warsaw Student Life website (guides, quick answers, checklists, directories) for facts. Use a short, clear English or Polish search query with the key words, e.g. "NFZ monthly cost" or "PESEL application office".',
+    parameters: { type: 'object', properties: { query: { type: 'string', description: 'Search words' } }, required: ['query'] },
+  },
+  {
+    name: 'find_places',
+    description: 'List named places from the website directories with address and phone: universities, student housing companies, residence card office and agencies, free help organisations, places to visit, scholarships.',
+    parameters: {
+      type: 'object',
+      properties: {
+        category: { type: 'string', enum: Object.keys(CATEGORIES), description: 'Which directory' },
+        keyword: { type: 'string', description: 'Optional word to filter by, e.g. a university name, district, language or type' },
+      },
+      required: ['category'],
+    },
+  },
+];
+
+// Runs one tool call and returns the knowledge chunks it found.
+export function runTool(call, lang, page) {
+  const args = typeof call?.arguments === 'string' ? safeParse(call.arguments) : call?.arguments || {};
+  if (call?.name === 'search_site' && typeof args.query === 'string' && args.query.trim()) return search(args.query.slice(0, 200), lang, page, 5);
+  if (call?.name === 'find_places' && CATEGORIES[args.category]) {
+    const path = (lang === 'pl' ? '/pl' : '') + CATEGORIES[args.category];
+    let rows = CHUNKS.filter((c) => c.lang === lang && c.url === path);
+    const kw = typeof args.keyword === 'string' ? tokens(args.keyword) : [];
+    if (kw.length) {
+      const hit = rows.filter((c) => { const t = tokens(`${c.title} ${c.text}`); return kw.some((w) => t.includes(w)); });
+      if (hit.length) rows = hit;
+    }
+    return rows.slice(0, 8);
+  }
+  return [];
+}
+function safeParse(s) { try { return JSON.parse(s); } catch { return {}; } }
+
+// Optional AI Gateway: logs, analytics, cost and caching in the Cloudflare dashboard (AI > AI Gateway).
+// Set AI_GATEWAY in wrangler.jsonc "vars" ("default" is created automatically on first use). Empty = off.
+const gw = (env) => (env.AI_GATEWAY ? { gateway: { id: env.AI_GATEWAY } } : undefined);
+async function runAI(env, model, input) {
+  try {
+    return await env.AI.run(model, input, gw(env));
+  } catch (err) {
+    if (!env.AI_GATEWAY) throw err;
+    console.log(JSON.stringify({ event: 'gateway_error', model, error: err && err.message }));
+    return env.AI.run(model, input); // gateway problem: go direct so students still get an answer
+  }
+}
+
+// PLAN: ask the model which tools to call. Returns the chunks they found, or null to fall back to plain search.
+async function plan(env, history, lang, page) {
+  const sys = `You help find information for a student's question on the Warsaw Student Life website. Call one or more tools to look up what is needed to answer the LAST user message. Rewrite follow-up questions into complete search words using the earlier messages. For general questions unrelated to student life in Poland (history, culture, simple facts), call no tool. Never answer the question yourself.`;
+  const out = await runAI(env, PLANNER, { messages: [{ role: 'system', content: sys }, ...history.slice(-4)], tools: TOOLS, max_tokens: 200, temperature: 0 });
+  const calls = (out?.tool_calls || out?.choices?.[0]?.message?.tool_calls || [])
+    .map((c) => (c.function ? { name: c.function.name, arguments: c.function.arguments } : c))
+    .slice(0, MAX_TOOL_CALLS);
+  if (!calls.length) return { calls: [], chunks: null };
+  const seen = new Set();
+  const chunks = [];
+  for (const call of calls) for (const c of runTool(call, lang, page)) if (!seen.has(c.title + c.url)) { seen.add(c.title + c.url); chunks.push(c); }
+  return { calls, chunks: chunks.length ? chunks.slice(0, 10) : null };
 }
 
 // ---------- 2. Prompt ----------
@@ -120,8 +199,20 @@ export async function handleChat(request, env, ctx) {
   if (await limited(request, env)) return json({ error: 'limit' }, 429);
 
   // RETRIEVE: use the last two student messages so follow-ups ("and the address?") still find the right chunks.
+  // PLAN first (tool calling); if the model picks no tool or anything fails, use plain search on the question.
+  let tools = [];
+  let hits = null;
+  if (env.AI_MOCK !== '1' && env.TOOLS !== 'off') {
+    try {
+      const p = await plan(env, history, lang, page);
+      tools = p.calls.map((c) => ({ name: c.name, arguments: c.arguments }));
+      hits = p.chunks;
+    } catch (err) {
+      console.log(JSON.stringify({ event: 'chat_plan_error', error: err && err.message }));
+    }
+  }
   const userTurns = history.filter((m) => m.role === 'user').slice(-2).map((m) => m.content).join(' ');
-  const hits = search(userTurns, lang, page);
+  if (!hits) hits = search(userTurns, lang, page);
   const context = hits.length
     ? hits.map((c, i) => `[${i + 1}] ${c.title} (page: ${c.url})\n${c.text}`).join('\n\n')
     : '(nothing relevant found on the website)';
@@ -148,7 +239,7 @@ export async function handleChat(request, env, ctx) {
       } else {
         for (const model of MODELS) {
           try {
-            const stream = await env.AI.run(model, { messages, stream: true, max_tokens: 500, temperature: 0.2 });
+            const stream = await runAI(env, model, { messages, stream: true, max_tokens: 500, temperature: 0.2 });
             for await (const t of modelText(stream)) { answered = true; full += t; await send({ t }); }
             if (answered) break;
           } catch (err) {
@@ -164,8 +255,8 @@ export async function handleChat(request, env, ctx) {
         if (hit && !linked.some((l) => l.url === hit.url)) linked.push({ title: m[1].replace(/\*/g, ''), url: hit.url });
       }
       linked.splice(3);
-      await send(answered ? { done: true, sources: linked } : { error: 'busy' });
-      console.log(JSON.stringify({ event: 'chat', lang, page, question: last.content.slice(0, 200), chunks: hits.map((c) => c.title).slice(0, 6), answered }));
+      await send(answered ? { done: true, sources: linked, tools: tools.map((x) => x.name) } : { error: 'busy' });
+      console.log(JSON.stringify({ event: 'chat', lang, page, question: last.content.slice(0, 200), chunks: hits.map((c) => c.title).slice(0, 6), tools, answered }));
     } catch (err) {
       console.log(JSON.stringify({ event: 'chat_error', error: err && err.message }));
       try { await send({ error: 'busy' }); } catch {}

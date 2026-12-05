@@ -28,6 +28,10 @@
     { "name": "ASK_LIMIT", "namespace_id": "7771", "simple": { "limit": 10, "period": 60 } }
   ],
 
+  // AI Gateway: chat requests show up in the dashboard (AI > AI Gateway > default) with logs, cost and speed.
+  // TOOLS: "on" lets the assistant plan with tool calling first; set "off" to go back to plain search.
+  "vars": { "AI_GATEWAY": "default", "TOOLS": "on" },
+
   // Turn on logs in the dashboard (free).
   "observability": { "enabled": true }
 }

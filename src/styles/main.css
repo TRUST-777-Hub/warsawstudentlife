@@ -576,3 +576,28 @@ html { scroll-padding-top: 100px; }
 .offline-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
 .offline-list a { display: block; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; font-weight: 600; text-decoration: none; }
 .offline-list a:hover { border-color: var(--green); background: var(--soft); }
+
+/* ---------- quick answers ---------- */
+.ans-head { padding-block: 28px 26px; }
+.ans-head h1 { max-width: 900px; }
+.ans-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; padding-block: 32px 56px; }
+.ans-main { max-width: 760px; }
+.ans-main > h2 { margin-top: 28px; }
+.ans-box { background: var(--soft); border-left: 5px solid var(--green); border-radius: 0 var(--radius) var(--radius) 0; padding: 18px 22px; }
+.ans-box h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--green); margin: 0 0 6px; }
+.ans-box p { margin: 0; font-size: 1.15rem; line-height: 1.6; color: var(--ink); }
+.ans-main .btn { margin-top: 8px; }
+.ans-hub { padding-block: 28px 56px; }
+.ans-hub > section + section { margin-top: 28px; }
+.ans-hub h2 a { color: var(--ink); text-decoration: none; }
+.ans-hub h2 a:hover { color: var(--green); }
+.ans-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+.ans-list li { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+.ans-list h3 { font-size: 1.08rem; margin: 0 0 6px; }
+.ans-list h3 a { text-decoration: none; }
+.ans-list p { margin: 0; color: var(--muted); }
+.ans-cta { margin-top: 12px; background: linear-gradient(135deg, var(--tile-green), #fff 70%); border-color: #cfe6da; }
+.ans-cta:hover { border-color: var(--green); }
+.guide-side h2 + .related + h2 { margin-top: 24px; }
+@media (max-width: 860px) { .ans-grid { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 640px) { .ans-list { grid-template-columns: 1fr; } .ans-head .kicker { display: none; } .ans-head h1 { font-size: 1.75rem; } }

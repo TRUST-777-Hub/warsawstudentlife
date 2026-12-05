@@ -46,6 +46,19 @@ could not find. Commit `content/geo.json` with the rest. To fix a wrong pin, edi
 `scripts/sw.mjs` copies it to `dist/sw.js` and saves the home page, First 30 days, every guide and the offline
 page for use without internet. Pages a visitor opens are saved too. Nothing to do by hand.
 
+## AI assistant: tests, tools and dashboard
+
+```
+npm run eval        # retrieval test, offline, 1 second: is the right page found for each question?
+npm run eval:live   # asks the live assistant every question in evals/cases.json and checks the answers
+```
+
+When a student gets a wrong answer, add the question to `evals/cases.json` and run the tests after each change.
+
+The assistant plans with tool calling first (`search_site`, `find_places` in `src/chat.js`). Set `"TOOLS": "off"`
+in `wrangler.jsonc` to switch back to plain search. Every request goes through Cloudflare AI Gateway
+(`"AI_GATEWAY": "default"`): see questions, speed and cost in the dashboard under AI > AI Gateway.
+
 ## Adding a guide
 
 1. Copy `content/guides/pesel.json` to a new file and change the text in both `en` and `pl`.
