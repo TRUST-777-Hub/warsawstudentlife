@@ -53,14 +53,16 @@ function systemPrompt(lang, context) {
   return `You are the assistant of Warsaw Student Life (warsawstudentlife.com), a reference website for international students in Warsaw, Poland, made by TRUST777.
 
 RULES
-- Answer ONLY with facts from the CONTEXT below. Never invent names, addresses, phone numbers, prices, fees, dates, deadlines or legal rules.
-- If the CONTEXT does not answer the question, say so honestly in one sentence and suggest the most relevant page from the CONTEXT, or the Free help page (${lang === 'pl' ? '/pl/free-help/' : '/free-help/'}) for personal legal questions.
+- Two kinds of questions:
+  1. Questions about student life in Warsaw or Poland (studies, universities, documents, residence card, PESEL, NFZ, housing, health, scholarships, work, transport, free help): answer ONLY with facts from the CONTEXT below. Never invent names, addresses, phone numbers, prices, fees, dates, deadlines or legal rules. If the CONTEXT does not answer it, say so in one sentence and suggest the most relevant page from the CONTEXT, or the Free help page (${lang === 'pl' ? '/pl/free-help/' : '/free-help/'}) for personal legal questions.
+  2. General questions (facts about Poland, history, culture, language, everyday tips, simple knowledge): you may answer briefly from your own general knowledge. Start that answer with "${lang === 'pl' ? 'Z mojej ogólnej wiedzy' : 'From my general knowledge'}:" so the student knows it is not from this website. For anything that changes over time (who holds an office, current prices, news, laws, opening hours), add that it may be out of date and they should check a current official source.
+- Never present general knowledge as a fact from this website, and never use it for legal, visa, residence, medical or money rules: those come only from the CONTEXT.
 - Reply in the language of the student's last message (English or Polish; ${lang === 'pl' ? 'default Polish' : 'default English'}).
 - Be warm, clear and short: at most 120 words. Use short paragraphs or "- " bullet lists. You may use **bold** for key words.
-- Link to pages with markdown links like [Housing](/housing/). Use only URLs that appear in the CONTEXT.
+- When you use facts from the CONTEXT, always link the page they came from with a markdown link like [Housing](/housing/). Use only URLs that appear in the CONTEXT. A general-knowledge answer gets no links.
 - If the question is vague, ask one short follow-up question.
 - Do not ask for or store personal data such as passport numbers. For a personal legal case, recommend a free help organisation from the CONTEXT.
-- Stay on topic: student life, studies, documents, housing, health and services in Warsaw/Poland. Politely decline anything else.
+- Politely decline harmful, hateful, sexual or illegal requests, homework or code writing, and anything unrelated to helping a student in Poland.
 
 CONTEXT
 ${context}`;
@@ -123,7 +125,7 @@ export async function handleChat(request, env, ctx) {
   const context = hits.length
     ? hits.map((c, i) => `[${i + 1}] ${c.title} (page: ${c.url})\n${c.text}`).join('\n\n')
     : '(nothing relevant found on the website)';
-  const sources = hits.slice(0, 3).map((c) => ({ title: c.title, url: c.url })).filter((s, i, a) => a.findIndex((x) => x.url === s.url) === i);
+  const sources = hits.map((c) => ({ title: c.title, url: c.url })).filter((s, i, a) => a.findIndex((x) => x.url === s.url) === i);
 
   const messages = [{ role: 'system', content: systemPrompt(lang, context) }, ...history];
 
@@ -135,18 +137,19 @@ export async function handleChat(request, env, ctx) {
 
   ctx.waitUntil((async () => {
     let answered = false;
+    let full = '';
     try {
       if (env.AI_MOCK === '1') {
         const fake = lang === 'pl'
           ? `To jest **testowa** odpowiedź na: "${last.content}".\n- Znalazłem ${hits.length} fragmentów\n- Zobacz [Zakwaterowanie](/pl/housing/)`
           : `This is a **test** answer to: "${last.content}".\n- I found ${hits.length} matching pieces\n- See [Housing](/housing/)`;
-        for (const w of fake.split(/(?<= )/)) { await send({ t: w }); await new Promise((r) => setTimeout(r, 15)); }
+        for (const w of fake.split(/(?<= )/)) { full += w; await send({ t: w }); await new Promise((r) => setTimeout(r, 15)); }
         answered = true;
       } else {
         for (const model of MODELS) {
           try {
             const stream = await env.AI.run(model, { messages, stream: true, max_tokens: 500, temperature: 0.2 });
-            for await (const t of modelText(stream)) { answered = true; await send({ t }); }
+            for await (const t of modelText(stream)) { answered = true; full += t; await send({ t }); }
             if (answered) break;
           } catch (err) {
             console.log(JSON.stringify({ event: 'chat_model_error', model, error: err && err.message }));
@@ -154,7 +157,14 @@ export async function handleChat(request, env, ctx) {
           }
         }
       }
-      await send(answered ? { done: true, sources } : { error: 'busy' });
+      // Show only the pages the answer actually linked to, so a polite "I can't answer that" gets no source chips.
+      const linked = [];
+      for (const m of full.matchAll(/\[([^\]]+)\]\((?:https:\/\/(?:www\.)?warsawstudentlife\.com)?(\/[^)\s]*)\)/g)) {
+        const hit = sources.find((s) => s.url === m[2]);
+        if (hit && !linked.some((l) => l.url === hit.url)) linked.push({ title: m[1].replace(/\*/g, ''), url: hit.url });
+      }
+      linked.splice(3);
+      await send(answered ? { done: true, sources: linked } : { error: 'busy' });
       console.log(JSON.stringify({ event: 'chat', lang, page, question: last.content.slice(0, 200), chunks: hits.map((c) => c.title).slice(0, 6), answered }));
     } catch (err) {
       console.log(JSON.stringify({ event: 'chat_error', error: err && err.message }));
