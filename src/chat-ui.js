@@ -237,7 +237,7 @@ if (root && fab) {
             if (!line.startsWith('data:')) continue;
             let msg;
             try { msg = JSON.parse(line.slice(5)); } catch { continue; }
-            if (msg.t) {
+            if (typeof msg.t === 'string' && msg.t !== '') {
               if (!started) { started = true; b.classList.remove('thinking'); b.classList.add('typing'); }
               text += msg.t;
               renderMd(b, text);

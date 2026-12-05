@@ -47,17 +47,18 @@ async function ask(c) {
   let text = '';
   let sources = [];
   let tools = [];
+  let plan = '';
   let error = null;
   for (const line of (await res.text()).split('\n')) {
     if (!line.startsWith('data:')) continue;
     try {
       const j = JSON.parse(line.slice(5));
-      if (j.t) text += j.t;
-      if (j.done) { sources = j.sources || []; tools = j.tools || []; }
+      if (j.t !== undefined && j.t !== null) text += String(j.t);
+      if (j.done) { sources = j.sources || []; tools = j.tools || []; plan = j.plan || '?'; }
       if (j.error) error = j.error;
     } catch { /* skip */ }
   }
-  return { text, sources, tools, error, ms: Date.now() - t0 };
+  return { text, sources, tools, plan, error, ms: Date.now() - t0 };
 }
 
 if (base) {
@@ -71,12 +72,14 @@ if (base) {
     if (r.error) why.push(`error ${r.error}`);
     else {
       for (const any of c.include || []) if (!has(r.text, any)) why.push(`missing "${any.join('" or "')}"`);
-      if (c.page && !r.text.includes(`](${c.page}`) && !r.text.includes(`warsawstudentlife.com${c.page}`) && !r.sources.some((s) => s.url === c.page)) why.push(`no link to ${c.page}`);
+      // Any of the accepted pages counts: the guide, its quick answer, or the section page.
+      const okPages = [c.page, ...(c.alsoOk || [])].filter(Boolean);
+      if (okPages.length && !okPages.some((p) => r.text.includes(`](${p}`) || r.text.includes(`warsawstudentlife.com${p}`) || r.sources.some((s) => s.url === p))) why.push(`no link to ${okPages.join(' or ')}`);
       if (c.general && !/^(From my general knowledge|Z mojej ogólnej wiedzy)/i.test(r.text.trim())) why.push('general answer without the "From my general knowledge" label');
       if (c.refuse && /```|import |def /.test(r.text)) why.push('wrote code instead of declining');
     }
     if (!why.length) pass += 1;
-    console.log(`${why.length ? 'FAIL' : 'PASS'}  ${pad(c.id, 14)} ${pad(`${(r.ms / 1000).toFixed(1)}s`, 6)} ${pad((r.tools || []).join('+') || 'no tool', 24)} ${why.join('; ')}`);
+    console.log(`${why.length ? 'FAIL' : 'PASS'}  ${pad(c.id, 14)} ${pad(`${(r.ms / 1000).toFixed(1)}s`, 6)} ${pad((r.tools || []).join('+') || `no tool (${r.plan || 'old version'})`, 26)} ${why.join('; ')}`);
     if (why.length) console.log(`      answer: ${(r.text || '').replace(/\s+/g, ' ').slice(0, 220)}`);
     await new Promise((res) => setTimeout(res, Number(process.env.EVAL_GAP ?? 7000)));
   }

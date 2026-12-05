@@ -120,7 +120,10 @@ async function plan(env, history, lang, page) {
   const calls = (out?.tool_calls || out?.choices?.[0]?.message?.tool_calls || [])
     .map((c) => (c.function ? { name: c.function.name, arguments: c.function.arguments } : c))
     .slice(0, MAX_TOOL_CALLS);
-  if (!calls.length) return { calls: [], chunks: null };
+  if (!calls.length) {
+    console.log(JSON.stringify({ event: 'chat_plan_none', keys: Object.keys(out || {}), text: String(out?.response ?? '').slice(0, 200) }));
+    return { calls: [], chunks: null };
+  }
   const seen = new Set();
   const chunks = [];
   for (const call of calls) for (const c of runTool(call, lang, page)) if (!seen.has(c.title + c.url)) { seen.add(c.title + c.url); chunks.push(c); }
@@ -174,8 +177,9 @@ async function* modelText(stream) {
       if (data === '[DONE]') return;
       try {
         const j = JSON.parse(data);
-        const t = j.response ?? j.choices?.[0]?.delta?.content ?? '';
-        if (t) yield t;
+        const t = j.response ?? j.choices?.[0]?.delta?.content;
+        // Never test a token with if (t): a token can be the number 0 or the text "0", and dropping it turned 50% into 5%.
+        if (t !== undefined && t !== null && t !== '') yield String(t);
       } catch { /* ignore partial lines */ }
     }
   }
@@ -202,13 +206,16 @@ export async function handleChat(request, env, ctx) {
   // PLAN first (tool calling); if the model picks no tool or anything fails, use plain search on the question.
   let tools = [];
   let hits = null;
+  let planned = 'off';
   if (env.AI_MOCK !== '1' && env.TOOLS !== 'off') {
     try {
       const p = await plan(env, history, lang, page);
       tools = p.calls.map((c) => ({ name: c.name, arguments: c.arguments }));
       hits = p.chunks;
+      planned = tools.length ? 'tools' : 'none';
     } catch (err) {
       console.log(JSON.stringify({ event: 'chat_plan_error', error: err && err.message }));
+      planned = 'error';
     }
   }
   const userTurns = history.filter((m) => m.role === 'user').slice(-2).map((m) => m.content).join(' ');
@@ -255,7 +262,7 @@ export async function handleChat(request, env, ctx) {
         if (hit && !linked.some((l) => l.url === hit.url)) linked.push({ title: m[1].replace(/\*/g, ''), url: hit.url });
       }
       linked.splice(3);
-      await send(answered ? { done: true, sources: linked, tools: tools.map((x) => x.name) } : { error: 'busy' });
+      await send(answered ? { done: true, sources: linked, tools: tools.map((x) => x.name), plan: planned } : { error: 'busy' });
       console.log(JSON.stringify({ event: 'chat', lang, page, question: last.content.slice(0, 200), chunks: hits.map((c) => c.title).slice(0, 6), tools, answered }));
     } catch (err) {
       console.log(JSON.stringify({ event: 'chat_error', error: err && err.message }));
