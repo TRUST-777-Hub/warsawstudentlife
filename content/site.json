@@ -178,7 +178,9 @@
     "offlineTitle": "You are offline",
     "offlineText": "No internet right now. Pages you opened before, the First 30 days checklist and every guide still work. Try again when you are back online.",
     "offlineRetry": "Try again",
-    "offlineSaved": "Saved for offline"
+    "offlineSaved": "Saved for offline",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off"
   },
   "pl": {
     "lang": "pl",
@@ -346,7 +348,9 @@
     "offlineTitle": "Jesteś offline",
     "offlineText": "Brak internetu. Strony otwarte wcześniej, lista Pierwsze 30 dni i wszystkie poradniki nadal działają. Spróbuj ponownie po powrocie do sieci.",
     "offlineRetry": "Spróbuj ponownie",
-    "offlineSaved": "Zapisane offline"
+    "offlineSaved": "Zapisane offline",
+    "soundOn": "Dźwięk włączony",
+    "soundOff": "Dźwięk wyłączony"
   },
   "analyticsToken": ""
 }

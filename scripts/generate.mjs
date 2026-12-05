@@ -65,6 +65,7 @@ const ICONS = {
   uni: '<path d="M3 9.5L12 4l9 5.5"/><path d="M5 10v8M9.7 10v8M14.3 10v8M19 10v8M3 20h18"/>',
   help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><circle cx="12" cy="17" r=".6"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  sound: '<path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
   download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
   ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
@@ -206,7 +207,7 @@ ${body}
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal"><li><a href="${url(lang, `/${answers.slug}/`)}">${esc(answers[lang].name)}</a></li>${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p><button class="sound-toggle" type="button" aria-pressed="true" data-on="${esc(t.soundOn)}" data-off="${esc(t.soundOff)}" hidden>${icon('sound', 18)}<span>${esc(t.soundOn)}</span></button><div class="install" hidden><button class="btn soft sm install-btn" type="button" hidden>${icon('download', 18)}<span>${esc(t.install)}</span></button><p class="install-ios" hidden>${esc(t.installIos)}</p></div><ul class="foot-legal"><li><a href="${url(lang, `/${answers.slug}/`)}">${esc(answers[lang].name)}</a></li>${HAS_MAP ? `<li><a href="${url(lang, '/map/')}">${esc(t.map.name)}</a></li>` : ''}${info.pages.map((pg) => `<li><a href="${url(lang, `/${pg.slug}/`)}">${esc(pg[lang].name)}</a></li>`).join('')}</ul></div>
 </footer>
 <dialog class="sitesearch" aria-label="${esc(t.searchLabel)}" data-lang="${lang}" data-none="${esc(t.searchNone)}" data-hint="${esc(t.searchHint)}">
   <form class="search-form" method="dialog">${icon('search', 22)}<label class="vh" for="search-q">${esc(t.searchLabel)}</label><input id="search-q" type="search" autocomplete="off" placeholder="${esc(t.searchPlaceholder)}"><button class="search-close" type="button" aria-label="${esc(t.galleryClose)}">Esc</button></form>

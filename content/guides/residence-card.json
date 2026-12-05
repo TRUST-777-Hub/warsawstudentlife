@@ -75,7 +75,7 @@
       },
       {
         "title": "Upload your documents",
-        "body": "You need a photo taken in the last 6 months (35x45 mm, JPG at least 684x883 px, up to 2.5 MB), a scan of every page of your passport, and proof that you paid the stamp duty and the 100 PLN card fee. Other files can be up to 10 MB each, 50 MB in total.",
+        "body": "You need a photo taken in the last 6 months (35x45 mm, JPG at least 684x883 px, up to 2.5 MB), a scan of every page of your passport, and proof that you paid the stamp duty (340 to 640 PLN depending on the permit type) and the 100 PLN card fee. Other files can be up to 10 MB each, 50 MB in total.",
         "src": [
           "mos",
           "qa"
@@ -159,7 +159,7 @@
       },
       {
         "title": "Dodaj dokumenty",
-        "body": "Potrzebujesz zdjęcia zrobionego w ciągu ostatnich 6 miesięcy (35x45 mm, JPG co najmniej 684x883 px, do 2,5 MB), skanu wszystkich stron paszportu oraz potwierdzenia opłaty skarbowej i opłaty 100 zł za kartę. Pozostałe pliki mogą mieć do 10 MB każdy, łącznie 50 MB.",
+        "body": "Potrzebujesz zdjęcia zrobionego w ciągu ostatnich 6 miesięcy (35x45 mm, JPG co najmniej 684x883 px, do 2,5 MB), skanu wszystkich stron paszportu oraz potwierdzenia opłaty skarbowej (od 340 do 640 zł, zależnie od rodzaju zezwolenia) i opłaty 100 zł za kartę. Pozostałe pliki mogą mieć do 10 MB każdy, łącznie 50 MB.",
         "src": [
           "mos",
           "qa"

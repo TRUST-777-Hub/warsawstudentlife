@@ -356,3 +356,4 @@ if (installBox && !matchMedia('(display-mode: standalone)').matches && !navigato
     installBox.querySelector('.install-ios').hidden = false;
   }
 }
+import './piano.js';

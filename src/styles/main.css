@@ -601,3 +601,10 @@ html { scroll-padding-top: 100px; }
 .guide-side h2 + .related + h2 { margin-top: 24px; }
 @media (max-width: 860px) { .ans-grid { grid-template-columns: 1fr; gap: 28px; } }
 @media (max-width: 640px) { .ans-list { grid-template-columns: 1fr; } .ans-head .kicker { display: none; } .ans-head h1 { font-size: 1.75rem; } }
+
+/* ---------- piano sound switch ---------- */
+.sound-toggle { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 0.92rem; font-weight: 600; color: var(--green); background: var(--soft); border: 0; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.sound-toggle[hidden] { display: none; }
+.sound-toggle:hover { background: var(--tile-green); }
+.sound-toggle.muted { color: var(--muted); background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.sound-toggle.muted .wave { opacity: 0; }
