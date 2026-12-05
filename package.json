@@ -1,7 +1,7 @@
 {
   "name": "warsawstudentlife",
   "private": true,
-  "version": "0.6.0",
+  "version": "0.6.1",
   "type": "module",
   "description": "Warsaw Student Life: clear, sourced guidance for international students in Warsaw. By TRUST777.",
   "scripts": {

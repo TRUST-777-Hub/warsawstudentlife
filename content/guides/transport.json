@@ -103,7 +103,8 @@
       "Check current ticket prices and zone rules on the official Warsaw Public Transport (WTP) website before you buy a long-term ticket.",
       "Your physical ELS card must be valid, which the university confirms with a holographic sticker, or the discount does not count."
     ],
-    "short": "Transport discount"
+    "short": "Transport discount",
+    "seo": "Warsaw student transport discount (2026)"
   },
   "pl": {
     "title": "Ulga studencka w komunikacji miejskiej w Warszawie: bilety, legitymacja i aplikacje (2026)",
@@ -183,6 +184,7 @@
       "Przed zakupem biletu długookresowego sprawdź aktualne ceny i strefy na stronie Warszawskiego Transportu Publicznego (WTP).",
       "Fizyczna legitymacja ELS musi być ważna, co uczelnia potwierdza hologramem, inaczej ulga się nie liczy."
     ],
-    "short": "Ulga w komunikacji"
+    "short": "Ulga w komunikacji",
+    "seo": "Ulga studencka na komunikację w Warszawie"
   }
 }

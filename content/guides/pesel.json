@@ -95,7 +95,8 @@
       "Your name must match the PESEL register letter for letter, or a Trusted Profile cannot be confirmed later.",
       "With a PESEL, your digital student card can live in the mObywatel app."
     ],
-    "short": "PESEL number"
+    "short": "PESEL number",
+    "seo": "How to get a PESEL in Warsaw (2026)"
   },
   "pl": {
     "title": "Jak uzyskać numer PESEL w Warszawie jako student zagraniczny (2026)",
@@ -167,6 +168,7 @@
       "Imię i nazwisko muszą zgadzać się z rejestrem PESEL co do litery, inaczej Profil Zaufany nie zostanie potwierdzony.",
       "Z numerem PESEL Twoja legitymacja studencka może być w aplikacji mObywatel."
     ],
-    "short": "Numer PESEL"
+    "short": "Numer PESEL",
+    "seo": "Jak uzyskać PESEL w Warszawie (2026)"
   }
 }

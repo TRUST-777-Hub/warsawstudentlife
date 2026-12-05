@@ -86,7 +86,8 @@
       "Never share your banking PIN, password or BLIK codes, even with someone who says they are from your bank.",
       "Money in Polish banks is protected by the Bank Guarantee Fund (BFG) up to the legal limit."
     ],
-    "short": "Bank account"
+    "short": "Bank account",
+    "seo": "Open a bank account in Poland (2026)"
   },
   "pl": {
     "title": "Jak założyć konto bankowe w Polsce jako student z zagranicy (2026)",
@@ -153,6 +154,7 @@
       "Nigdy nie podawaj PIN-u, hasła do banku ani kodów BLIK, nawet osobie, która mówi, że dzwoni z banku.",
       "Pieniądze w polskich bankach są chronione przez Bankowy Fundusz Gwarancyjny (BFG) do limitu ustawowego."
     ],
-    "short": "Konto bankowe"
+    "short": "Konto bankowe",
+    "seo": "Konto bankowe w Polsce dla studenta (2026)"
   }
 }

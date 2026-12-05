@@ -315,7 +315,7 @@ function hub(tp, lang) {
       numberOfItems: dir.items.length,
       itemListElement: dir.items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: tr(it.name, lang), url: it.website || it.profile || mapsUrl(tr(it.name, 'en'), it.address, it.placeId) })),
     });
-  return layout({ lang, path, title: `${d.title} | ${site.name}`, description: fill(d.description, tp), active: tp.slug, body, jsonld, ogImage: tp.image });
+  return layout({ lang, path, title: `${d.seo || d.title} | ${site.name}`, description: fill(d.description, tp), active: tp.slug, body, jsonld, ogImage: tp.image });
 }
 
 function guide(g, lang) {
@@ -375,7 +375,7 @@ function guide(g, lang) {
     },
     crumbsLd(trail),
   ];
-  return layout({ lang, path, title: `${d.title} | ${site.name}`, description: d.description, active: tp.slug, body, jsonld, ogImage: g.image });
+  return layout({ lang, path, title: `${d.seo || d.title} | ${site.name}`, description: d.description, active: tp.slug, body, jsonld, ogImage: g.image });
 }
 
 function notFound(lang) {

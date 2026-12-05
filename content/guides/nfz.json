@@ -107,7 +107,8 @@
       "With NFZ insurance, you use clinics and hospitals that have a contract with NFZ.",
       "In an emergency, call 112."
     ],
-    "short": "NFZ health insurance"
+    "short": "NFZ health insurance",
+    "seo": "NFZ health insurance for students (2026)"
   },
   "pl": {
     "title": "Ubezpieczenie NFZ dla studentów zagranicznych w Warszawie (2026)",
@@ -195,6 +196,7 @@
       "Z ubezpieczeniem NFZ korzystasz z przychodni i szpitali, które mają umowę z NFZ.",
       "W nagłym wypadku dzwoń pod numer 112."
     ],
-    "short": "Ubezpieczenie NFZ"
+    "short": "Ubezpieczenie NFZ",
+    "seo": "Ubezpieczenie NFZ dla studentów (2026)"
   }
 }

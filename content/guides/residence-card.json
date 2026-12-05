@@ -102,7 +102,8 @@
       "Do not wait until the last day of your legal stay. If MOS is down on that day, you have 3 working days after it comes back.",
       "Changes of address or purpose of stay, and appeals, are sent outside MOS: by letter or e-Doręczenia to the voivode."
     ],
-    "short": "Residence card"
+    "short": "Residence card",
+    "seo": "Residence card for studies in MOS (2026)"
   },
   "pl": {
     "title": "Karta pobytu na studia w Warszawie: jak złożyć wniosek online w MOS (2026)",
@@ -185,6 +186,7 @@
       "Nie czekaj do ostatniego dnia legalnego pobytu. Jeśli MOS nie działa tego dnia, masz 3 dni robocze od przywrócenia systemu.",
       "Zmiany adresu lub celu pobytu oraz odwołania składa się poza MOS: listownie lub przez e-Doręczenia do wojewody."
     ],
-    "short": "Karta pobytu"
+    "short": "Karta pobytu",
+    "seo": "Karta pobytu na studia w MOS (2026)"
   }
 }
