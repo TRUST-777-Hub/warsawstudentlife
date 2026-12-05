@@ -72,6 +72,7 @@ if (base) {
     if (r.error) why.push(`error ${r.error}`);
     else {
       for (const any of c.include || []) if (!has(r.text, any)) why.push(`missing "${any.join('" or "')}"`);
+      for (const bad of c.exclude || []) if (has(r.text, [bad])) why.push(`should not say "${bad}"`);
       // Any of the accepted pages counts: the guide, its quick answer, or the section page.
       const okPages = [c.page, ...(c.alsoOk || [])].filter(Boolean);
       if (okPages.length && !okPages.some((p) => r.text.includes(`](${p}`) || r.text.includes(`warsawstudentlife.com${p}`) || r.sources.some((s) => s.url === p))) why.push(`no link to ${okPages.join(' or ')}`);

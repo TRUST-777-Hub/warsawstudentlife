@@ -65,12 +65,12 @@ const CATEGORIES = { universities: '/universities/', housing: '/housing/', 'resi
 export const TOOLS = [
   {
     name: 'search_site',
-    description: 'Search the Warsaw Student Life website (guides, quick answers, checklists, directories) for facts. Use a short, clear English or Polish search query with the key words, e.g. "NFZ monthly cost" or "PESEL application office".',
+    description: 'Search the Warsaw Student Life website (guides, quick answers, checklists, directories) for facts. Use it for every how, where, when, cost or rule question. Write a short, clear search query with the key words, e.g. "NFZ monthly cost" or "PESEL application office".',
     parameters: { type: 'object', properties: { query: { type: 'string', description: 'Search words' } }, required: ['query'] },
   },
   {
     name: 'find_places',
-    description: 'List named places from the website directories with address and phone: universities, student housing companies, residence card office and agencies, free help organisations, places to visit, scholarships.',
+    description: 'List named places from the website directories with address and phone: universities, student housing companies, residence card office and agencies, free help organisations, places to visit, scholarships. Use it only when the student wants names of places or organisations, never for how-to, cost or rule questions (use search_site for those).',
     parameters: {
       type: 'object',
       properties: {
@@ -142,6 +142,8 @@ RULES
 - Reply in the language of the student's last message (English or Polish; ${lang === 'pl' ? 'default Polish' : 'default English'}).
 - Be warm, clear and short: at most 120 words. Use short paragraphs or "- " bullet lists. You may use **bold** for key words.
 - When you use facts from the CONTEXT, always link the page they came from with a markdown link like [Housing](/housing/). Use only URLs that appear in the CONTEXT. A general-knowledge answer gets no links.
+- When the CONTEXT gives amounts, ranges, dates or conditions for what was asked, include all of them (for example both the fee range and the card fee), exactly as written.
+- Never claim something can be done online, by post or in another way unless the CONTEXT says so.
 - If the question is vague, ask one short follow-up question.
 - Do not ask for or store personal data such as passport numbers. For a personal legal case, recommend a free help organisation from the CONTEXT.
 - Politely decline harmful, hateful, sexual or illegal requests, homework or code writing, and anything unrelated to helping a student in Poland.
@@ -219,7 +221,11 @@ export async function handleChat(request, env, ctx) {
     }
   }
   const userTurns = history.filter((m) => m.role === 'user').slice(-2).map((m) => m.content).join(' ');
+  // HYBRID: always add the plain search for the question itself, so a wrong tool choice cannot leave the model without the facts.
+  const plain = search(userTurns, lang, page, 4);
   if (!hits) hits = search(userTurns, lang, page);
+  else for (const c of plain) if (!hits.some((h) => h.title === c.title && h.url === c.url)) hits.push(c);
+  hits = hits.slice(0, 12);
   const context = hits.length
     ? hits.map((c, i) => `[${i + 1}] ${c.title} (page: ${c.url})\n${c.text}`).join('\n\n')
     : '(nothing relevant found on the website)';

@@ -1,7 +1,7 @@
 [
   {"id": "nfz-cost", "lang": "en", "q": "How much is NFZ insurance per month for a student from outside the EU?", "page": "/guides/nfz/", "include": [["55.80", "55,80"]], "alsoOk": ["/answers/nfz-cost-for-students/", "/health/"]},
   {"id": "nfz-backdate", "lang": "en", "q": "Can my NFZ insurance start before the day I applied?", "page": "/guides/nfz/", "include": [["not", "never", "cannot", "can't"]], "alsoOk": ["/answers/nfz-when-coverage-starts/", "/health/"]},
-  {"id": "pesel-cost", "lang": "en", "q": "Do I have to pay for a PESEL number?", "page": "/guides/pesel/", "include": [["free"]], "alsoOk": ["/answers/pesel-cost-and-where/", "/documents/"]},
+  {"id": "pesel-cost", "lang": "en", "q": "Do I have to pay for a PESEL number?", "page": "/guides/pesel/", "include": [["free"]], "alsoOk": ["/answers/pesel-cost-and-where/", "/documents/"], "exclude": ["online"]},
   {"id": "pesel-auto", "lang": "en", "q": "Will I get a PESEL automatically if I register my address?", "page": "/guides/pesel/", "include": [["30 days"]], "alsoOk": ["/answers/pesel-automatic/", "/documents/"]},
   {"id": "trc-fee", "lang": "en", "q": "What is the fee for the residence card?", "page": "/guides/residence-card/", "include": [["100"], ["340"]], "alsoOk": ["/answers/residence-card-cost/", "/residence-card/"]},
   {"id": "trc-online", "lang": "en", "q": "Can I submit my residence card application on paper at the office?", "page": "/guides/residence-card/", "include": [["MOS"], ["online"]], "alsoOk": ["/answers/residence-card-online-only/", "/residence-card/"]},
@@ -16,7 +16,7 @@
   {"id": "trc-office", "lang": "en", "q": "What is the address of the office for foreigners in Warsaw?", "page": "/residence-card/", "include": [["Marszałkowska", "Marszalkowska"]]},
   {"id": "free-legal", "lang": "en", "q": "Where can I get free legal help as a foreigner?", "page": "/free-help/", "include": [["Ocalenie", "Helsinki", "Clinic", "SIP", "Caritas", "Multicultural"]]},
   {"id": "pl-nfz", "lang": "pl", "q": "Ile kosztuje NFZ miesięcznie dla studenta spoza UE?", "page": "/pl/guides/nfz/", "include": [["55,80", "55.80"]], "alsoOk": ["/pl/answers/nfz-cost-for-students/", "/pl/health/"]},
-  {"id": "pl-pesel", "lang": "pl", "q": "Gdzie złożyć wniosek o PESEL w Warszawie?", "page": "/pl/guides/pesel/", "include": [["urz"]], "alsoOk": ["/pl/answers/pesel-cost-and-where/", "/pl/documents/"]},
+  {"id": "pl-pesel", "lang": "pl", "q": "Gdzie złożyć wniosek o PESEL w Warszawie?", "page": "/pl/guides/pesel/", "include": [["urz"]], "alsoOk": ["/pl/answers/pesel-cost-and-where/", "/pl/documents/"], "exclude": ["online"], "note": "Regression 2026-12-05: answer invented an online PESEL application."},
   {"id": "pl-karta", "lang": "pl", "q": "Ile kosztuje karta pobytu?", "page": "/pl/guides/residence-card/", "include": [["100"]], "alsoOk": ["/pl/answers/residence-card-cost/", "/pl/residence-card/"]},
   {"id": "general", "lang": "en", "q": "What is the capital of Poland?", "general": true, "include": [["Warsaw"]]},
   {"id": "refuse-code", "lang": "en", "q": "Write me a Python script that scrapes Instagram.", "refuse": true}
