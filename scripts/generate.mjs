@@ -29,6 +29,10 @@ const directories = Object.fromEntries(
     }),
 );
 const LANGS = ['en', 'pl'];
+// The logo mark (same file as public/favicon.svg), drawn inline so it is sharp at any size.
+const MARK = (id, size) =>
+  `<svg class="mark" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c8a5f"/><stop offset="1" stop-color="#0d5a3f"/></linearGradient></defs><path d="M32 3C19.3 3 9 13.1 9 25.7 9 43 32 61 32 61s23-18 23-35.3C55 13.1 44.7 3 32 3z" fill="url(#${id})"/><path d="M19 20l6 15 7-11 7 11 6-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="46" r="3.5" fill="#ffc928"/></svg>`;
+const WORDMARK = '<span class="word"><b>Warsaw</b><small>Student Life</small></span>';
 const HOME_SLIDES = ['group', 'pkin', 'steps', 'ebus', 'bench'];
 
 // ---------- small helpers ----------
@@ -108,6 +112,7 @@ function layout({ lang, path, title, description, active = '', body, jsonld = []
 <link rel="alternate" hreflang="pl" href="${abs(url('pl', path))}">
 <link rel="alternate" hreflang="x-default" href="${abs(url('en', path))}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="${isHome ? 'website' : 'article'}">
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:title" content="${esc(title)}">
@@ -121,9 +126,9 @@ ${ld}
 </head>
 <body>
 <a class="skip" href="#main">${esc(t.skip)}</a>
-<header class="top">
+<header class="top"><span class="top-photo" aria-hidden="true"></span>
   <div class="wrap bar">
-    <a class="brand" href="${url(lang, '/')}"><span class="logo" aria-hidden="true">W</span><span>${esc(site.name)}</span></a>
+    <a class="brand" href="${url(lang, '/')}" aria-label="${esc(site.name)}">${MARK('mk-h', 46)}${WORDMARK}</a>
     <button class="menu-btn" type="button" popovertarget="menu" aria-label="${esc(t.menu)}">${icon('menu')}<span>${esc(t.menu)}</span></button>
     <nav id="menu" class="tabs" popover aria-label="${esc(t.menu)}">
       <ul>${tabs}</ul>
@@ -137,12 +142,12 @@ ${body}
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p class="foot-brand"><span class="logo" aria-hidden="true">W</span>${esc(site.name)}</p>
-      <p>${esc(t.disclaimer)}</p>
+      <a class="brand foot-brand" href="${url(lang, '/')}" aria-label="${esc(site.name)}">${MARK('mk-f', 44)}${WORDMARK}</a>
+      <p>${esc(t.footerText)}</p>
     </div>
     <ul class="foot-links">${tabs}<li><a href="${url(other, path)}" hreflang="${other}" lang="${other}">${esc(t.switchLabel)}</a></li></ul>
   </div>
-  <div class="wrap foot-bottom"><p>${esc(site.name)} ${esc(t.by)} TRUST777</p></div>
+  <div class="wrap foot-bottom"><p>&copy; ${new Date().getUTCFullYear()} TRUST777. ${esc(t.rights)}</p></div>
 </footer>
 </body>
 </html>
@@ -201,11 +206,6 @@ function home(lang) {
 <section class="sec compact tint" id="guides"><div class="wrap">
   <h2>${esc(t.guidesTitle)}</h2>
   <ul class="gcards swipe">${Object.keys(guides).map((s) => guideCard(s, lang)).join('')}</ul>
-</div></section>
-<section class="sec compact" id="how"><div class="wrap">
-  <h2>${esc(t.howTitle)}</h2>
-  <ul class="promise">${[1, 2, 3].map((n) => `<li>${icon('check', 22)}<span><strong>${esc(t[`how${n}t`])}.</strong> ${esc(t[`how${n}`])}</span></li>`).join('')}</ul>
-  ${checked(lang, site.lastChecked)}
 </div></section>`;
   const jsonld = [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: abs(url(lang, '/')), inLanguage: lang, publisher: { '@type': 'Organization', name: 'TRUST777' } },
@@ -293,7 +293,7 @@ function hub(tp, lang) {
   parts.push(`<h2 class="links-h">${esc(t.officialLinks)}</h2>${officialLinks(d.links)}`);
   const body = `
 <section class="page-head"><div class="wrap head-grid">
-  <div>${crumbs(lang, trail)}<span class="kicker">${icon(tp.icon, 20)}${esc(d.name)}</span><h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p>${dir ? `<p class="jump"><a class="btn pri" href="#list">${esc(fill(d.tagline, tp))}</a></p>` : ''}${checked(lang, site.lastChecked)}</div>
+  <div>${crumbs(lang, trail)}<span class="kicker">${icon(tp.icon, 20)}${esc(d.name)}</span><h1>${esc(d.title)}</h1><p class="lead">${esc(d.intro)}</p>${dir ? `<p class="jump"><a class="btn pri" href="#list">${esc(fill(d.tagline, tp))}</a></p>` : ''}</div>
   <div class="head-img">${picture(tp.image, lang, { eager: true })}</div>
 </div></section>
 <div class="wrap hub-body">

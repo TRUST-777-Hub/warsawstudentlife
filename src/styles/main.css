@@ -324,3 +324,39 @@ h3 { font-size: 1.22rem; margin: 0 0 6px; }
   .office, .checks { padding: 20px 18px; }
   .hub-body > * + * { margin-top: 34px; }
 }
+
+/* ---------- brand: new logo, student photo in the header (Milestone 2.1) ---------- */
+.top { overflow: hidden; }
+.bar { position: relative; z-index: 1; min-height: 80px; }
+.top-photo { position: absolute; inset: 0 auto 0 0; width: clamp(240px, 36vw, 560px); background: url(/img/header-student.webp) 42% 62% / cover no-repeat; -webkit-mask-image: linear-gradient(90deg, #000 40%, transparent); mask-image: linear-gradient(90deg, #000 40%, transparent); }
+.brand { gap: 8px; padding: 6px 16px 6px 8px; border-radius: 18px; background: rgb(255 255 255 / 0.92); box-shadow: 0 4px 18px rgb(23 32 51 / 0.12); }
+.brand .mark { flex: none; display: block; }
+.word { display: flex; flex-direction: column; line-height: 1.05; }
+.word b { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.word small { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--green); margin-top: 3px; }
+.foot-brand { display: inline-flex; background: none; box-shadow: none; padding: 0; margin-bottom: 14px; text-decoration: none; }
+.foot-bottom p { color: var(--muted); }
+html { scroll-padding-top: 100px; }
+.dir-tools { top: 80px; }
+.guide-side { top: 104px; }
+@media (max-width: 1180px) { #menu { inset: 80px 12px auto 12px; } .dir-tools { top: 80px; } }
+@media (max-width: 640px) {
+  .bar { min-height: 68px; }
+  .top-photo { width: 62vw; }
+  .brand { gap: 9px; padding: 5px 12px 5px 5px; border-radius: 15px; }
+  .brand .mark { width: 38px; height: 38px; }
+  .word b { font-size: 1.08rem; }
+  .word small { font-size: 0.62rem; }
+  #menu { inset: 68px 10px auto 10px; }
+  .menu-btn { background: #fff; box-shadow: 0 2px 10px rgb(23 32 51 / 0.1); }
+}
+/* Student photo: her face sits at the far left of the header, then fades into white. */
+.top-photo { width: 190px; background: url(/img/header-student.webp) -52px 0 / auto 100% no-repeat; -webkit-mask-image: linear-gradient(90deg, #000 52%, transparent); mask-image: linear-gradient(90deg, #000 52%, transparent); }
+.brand { background: rgb(255 255 255 / 0.94); }
+@media (max-width: 1320px) { .bar { padding-left: 104px; } }
+@media (max-width: 640px) {
+  .top-photo { width: 120px; background-position: -42px 0; }
+  .bar { padding-left: 74px; padding-right: 12px; gap: 8px; }
+  .menu-btn span { display: none; }
+  .menu-btn { padding: 10px; }
+}

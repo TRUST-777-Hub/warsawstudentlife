@@ -29,14 +29,6 @@
     "topicsTitle": "What do you need help with?",
     "topicsIntro": "Pick a topic. Each one gives you step-by-step guides and the official page to use.",
     "guidesTitle": "Step-by-step guides",
-    "howTitle": "How this site works",
-    "howIntro": "Made by students who went through it, for students arriving now.",
-    "how1t": "Sourced",
-    "how1": "Every step points to the office or organisation responsible for it.",
-    "how2t": "Checked",
-    "how2": "Each page shows when its sources were last checked.",
-    "how3t": "Free and independent",
-    "how3": "No paid placements and no personal data required.",
     "readGuide": "Read the guide",
     "officialLinks": "Official pages",
     "source": "Source",
@@ -46,7 +38,7 @@
     "stepsTitle": "Step by step",
     "onThisPage": "On this page",
     "related": "Related guides",
-    "disclaimer": "An independent guide, not an official government website. Rules can change: always confirm with the linked official source before you act.",
+    "disclaimer": "Practical, verified guidance for international students in Warsaw. Requirements can change, so please confirm details with the linked official sources.",
     "by": "by",
     "notFoundTitle": "Page not found",
     "notFoundText": "This page doesn't exist or has moved.",
@@ -72,7 +64,9 @@
     "dirPhone": "Phone",
     "dirNoPhone": "Phone not listed",
     "dirListTitle": "Directory",
-    "dirNotEndorsed": "Listed for reference, not endorsed: we are not paid by any company on this page."
+    "dirNotEndorsed": "Listings are for reference and are not paid placements.",
+    "footerText": "Practical, verified guidance for international students in Warsaw. Requirements can change, so please confirm details with the linked official sources.",
+    "rights": "All rights reserved."
   },
   "pl": {
     "lang": "pl",
@@ -92,14 +86,6 @@
     "topicsTitle": "W czym możemy pomóc?",
     "topicsIntro": "Wybierz temat. W każdym znajdziesz poradniki krok po kroku i oficjalną stronę, z której warto skorzystać.",
     "guidesTitle": "Poradniki krok po kroku",
-    "howTitle": "Jak działa ta strona",
-    "howIntro": "Tworzone przez studentów, którzy przez to przeszli, dla studentów, którzy dopiero przyjeżdżają.",
-    "how1t": "Ze źródłami",
-    "how1": "Każdy krok prowadzi do urzędu lub organizacji, która za niego odpowiada.",
-    "how2t": "Sprawdzone",
-    "how2": "Każda strona pokazuje, kiedy ostatnio sprawdziliśmy źródła.",
-    "how3t": "Niezależne i bezpłatne",
-    "how3": "Bez płatnych wpisów i bez podawania danych osobowych.",
     "readGuide": "Czytaj poradnik",
     "officialLinks": "Oficjalne strony",
     "source": "Źródło",
@@ -109,7 +95,7 @@
     "stepsTitle": "Krok po kroku",
     "onThisPage": "Na tej stronie",
     "related": "Powiązane poradniki",
-    "disclaimer": "Niezależny przewodnik, nie jest to oficjalna strona rządowa. Przepisy mogą się zmieniać: zanim podejmiesz działanie, sprawdź informacje w podlinkowanym oficjalnym źródle.",
+    "disclaimer": "Praktyczne, sprawdzone informacje dla studentów zagranicznych w Warszawie. Przepisy mogą się zmieniać, dlatego potwierdzaj szczegóły w podlinkowanych oficjalnych źródłach.",
     "by": "od",
     "notFoundTitle": "Nie znaleziono strony",
     "notFoundText": "Ta strona nie istnieje lub została przeniesiona.",
@@ -135,6 +121,8 @@
     "dirPhone": "Telefon",
     "dirNoPhone": "Brak numeru telefonu",
     "dirListTitle": "Katalog",
-    "dirNotEndorsed": "Lista informacyjna, nie rekomendacja: żadna firma z tej strony nam nie płaci."
+    "dirNotEndorsed": "Wpisy mają charakter informacyjny i nie są płatnymi reklamami.",
+    "footerText": "Praktyczne, sprawdzone informacje dla studentów zagranicznych w Warszawie. Przepisy mogą się zmieniać, dlatego potwierdzaj szczegóły w podlinkowanych oficjalnych źródłach.",
+    "rights": "Wszelkie prawa zastrzeżone."
   }
 }
